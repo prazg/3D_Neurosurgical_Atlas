@@ -1,6 +1,6 @@
 {
  "atlas": "Surgical Anatomy Atlas - brain & spine",
- "version": "2026.11.19",
+ "version": "2026.12.05",
  "feedback": {
   "url": "https://forms.cloud.microsoft/e/knw9EGFEYp",
   "note": "Microsoft Forms link for the atlas feedback questionnaire. Leave blank to hide the Feedback button."
@@ -42,7 +42,8 @@
    "theta": -1.1,
    "title": "Skull",
    "sub": "Sutures and craniometric keypoints",
-   "group": "Anatomy"
+   "group": "Anatomy",
+   "approaches": true
   },
   {
    "file": "openear_temporal.glb",
@@ -61,6 +62,15 @@
    ],
    "title": "Brain, detailed",
    "sub": "327 structures · SPL-PNL MRI atlas",
+   "group": "Anatomy"
+  },
+  {
+   "file": "cerebrum7t_glasgow.glb",
+   "label": "7T MRI brain & eloquent ROIs (0.63 mm)",
+   "approaches": true,
+   "theta": 2.35,
+   "title": "7T MRI brain & eloquent ROIs (0.63 mm)",
+   "sub": "6-tissue volumetric CNN & manual eloquent ROIs · CEREBRUM-7T",
    "group": "Anatomy"
   },
   {
@@ -110,7 +120,8 @@
    "label": "Glioblastoma, right temporal",
    "title": "Glioblastoma, right temporal",
    "sub": "Single case · UPenn-GBM",
-   "group": "Pathology cases"
+   "group": "Pathology cases",
+   "approaches": true
   },
   {
    "file": "case_library_gbm.glb",
@@ -501,7 +512,9 @@
   "Intracranial saccular aneurysms specimen (case_aneurysms.glb): Derived de-identified vascular and aneurysm surface meshes from the RSNA Intracranial Aneurysm 26-Class Segmentation open educational dataset (huggingface.co/datasets/spc819/rsna2025-aneurysm-26class-seg); only vessel and aneurysm lumen contours are redistributed (no facial, skull or raw DICOM data).",
   "Meningioma library (case_library_meningioma.glb) & Paediatric CNS tumour library (case_peds_tumours.glb): ASNR-MICCAI BraTS Pre-operative Meningioma (LaBella D et al., Sci Data 2024) and BraTS-PEDs Paediatric Tumour (Kazerooni AF et al.) de-identified, skull-stripped NIfTI segmentations, licensed CC BY 4.0. Only derived lesion contours and a skull-stripped reference brain surface (no scalp, skull or facial features) are redistributed.",
   "Brain metastases & longitudinal SRS specimen (case_brain_mets.glb): PROTEAS longitudinal brain metastasis dataset (Diagnostic and follow-up MRIs, CTs, Radiotherapy and Radiomics data of Brain Metastases, subjects P05, P12, P14), Zenodo doi:10.5281/zenodo.17253793, licensed CC BY 4.0. Only lesion masks and a skull-stripped brain mask are redistributed.",
-  "Right-hemisphere fibre dissection specimen (bradipho_spc12.glb): BraDiPho Specimen 12 (right hemisphere, 12 photogrammetric Klingler dissection stages + co-registered SLS tractography), Vavassori L, Rheault F, Nocerino E, et al., Nat Commun 2025;16:9801, https://bradipho.eu — licensed CC BY-NC-SA 4.0 (non-commercial, share-alike). Adapted meshes and reconstructed tract envelopes are shared under the same CC BY-NC-SA 4.0 licence."
+  "Right-hemisphere fibre dissection specimen (bradipho_spc12.glb): BraDiPho Specimen 12 (right hemisphere, 12 photogrammetric Klingler dissection stages + co-registered SLS tractography), Vavassori L, Rheault F, Nocerino E, et al., Nat Commun 2025;16:9801, https://bradipho.eu — licensed CC BY-NC-SA 4.0 (non-commercial, share-alike). Adapted meshes and reconstructed tract envelopes are shared under the same CC BY-NC-SA 4.0 licence.",
+  "7T MRI brain & eloquent ROIs specimen (cerebrum7t_glasgow.glb): CEREBRUM-7T 0.63 mm isotropic MP2RAGE out-of-the-scanner 6-class volumetric segmentation and 5-slice expert manual ROI slabs (MCX, EVC, HVC, EAC, HIP; subject sub-025), Svanera M, Benini S, Bontempi D, Muckli L, Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636), OpenNeuro ds003642 v1.1.0 (doi:10.18112/openneuro.ds003642.v1.1.0, CC0 1.0, Imaging Centre of Excellence, Queen Elizabeth University Hospital, University of Glasgow; EU H2020 Human Brain Project SGA2 785907 & SGA3 945539). Strictly intracranial tissue and ROI contours only — no skull, scalp or facial surface.",
+  "Neuro-oncological craniotomy teaching workflows (frontal, temporal & parietal tumour flaps, Tumour OR 3D Mayfield pin-zone checker, Taylor–Haughton Rolandic calculator, DTI threshold sensitivity explorer, and 5-ALA 405 nm mode): original prose and interactive 3D software inspired by Craniotomy for Brain Tumours: Planning, Navigation and Resection (Hazem Eid, Institute of Neurological Sciences, Queen Elizabeth University Hospital, Glasgow, craniotomy-module.pplx.app) and primary neurosurgical literature (Stummer et al., Lancet Oncol 2006; Yousry et al., Brain 1997; Raabe et al., J Neurosurg 2014). Educational approximations only — never for clinical targeting."
  ],
  "approaches": "approaches.json",
  "figures": "figures.json",

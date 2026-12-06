@@ -9534,6 +9534,848 @@
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6389310/"
     }
    ]
+  },
+  {
+   "id": "frontal_tumour",
+   "specimen": "approaches_head.glb",
+   "title": "Frontal convexity & parasagittal tumour craniotomy",
+   "cat": "Cranial",
+   "side": "left",
+   "summary": "Pre-rolandic left frontal craniotomy tailored to intrinsic gliomas or parasagittal/convexity meningiomas anterior to the motor strip, balancing extent of resection against the superior sagittal sinus, frontal aslant tract, SMA, and inferior frontal speech cortex.",
+   "indications": [
+    "Frontal convexity and pre-rolandic high-grade or low-grade gliomas",
+    "Anterior/middle-third parasagittal or convexity meningiomas",
+    "Solitary frontal brain metastases requiring en-bloc excision"
+   ],
+   "position": "Supine in 3-pin Mayfield clamp with head elevated ~15–20° above the heart, neutral or gently turned 15–30° away so the planned frontal corridor sits uppermost. Place the single pin contralateral and dual pins ipsilaterally behind the posterior hairline flap margin, avoiding the frontal sinus, temporal squama, and planned burr-hole zone.",
+   "steps": [
+    {
+     "h": "Five-question imaging review",
+     "t": "Before shaving or pinning, confirm five scan questions: exact side and relationship to midline/SSS; location relative to the precentral gyrus (SFS–precentral T-sign and hand-knob omega sign) and Broca pars opercularis; deep extension toward the frontal aslant tract (FAT), IFOF, or corticospinal tract; venous bridging veins on MRV/CTV; and whether the frontal sinus extends beneath the inferior flap cut.",
+     "reveal": [
+      "incision"
+     ]
+    },
+    {
+     "h": "Hairline curvilinear or coronal incision",
+     "t": "Mark the midline, coronal suture, and Taylor–Haughton superior Rolandic point (~2 cm behind the 50% nasion–inion midpoint). Plan a curved frontal or unilateral Souttar-style incision behind the hairline, preserving the superficial temporal and supraorbital vascular pedicles.",
+     "reveal": [
+      "incision"
+     ]
+    },
+    {
+     "h": "Navigation check & skull landmarks",
+     "t": "Verify neuronavigation accuracy against bony landmarks (nasion, bregma, orbital rim) prior to draping and again after bone exposure. Keep the reference star rigid and avoid relying on scalp surface matching after skin retraction.",
+     "reveal": [
+      "incision"
+     ]
+    },
+    {
+     "h": "Pre-rolandic burr holes & bone flap",
+     "t": "Place burr holes clear of the superior sagittal sinus (or over a non-eloquent lateral margin first, stripping epidural dura safely with a Penfield No. 3 dissector before crossing near midline). Leave adequate margin behind the frontal sinus—or cranialise and exenterate mucosa with pericranium if inadvertently breached.",
+     "reveal": [
+      "incision",
+      "bone"
+     ]
+    },
+    {
+     "h": "Durotomy & venous preservation",
+     "t": "Open the dura in a C-shaped curve hinged toward the superior sagittal sinus so cortical parasagittal bridging veins stay protected beneath the dural leaf; if a meningioma attaches to the dura, devascularise dural feeders early.",
+     "reveal": [
+      "incision",
+      "bone"
+     ]
+    },
+    {
+     "h": "Cortical mapping & sulcal corridor",
+     "t": "Confirm the central sulcus (N20 SSEP phase reversal or direct cortical stimulation) and dominant inferior frontal speech sites before corticectomy. Enter via the superior frontal sulcus or thinned gyral crest, tracking white-matter depth toward the frontal aslant tract and CST while accounting for CSF-loss brain shift.",
+     "reveal": [
+      "incision",
+      "bone",
+      "corridor"
+     ]
+    },
+    {
+     "h": "Margin check, haemostasis & closure",
+     "t": "Inspect the cavity with white light, 405 nm 5-ALA fluorescence (if HGG), or saline-filled intraoperative ultrasound; achieve gentle cavity haemostasis (avoiding aggressive pial bipolar), confirm normotension/Valsalva, close dura watertight, plate bone, and close galea/skin.",
+     "reveal": [
+      "incision",
+      "bone"
+     ]
+    }
+   ],
+   "risks": [
+    {
+     "label": "Superior sagittal sinus & bridging veins",
+     "match": "superior sagittal sinus",
+     "why": "Laceration causes rapid haemorrhage and venous air embolism; never coagulate the sinus wall—flood with saline, apply gelatin-thrombin patch + gentle tamponade, alert anaesthesia, and preserve Rolandic bridging veins."
+    },
+    {
+     "label": "Left precentral gyrus & superior Rolandic point",
+     "match": "left precentral gyrus|Surface projection: Superior Rolandic point \\(left\\)",
+     "why": "Posterior margin of frontal resection; verify with MRI signs and intraoperative SSEP phase reversal / DCS rather than surface craniometrics alone."
+    },
+    {
+     "label": "Frontal aslant tract (FAT)",
+     "match": "Frontal aslant tract L",
+     "why": "Connects SMA to inferior frontal gyrus; injury causes speech initiation arrest and transient SMA syndrome."
+    },
+    {
+     "label": "Left corticospinal tract",
+     "match": "Corticospinal tract L",
+     "why": "Posterior-deep white-matter limit; subcortical monopolar stimulation uses the ~1 mA per 1 mm proximity guide."
+    },
+    {
+     "label": "Left inferior frontal gyrus (Broca)",
+     "match": "opercular part of left inferior frontal gyrus|triangular part of left inferior frontal gyrus",
+     "why": "Dominant posterolateral frontal speech cortex; map awake before resecting lateral frontal opercular lesions."
+    },
+    {
+     "label": "Pericallosal & ACA branches",
+     "match": "Anterior cerebral arteries A1-A2",
+     "why": "Vulnerable on the medial interhemispheric wall during deep medial frontal or falcine dissections."
+    }
+   ],
+   "pearls": [
+    "Open dura hinged toward the superior sagittal sinus so bridging veins remain draped and shielded.",
+    "Keep frontal sinus entry in mind on preoperative sagittal CT/T1; if breached, strip all mucosa, plug the nasofrontal duct, and vascularise with a pericranial flap.",
+    "Use subpial resection against eloquent precentral or opercular gyri to preserve pial arteries of passage."
+   ],
+   "pitfalls": [
+    "Placing a burr hole directly over the sagittal sinus without adequate dural stripping.",
+    "Trusting surface craniometrics alone when tumour mass effect shifts the central sulcus anteriorly or posteriorly.",
+    "Over-coagulating cortical pial vessels, causing postoperative ischaemic motor or speech deficits."
+   ],
+   "schematic": "Left pre-rolandic convexity bone flap, hairline incision, and superior-frontal-sulcal corridor constructed on the composite approaches skull for tumour teaching.",
+   "meshes": [
+    {
+     "name": "Approach: frontal tumour — bone flap",
+     "tag": "bone"
+    },
+    {
+     "name": "Approach: frontal tumour — skin incision",
+     "tag": "incision"
+    },
+    {
+     "name": "Approach: frontal tumour — frontal-sulcal corridor",
+     "tag": "corridor"
+    }
+   ],
+   "target": [
+    -28.0,
+    120.0,
+    -40.0
+   ],
+   "eye": [
+    -155.0,
+    230.0,
+    -175.0
+   ],
+   "refs": [
+    {
+     "title": "Craniotomy — StatPearls (NCBI Bookshelf)",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK560922/"
+    },
+    {
+     "title": "5-ALA Fluorescence-Guided Glioma Resection (Stummer et al.) — PubMed Central",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3949236/"
+    }
+   ]
+  },
+  {
+   "id": "temporal_tumour",
+   "specimen": "approaches_head.glb",
+   "title": "Dominant temporal & peri-sylvian tumour craniotomy",
+   "cat": "Cranial",
+   "side": "left",
+   "summary": "Low left temporal / frontotemporal craniotomy flush with the middle cranial fossa floor for temporal gliomas, metastases, and peri-sylvian tumours—highlighting facial nerve (CN VII) protection in temporalis elevation, vein of Labbé preservation, and awake language / Meyer's loop boundaries.",
+   "indications": [
+    "Dominant temporal glioblastoma, low-grade glioma, or metastasis",
+    "Temporal horn / mesial temporal or anterior peri-insular tumours",
+    "Lateral temporal convexity meningiomas abutting the sphenoid ridge or middle fossa"
+   ],
+   "position": "Supine with an ipsilateral shoulder bolster and head turned ~60–80° away, gently tilted slightly downward or neutral so the zygomatic arch and squamous temporal surface sit horizontally uppermost. Place pins outside the thin squamous temporal bone (contralateral frontal/parietal and ipsilateral posterior mastoid-occipital corridor, clear of the question-mark flap).",
+   "steps": [
+    {
+     "h": "Question-mark incision & tragus landmarks",
+     "t": "Start ~1 cm anterior to the tragus at the upper border of the zygomatic root (staying close to the tragus to spare the frontal branch of CN VII and STA trunk), curve posteriorly above the pinna past the posterior tumour margin, and sweep anteriorly behind the hairline.",
+     "reveal": [
+      "incision"
+     ]
+    },
+    {
+     "h": "Temporalis fascia & CN VII preservation",
+     "t": "Reflect the scalp and elevate the temporalis muscle via interfascial or subfascial dissection (or myocutaneous flap) to shield the frontotemporal branch of CN VII within the superficial temporal fat pad; detach muscle inferiorly without cauterising deep temporal arteries excessively.",
+     "reveal": [
+      "incision"
+     ]
+    },
+    {
+     "h": "Middle fossa floor craniotomy",
+     "t": "Place burr holes (keyhole/posterior temporal) and turn a low temporal or frontotemporal bone flap. Drill or rongeur the inferior temporal squama flush with the middle cranial fossa floor (zygomatic root level) and inspect the posterior margin against the transverse–sigmoid sinus junction.",
+     "reveal": [
+      "incision",
+      "bone"
+     ]
+    },
+    {
+     "h": "Durotomy & vein of Labbé check",
+     "t": "Open dura curvilinearly based anteriorly or inferiorly while watching for the vein of Labbé draining posteriorly from the Sylvian system into the transverse sinus; avoid stretching or coagulating bridging temporal veins.",
+     "reveal": [
+      "incision",
+      "bone"
+     ]
+    },
+    {
+     "h": "Awake language & Sylvian orientation",
+     "t": "Before entering dominant superior or middle temporal cortex, map naming, repetition, and reading with bipolar/monopolar DES. Identify the Sylvian fissure superiorly (protecting M2/M3 MCA branches) and use the superior temporal sulcus or subpial gyral corridor.",
+     "reveal": [
+      "incision",
+      "bone",
+      "corridor"
+     ]
+    },
+    {
+     "h": "Deep white-matter limits (AF, IFOF, Meyer's loop)",
+     "t": "Track posterosuperiorly for the arcuate fasciculus / SLF III (phonemic paraphasias), superomedially along the temporal stem for the IFOF (semantic paraphasias) and uncinate fasciculus, and along the roof of the temporal horn for Meyer's loop (contralateral superior quadrantanopia).",
+     "reveal": [
+      "incision",
+      "bone",
+      "corridor"
+     ]
+    },
+    {
+     "h": "Haemostasis, air cells & closure",
+     "t": "Wax any opened mastoid or temporal squama air cells to prevent CSF otorrhoea, perform gentle cavity haemostasis (preserving en-passage MCA vessels), close dura watertight, re-suspend temporalis anatomically to prevent hollowing, and close scalp.",
+     "reveal": [
+      "incision",
+      "bone"
+     ]
+    }
+   ],
+   "risks": [
+    {
+     "label": "Dominant STG / STS / MTG cortex",
+     "match": "left superior temporal gyrus|left middle temporal gyrus|left superior temporal sulcus",
+     "why": "Posterior temporal language network; requires awake stimulation mapping rather than fixed distance assumptions."
+    },
+    {
+     "label": "Arcuate fasciculus & SLF III (dorsal stream)",
+     "match": "Arcuate fasciculus L|Superior longitudinal fasciculus III L",
+     "why": "Subcortical stimulation causes phonemic paraphasias and conduction aphasia; deep posterosuperior boundary."
+    },
+    {
+     "label": "IFOF & uncinate fasciculus (ventral stream)",
+     "match": "Inferior fronto-occipital fasciculus L|Uncinate fasciculus L",
+     "why": "Run through the temporal stem/extreme capsule; IFOF stimulation triggers semantic paraphasias."
+    },
+    {
+     "label": "Left optic radiation (Meyer's loop)",
+     "match": "Optic radiation L",
+     "why": "Courses anteriorly over the temporal horn roof; injury produces contralateral superior quadrantanopia (pie-in-the-sky)."
+    },
+    {
+     "label": "Left MCA branches",
+     "match": "Left middle cerebral artery M1-M2",
+     "why": "Course in the Sylvian fissure superiorly; preserve cortical M2/M3 vessels of passage during subpial dissection."
+    },
+    {
+     "label": "Transverse & sigmoid sinuses / vein of Labbé",
+     "match": "Left transverse sinus|Left sigmoid sinus",
+     "why": "Posterior-inferior dural venous limits; obstructing venous outflow causes severe temporal venous infarction."
+    },
+    {
+     "label": "Left temporalis & CN VII frontal branch",
+     "match": "left temporalis muscle",
+     "why": "Subfascial or interfascial dissection protects CN VII frontal branches and reduces postoperative temporalis atrophy."
+    }
+   ],
+   "pearls": [
+    "Making the inferior bone margin truly flush with the middle cranial fossa floor eliminates overhanging bone and avoids upward temporal retraction.",
+    "In awake dominant temporal resection, semantic paraphasias signal proximity to the IFOF along the temporal stem, whereas phonemic errors signal the dorsal arcuate/SLF stream.",
+    "Check bone edges near the mastoid root and middle fossa floor carefully for opened air cells before closure."
+   ],
+   "pitfalls": [
+    "Driving a Mayfield skull pin directly through thin squamous temporal bone.",
+    "Carrying the incision >1.5 cm anterior to the tragus and dividing the frontal branch of the facial nerve.",
+    "Coagulating or avulsing the vein of Labbé along the posterior-inferior temporal lobe."
+   ],
+   "schematic": "Left dominant temporal craniotomy, question-mark scalp incision, and STS transsulcal corridor built on the composite approaches skull.",
+   "meshes": [
+    {
+     "name": "Approach: temporal tumour — bone flap",
+     "tag": "bone"
+    },
+    {
+     "name": "Approach: temporal tumour — skin incision",
+     "tag": "incision"
+    },
+    {
+     "name": "Approach: temporal tumour — temporal-transsulcal corridor",
+     "tag": "corridor"
+    }
+   ],
+   "target": [
+    -50.0,
+    80.0,
+    4.0
+   ],
+   "eye": [
+    -225.0,
+    125.0,
+    -35.0
+   ],
+   "refs": [
+    {
+     "title": "Awake Craniotomy & Language Tractography — StatPearls (NCBI Bookshelf)",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK572053/"
+    },
+    {
+     "title": "Subtemporal & Lateral Temporal Corridors — PMC Review",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10532642/"
+    }
+   ]
+  },
+  {
+   "id": "parietal_tumour",
+   "specimen": "approaches_head.glb",
+   "title": "Parietal & intraparietal transsulcal tumour craniotomy",
+   "cat": "Cranial",
+   "side": "left",
+   "summary": "Left post-rolandic parietal craniotomy using an intraparietal sulcus or gyral corridor behind the postcentral sensory strip—balancing tumour removal against sensorimotor cortex, Gerstmann angular/supramarginal cortex, arcuate/SLF fibres, and dorsal optic radiation.",
+   "indications": [
+    "Parietal gliomas and metastases behind the postcentral gyrus",
+    "Intraparietal transsulcal corridor to the lateral ventricular atrium / trigone",
+    "Posterior parasagittal or convexity parietal meningiomas"
+   ],
+   "position": "Lateral (three-quarter prone / park-bench) or supine with high ipsilateral shoulder roll and head turned so the parietal eminence is uppermost and venous drainage stays unobstructed above heart level. Keep Mayfield pins away from the parietal flap, transverse sinus, and squamous temporal bone.",
+   "steps": [
+    {
+     "h": "Post-rolandic planning & Taylor–Haughton mark",
+     "t": "Plot the superior Rolandic point (~2 cm behind the 50% nasion–inion midpoint) and verify the central sulcus and postcentral sulcus on axial/sagittal MRI (pars marginalis bracket sign, hand-knob sign). Define the target corridor along the intraparietal sulcus.",
+     "reveal": [
+      "incision"
+     ]
+    },
+    {
+     "h": "Horseshoe or linear parietal incision",
+     "t": "Design a U-shaped horseshoe flap based inferiorly (preserving occipital/posterior auricular blood supply) or an oblique linear incision centred over the lesion and postcentral margin.",
+     "reveal": [
+      "incision"
+     ]
+    },
+    {
+     "h": "Parietal bone flap & venous safety",
+     "t": "Turn a bone flap posterior to the postcentral gyrus while respecting the superior sagittal sinus medially (keep burr holes lateral to the sinus unless deliberately crossing) and avoiding avulsion of parietal emissary/diploic veins.",
+     "reveal": [
+      "incision",
+      "bone"
+     ]
+    },
+    {
+     "h": "Durotomy & central-sulcus confirmation",
+     "t": "Open dura gently, inspect for Pacchionian granulations and vein of Trolard bridging into the SSS, and confirm the postcentral sensory / precentral motor boundary via N20 SSEP phase reversal or cortical stimulation.",
+     "reveal": [
+      "incision",
+      "bone"
+     ]
+    },
+    {
+     "h": "Intraparietal sulcus transsulcal corridor",
+     "t": "Open arachnoid over the intraparietal sulcus gently with sharp microdissection and cottonoids rather than retracting across the postcentral crown; preserve sulcal cortical arteries and deepen toward the lesion or ventricular atrium.",
+     "reveal": [
+      "incision",
+      "bone",
+      "corridor"
+     ]
+    },
+    {
+     "h": "White-matter limits: optic radiation & SLF",
+     "t": "Protect the dorsal parietal optic radiation (injury causes contralateral inferior quadrantanopia), deep SLF II/III and arcuate fibres (awake naming/reading/praxis mapping on dominant side), and anterior corticospinal fibres.",
+     "reveal": [
+      "incision",
+      "bone",
+      "corridor"
+     ]
+    },
+    {
+     "h": "Cavity inspection & closure",
+     "t": "Check the resection walls for residual tumour (iUS/5-ALA/QEVO angled endoscope around blind sulcal corners), ensure meticulous normotensive haemostasis, close dura watertight, and replace bone.",
+     "reveal": [
+      "incision",
+      "bone"
+     ]
+    }
+   ],
+   "risks": [
+    {
+     "label": "Left postcentral gyrus & superior Rolandic point",
+     "match": "left postcentral gyrus|Surface projection: Superior Rolandic point \\(left\\)",
+     "why": "Anterior boundary of parietal resection; injury causes contralateral agraphesthesia, astereognosis, and sensory gait ataxia."
+    },
+    {
+     "label": "Intraparietal sulcus, supramarginal & angular cortex",
+     "match": "left intraparietal sulcus|left supramarginal gyrus|left inferior parietal lobule",
+     "why": "Dominant inferior parietal injury produces Gerstmann tetrad (agraphia, acalculia, finger agnosia, L–R disorientation), conduction aphasia, or apraxia; non-dominant injury causes hemispatial neglect."
+    },
+    {
+     "label": "Dorsal optic radiation",
+     "match": "Optic radiation L",
+     "why": "Superior/parietal fibres sweep around the lateral aspect of the atrium; injury causes contralateral inferior quadrantanopia."
+    },
+    {
+     "label": "SLF II / III & arcuate fasciculus",
+     "match": "Superior longitudinal fasciculus II L|Superior longitudinal fasciculus III L|Arcuate fasciculus L",
+     "why": "Subcortical association tracts mediating visuospatial attention and phonological/articulatory language."
+    },
+    {
+     "label": "Left corticospinal tract",
+     "match": "Corticospinal tract L",
+     "why": "Anterior-deep subcortical boundary beneath the central sulcus."
+    },
+    {
+     "label": "Superior sagittal sinus & vein of Trolard",
+     "match": "superior sagittal sinus",
+     "why": "Medial venous boundary; preserve large parietal bridging veins draining into the middle-posterior SSS."
+    }
+   ],
+   "pearls": [
+    "Remember the visual-field rule: temporal lobe optic radiation (Meyer's loop) injury gives a contralateral UPPER quadrantanopia, whereas parietal optic radiation injury gives a contralateral LOWER quadrantanopia.",
+    "Opening the intraparietal sulcus (IPS) shortens the trajectory to deep parietal and atrial lesions while sparing the somatosensory gyral crown.",
+    "Keep cottonoids over exposed cortex and monitor venous filling if bridging veins cross the medial edge of the dural opening."
+   ],
+   "pitfalls": [
+    "Confusing the postcentral sulcus with the central sulcus when mass effect effaces sulcal landmarks.",
+    "Disrupting bridging veins entering the middle-third SSS, risking haemorrhagic venous infarction.",
+    "Failing to update neuronavigation mentally or with iUS once CSF leaves the atrium or resection cavity."
+   ],
+   "schematic": "Left post-rolandic parietal craniotomy, horseshoe scalp flap, and intraparietal transsulcal corridor built on the composite approaches skull.",
+   "meshes": [
+    {
+     "name": "Approach: parietal tumour — bone flap",
+     "tag": "bone"
+    },
+    {
+     "name": "Approach: parietal tumour — skin incision",
+     "tag": "incision"
+    },
+    {
+     "name": "Approach: parietal tumour — intraparietal sulcus corridor",
+     "tag": "corridor"
+    }
+   ],
+   "target": [
+    -38.0,
+    112.0,
+    48.0
+   ],
+   "eye": [
+    -195.0,
+    205.0,
+    150.0
+   ],
+   "refs": [
+    {
+     "title": "Parietal Transsulcal & Atrial Corridors — StatPearls (NCBI Bookshelf)",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK560922/"
+    }
+   ]
+  },
+  {
+   "id": "craniometrics_rolandic",
+   "specimen": "skull_bones.glb",
+   "title": "Craniometric keypoints & Taylor–Haughton Rolandic transfer",
+   "mode": "pathway",
+   "cat": "Pathways",
+   "side": "bilateral",
+   "viewDir": [
+    -0.85,
+    0.35,
+    -0.38
+   ],
+   "viewR": 8.5,
+   "ytq": "craniometrics skull landmarks",
+   "summary": "From surface bone landmarks to deep functional boundaries: step through key craniometric keypoints and sutures on the 20-bone skull, derive the Taylor–Haughton Rolandic and Sylvian projections, and review why surface landmarks must always be verified against MRI and theatre mapping.",
+   "context": [
+    [
+     "bone$",
+     0.3
+    ],
+    [
+     "suture",
+     0.55
+    ],
+    [
+     "keypoint:",
+     0.45
+    ]
+   ],
+   "steps": [
+    {
+     "h": "1 · Nasion & glabella (anterior zero)",
+     "t": "Nasion (frontonasal suture depression at the bridge of the nose) anchors the anterior end of the nasion–inion midline arc. Just superiorly, the glabella marks the brow prominence—and warns of the underlying frontal sinus extent before any anterior frontal flap.",
+     "lesion": "Keypoint: Nasion|Keypoint: Glabella|Frontonasal suture"
+    },
+    {
+     "h": "2 · Bregma & coronal suture",
+     "t": "Bregma is the junction of the coronal and sagittal sutures, typically ~12–13 cm posterior to nasion (~4–5 cm anterior to the central sulcus at the midline!). Kocher point lies ~11 cm posterior to nasion and 3 cm lateral, safely pre-coronal and clear of the motor strip.",
+     "lesion": "Keypoint: Bregma|Coronal suture"
+    },
+    {
+     "h": "3 · Taylor–Haughton superior Rolandic point",
+     "t": "Along the nasion–inion midline arc (typically 32–36 cm in adults), take the 50% midpoint and move 2.0 cm (~55–56% of the arc) posteriorly to estimate the Superior Rolandic Point—the upper end of the central sulcus behind bregma.",
+     "lesion": "Sagittal suture|Keypoint: Bregma|Keypoint: Lambda"
+    },
+    {
+     "h": "4 · Pterion, keyhole & Sylvian line",
+     "t": "Pterion (~3 cm behind the frontozygomatic suture, 2 fingerbreadths above zygoma) overlies the anterior branch of the middle meningeal artery and Sylvian stem. The MacCarty keyhole (~1 cm behind frontozygomatic suture) opens both anterior fossa and orbit. The Taylor–Haughton Sylvian line joins the lateral orbital angle to the 75% nasion–inion point.",
+     "lesion": "Keypoint: Pterion|Keypoint: Keyhole, MacCarty|Keypoint: Frontozygomatic suture|Sphenoparietal suture"
+    },
+    {
+     "h": "5 · Inferior Rolandic point & mastoid/asterion",
+     "t": "A vertical line upward from the mandibular condyle / pre-auricular depression intersects the Sylvian line at the Inferior Rolandic Point. Posteriorly, inion marks the torcula/external occipital protuberance and asterion approximates the transverse–sigmoid sinus junction (with ~1–2 cm anatomical variability).",
+     "lesion": "Keypoint: Asterion|Keypoint: Inion|Keypoint: Mastoid tip|Occipitomastoid suture"
+    },
+    {
+     "h": "6 · Limit of surface landmarks",
+     "t": "Individual cranial size, tumour mass effect, and sulcus curvature shift the true central sulcus relative to bone rules by >1 cm. Always verify on MRI (superior frontal sulcus–precentral T-sign, hand-knob omega, pars marginalis bracket, thicker motor cortex) and confirm in theatre with neuronavigation, N20 SSEP phase reversal, or direct cortical stimulation.",
+     "lesion": "Frontal bone|Left parietal bone|Left temporal bone"
+    }
+   ],
+   "riskLabel": "Landmark → surgical significance",
+   "risks": [
+    {
+     "label": "Bregma & coronal suture",
+     "match": "Keypoint: Bregma",
+     "why": "Sits anterior to the primary motor strip; Kocher EVD sits just anterior to the coronal suture."
+    },
+    {
+     "label": "Pterion & MacCarty keyhole",
+     "match": "Keypoint: Pterion|Keypoint: Keyhole, MacCarty",
+     "why": "Frontotemporal burr-hole reference over the sphenoid ridge and anterior middle meningeal artery."
+    },
+    {
+     "label": "Asterion & inion",
+     "match": "Keypoint: Asterion|Keypoint: Inion",
+     "why": "Posterior-fossa venous sinus guides; verify transverse–sigmoid junction with navigation or gradual drilling."
+    },
+    {
+     "label": "Squamous temporal bone",
+     "match": "Left temporal bone",
+     "why": "Thin bone—never place Mayfield pins through the temporal squama."
+    }
+   ],
+   "pearls": [
+    "Open the Tumour OR studio (O key -> Rolandic tab) to calculate Taylor–Haughton 50%, +2 cm Superior Rolandic, and 75% Sylvian distances interactively.",
+    "Switch to the 3D Pins tab inside Tumour OR (O key) to practise clicking Safe vs Avoid Mayfield clamp pin sites directly on this 3D skull."
+   ],
+   "pitfalls": [
+    "Using asterion blindly as an exact point for the transverse–sigmoid junction instead of drilling gradually with neuronavigation.",
+    "Mistaking the 50% nasion–inion point for the central sulcus without adding the posterior +2 cm offset."
+   ],
+   "schematic": "Keypoints and suture bands derived from BodyParts3D bone junctions; Taylor–Haughton projections are teaching approximations.",
+   "refs": [
+    {
+     "title": "Craniotomy Landmarks & Pterion — StatPearls (NCBI Bookshelf)",
+     "url": "https://www.ncbi.nlm.nih.gov/books/NBK560922/"
+    }
+   ]
+  },
+  {
+   "id": "gbm_resection_5ala",
+   "specimen": "case_gbm_upenn002.glb",
+   "title": "Glioblastoma 3-zone architecture & 5-ALA fluorescence",
+   "mode": "pathway",
+   "cat": "Pathways",
+   "side": "right",
+   "viewDir": [
+    0.95,
+    0.28,
+    -0.15
+   ],
+   "viewR": 7.0,
+   "ytq": "5-ALA glioblastoma resection",
+   "summary": "Compartment-by-compartment surgical walkthrough of a right temporal-insular glioblastoma (UPenn-GBM), integrating 3-zone radiological architecture with 5-ALA fluorescence-guided resection, functional mapping limits, and cavity adjuncts.",
+   "context": [
+    [
+     "brain surface",
+     0.16
+    ],
+    [
+     "peritumoural oedema",
+     0.24
+    ],
+    [
+     "enhancing tumour",
+     0.45
+    ],
+    [
+     "necrotic",
+     0.45
+    ]
+   ],
+   "steps": [
+    {
+     "h": "1 · Surgical corridor & orientation",
+     "t": "Map the right temporal-insular glioblastoma against the Sylvian fissure, M2 MCA branches, deep lenticulostriates, and posterior corticospinal tract before corticectomy. Once CSF drains and debulking starts, brain shift invalidates initial navigation by 5–15 mm.",
+     "lesion": "Brain surface"
+    },
+    {
+     "h": "2 · Enhancing tumour & vivid 5-ALA PpIX fluorescence",
+     "t": "Administering 5-ALA (20 mg/kg PO ~3 hours before anaesthesia) drives selective protoporphyrin IX (PpIX) accumulation in proliferating high-grade glioma cells. Under 405 nm blue-violet light, dense enhancing tumour glows lava-red—doubling complete contrast-enhancing resection rates (Stummer trial: ~65% vs ~36%).",
+     "lesion": "Enhancing tumour"
+    },
+    {
+     "h": "3 · Necrotic / non-enhancing core",
+     "t": "The hypointense necrotic core contains hypocellular/liquefied tissue and minimal PpIX fluorescence. Debulk internally with suction/CUSA to achieve decompression, avoiding aggressive outward traction until margins are defined.",
+     "lesion": "Necrotic"
+    },
+    {
+     "h": "4 · Infiltrative FLAIR zone & vague pink fluorescence",
+     "t": "Surrounding T2/FLAIR hyperintensity harbours infiltrating glioma cells (showing faint/vague pink PpIX fluorescence at lower cellular density) intermingled with functional white matter. Toggle Blue-Violet 5-ALA mode inside Tumour OR (O key) to see how each zone behaves.",
+     "lesion": "Peritumoural oedema"
+    },
+    {
+     "h": "5 · False negatives, functional limits & haemostasis",
+     "t": "Never forget two critical rules: (1) Blood film, cottonoids, overhanging cortical lips, low-grade non-enhancing clones, and photobleaching hide true 5-ALA glow (irrigate and re-inspect with iUS or 45° QEVO endoscope); (2) Fluorescence shows tumour, NOT function—stop immediately at positive subcortical motor/language stimulation even if vivid red remains.",
+     "lesion": "Enhancing tumour|Peritumoural oedema"
+    }
+   ],
+   "riskLabel": "Compartment → surgical action",
+   "risks": [
+    {
+     "label": "Enhancing tumour (PpIX red)",
+     "match": "Enhancing tumour",
+     "why": "Primary resection target; inspect hidden corners under overhangs with angled QEVO or saline-filled iUS."
+    },
+    {
+     "label": "Necrotic core",
+     "match": "Necrotic",
+     "why": "Low/absent fluorescence; internal debulking relieves mass effect and warns of brain-shift drift."
+    },
+    {
+     "label": "Peritumoural FLAIR infiltration",
+     "match": "Peritumoural oedema",
+     "why": "Overlaps functional white matter; resect supramarginally only where stimulation and tractography confirm safety."
+    }
+   ],
+   "pearls": [
+    "Open Tumour OR (O key -> 5-ALA & OR tab) and click Blue-Violet 405 nm on this GBM specimen to simulate intraoperative 5-ALA fluorescence in 3D.",
+    "Keep patients protected from strong sunlight and bright theatre lights for 24 hours after 5-ALA administration to prevent skin/retinal phototoxicity."
+   ],
+   "pitfalls": [
+    "Resecting vivid red tissue into eloquent corticospinal or arcuate fibres—function always overrides fluorescence.",
+    "Leaving haemostatic matrix or blood clots over a cavity wall and mistaking darkness under blue light for complete resection."
+   ],
+   "schematic": "UPenn-GBM de-identified 3-compartment segmentation illustrating pre-operative zones and intraoperative 5-ALA fluorescence principles.",
+   "refs": [
+    {
+     "title": "5-ALA Fluorescence-Guided Surgery in Malignant Glioma (Stummer et al.) — PubMed Central",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3949236/"
+    }
+   ]
+  },
+  {
+   "id": "c7t_segmentation",
+   "specimen": "cerebrum7t_glasgow.glb",
+   "title": "CEREBRUM-7T 0.63 mm volumetric 7T brain classes",
+   "mode": "pathway",
+   "cat": "Pathways",
+   "side": "bilateral",
+   "viewDir": [
+    -0.95,
+    0.25,
+    -0.25
+   ],
+   "viewR": 7.5,
+   "ytq": "7T MRI brain segmentation",
+   "summary": "Explore the 6-tissue volumetric architecture of CEREBRUM-7T (0.63 mm isotropic 7T MP2RAGE MRI from QEUH Glasgow, OpenNeuro ds003642): single-pass out-of-the-scanner segmentation resolving cortical grey ribbon, white-matter arborisation, basal ganglia, ventricles, cerebellum, and brainstem without template warping.",
+   "context": [
+    [
+     "cerebral grey matter cortex",
+     0.16
+    ],
+    [
+     "cerebral white matter",
+     0.22
+    ]
+   ],
+   "steps": [
+    {
+     "h": "1 · 0.63 mm cortical grey-matter ribbon (Class 1)",
+     "t": "CEREBRUM-7T segments whole-brain 7T MP2RAGE volumes at native 0.63 mm isotropic resolution (256 × 352 × 224 voxels) in seconds without registration to an average template, preserving true patient-specific sulcal banks and gyral crowns.",
+     "lesion": "cerebral grey matter cortex"
+    },
+    {
+     "h": "2 · Subcortical white-matter arborisation (Class 3)",
+     "t": "Fine white-matter blades penetrate every gyral crest and converge toward the corona radiata and internal capsule. Comparing individual white-matter cores against adjacent eloquent cortex underpins transsulcal vs subpial corridor design.",
+     "lesion": "cerebral white matter arborisation"
+    },
+    {
+     "h": "3 · Basal ganglia — striatum & pallidum (Class 2)",
+     "t": "Deep subcortical grey nuclei (caudate, putamen, globus pallidus) sit cleanly inside the white-matter envelope—forming the medial deep safety boundary in insular and frontotemporal tumour surgery.",
+     "lesion": "basal ganglia"
+    },
+    {
+     "h": "4 · Lateral, third & fourth ventricles (Class 4)",
+     "t": "High-field 7T contrast delineates the full ventricular tree (frontal, temporal, and occipital horns, third and fourth ventricles). Ventricular entry during tumour resection is the chief driver of sudden CSF-loss brain shift.",
+     "lesion": "ventricles"
+    },
+    {
+     "h": "5 · Cerebellum (Class 5)",
+     "t": "Ultra-high-resolution cerebellar contour along the tentorium and posterior fossa, framing supracerebellar, retrosigmoid, and telovelar surgical corridors.",
+     "lesion": "^Cerebellum"
+    },
+    {
+     "h": "6 · Brainstem (Class 6)",
+     "t": "Midbrain, pons, and medulla segmented cleanly in native 7T space—vital for measuring extra-axial tumour mass effect and safe arachnoid dissection planes in skull-base surgery.",
+     "lesion": "^Brainstem"
+    }
+   ],
+   "riskLabel": "7T class → surgical planning role",
+   "risks": [
+    {
+     "label": "Cortical grey ribbon (Class 1)",
+     "match": "Left cerebral grey matter cortex",
+     "why": "Preserves exact sulcal entry corridors without MNI template smoothing."
+    },
+    {
+     "label": "White-matter blades (Class 3)",
+     "match": "Left cerebral white matter arborisation",
+     "why": "Defines gyral core and deep tract neighbourhood before subcortical stimulation."
+    },
+    {
+     "label": "Basal ganglia (Class 2)",
+     "match": "Left basal ganglia",
+     "why": "Medial deep boundary for insular and temporal-stem tumours."
+    },
+    {
+     "label": "Ventricular system (Class 4)",
+     "match": "ventricles",
+     "why": "Breaching the ventricular ependyma accelerates CSF egress and navigation shift."
+    }
+   ],
+   "pearls": [
+    "7T MP2RAGE (UNI + INV1/INV2) suppresses B1 inhomogeneity and gives sharp grey–white contrast directly in native subject space.",
+    "Peel one hemisphere (select cortex -> H key) or enable 2D cross-section (2 key) to inspect sub-millimetre 7T sulcal depth at true 1:1 mm scale."
+   ],
+   "pitfalls": [
+    "Assuming structural grey/white segmentation alone identifies functional eloquence—individual cortical stimulation and tractography remain essential near tumours."
+   ],
+   "schematic": "Constructed from OpenNeuro ds003642 (sub-025, CC0) 0.63 mm isotropic CEREBRUM-7T output; strictly intracranial tissues with no facial or skull surface.",
+   "refs": [
+    {
+     "title": "CEREBRUM-7T Paper (Svanera et al., Hum Brain Mapp 2021)",
+     "url": "https://doi.org/10.1002/hbm.25636"
+    },
+    {
+     "title": "CEREBRUM-7T Testing Dataset (OpenNeuro ds003642)",
+     "url": "https://openneuro.org/datasets/ds003642"
+    }
+   ]
+  },
+  {
+   "id": "c7t_eloquent_rois",
+   "specimen": "cerebrum7t_glasgow.glb",
+   "title": "7T manual eloquent ROIs (MCX, EAC, EVC, HVC, HIP)",
+   "mode": "pathway",
+   "cat": "Pathways",
+   "side": "bilateral",
+   "viewDir": [
+    -0.9,
+    0.25,
+    -0.35
+   ],
+   "viewR": 7.5,
+   "ytq": "eloquent cortex motor visual auditory hippocampus",
+   "summary": "Walk through the five expert manual 7T validation slabs from OpenNeuro ds003642 (MCX, EAC, EVC, HVC, HIP) embedded inside the CEREBRUM-7T whole-brain cortical surface—linking 7T neuroimaging benchmarks to neurosurgical eloquent-cortex preservation.",
+   "context": [
+    [
+     "cerebral grey matter cortex",
+     0.14
+    ],
+    [
+     "cerebral white matter",
+     0.18
+    ],
+    [
+     "ventricles|brainstem|cerebellum",
+     0.16
+    ]
+   ],
+   "steps": [
+    {
+     "h": "1 · Primary motor & paracentral slab (MCX)",
+     "t": "Five contiguous 0.63 mm sagittal slices manually annotated through the left paramedian motor, paracentral, and frontal cortex (~92% agreement with CEREBRUM-7T). In tumour surgery, verify this region via SFS–precentral T-sign, hand-knob omega sign, N20 SSEP phase reversal, and motor mapping.",
+     "lesion": "MCX"
+    },
+    {
+     "h": "2 · Early auditory cortex slab (EAC)",
+     "t": "Five coronal 0.63 mm slices sampling Heschl transverse temporal gyrus and the perisylvian auditory plane (~87% CNN agreement). Marks the superior temporal opercular floor immediately anterior to dominant posterior STG/STS language networks.",
+     "lesion": "EAC"
+    },
+    {
+     "h": "3 · Early visual cortex slab (EVC)",
+     "t": "Five axial 0.63 mm slices spanning the calcarine sulcus (V1/V2, ~93% CNN agreement). Occipital and posterior falcine tumour resections must respect the calcarine lips and optic radiations to avoid homonymous hemianopia.",
+     "lesion": "EVC"
+    },
+    {
+     "h": "4 · High-level visual cortex slab (HVC)",
+     "t": "Five axial 0.63 mm slices sampling ventral/lateral occipitotemporal cortex (~84% CNN agreement). Subtemporal and basal occipital tumour corridors cross close to fusiform/lingual areas mediating object, face, and word-form recognition.",
+     "lesion": "HVC"
+    },
+    {
+     "h": "5 · Hippocampus & mesial temporal slab (HIP)",
+     "t": "Five sagittal 0.63 mm slices resolving the left hippocampal formation and parahippocampal cortex (~90% CNN agreement). Directly informs mesial temporal glioma/epilepsy memory preservation and Meyer's loop proximity in the temporal horn roof.",
+     "lesion": "HIP"
+    }
+   ],
+   "riskLabel": "7T ROI → surgical preservation",
+   "risks": [
+    {
+     "label": "Primary motor cortex (MCX)",
+     "match": "MCX",
+     "why": "Confirmed via MRI hand-knob/T-sign and intraoperative SSEP/DCS."
+    },
+    {
+     "label": "Early auditory cortex (EAC)",
+     "match": "EAC",
+     "why": "Perisylvian landmark abutting dominant posterior STG language sites."
+    },
+    {
+     "label": "Early visual cortex (EVC)",
+     "match": "EVC",
+     "why": "Calcarine V1/V2 preservation prevents contralateral hemianopia."
+    },
+    {
+     "label": "High-level visual cortex (HVC)",
+     "match": "HVC",
+     "why": "Ventral occipitotemporal cortex at risk in subtemporal/occipital retraction."
+    },
+    {
+     "label": "Hippocampus (HIP)",
+     "match": "HIP",
+     "why": "Dominant memory hub; Meyer's loop courses directly over the temporal horn roof."
+    }
+   ],
+   "pearls": [
+    "Notice how each manual 7T annotation is a 5-slice (~3.15 mm) slab used in ds003642 to benchmark CNN cortical fidelity in challenging high-curvature sulcal regions.",
+    "Combine this 7T structural benchmark with the Tumour OR DTI and Rolandic tabs (O key) to connect surface landmarks, cortical ROIs, and deep white-matter tracts."
+   ],
+   "pitfalls": [
+    "Treating a validation slab boundary as the full anatomical extent of an eloquent gyrus—the slab samples 5 reference slices within that functional region."
+   ],
+   "schematic": "Expert 5-slice (3.15 mm) 7T manual annotation slabs from OpenNeuro ds003642 sub-025 registered identically with CEREBRUM-7T full-brain segmentations.",
+   "refs": [
+    {
+     "title": "CEREBRUM-7T Paper (Svanera et al., Hum Brain Mapp 2021)",
+     "url": "https://doi.org/10.1002/hbm.25636"
+    },
+    {
+     "title": "CEREBRUM-7T OpenNeuro ds003642",
+     "url": "https://openneuro.org/datasets/ds003642"
+    }
+   ]
   }
  ],
  "resources": [
@@ -9698,6 +10540,43 @@
    "cats": [
     "Lesion localisation",
     "Pathways"
+   ]
+  },
+  {
+   "title": "Craniotomy for Brain Tumours: Planning, Navigation & Resection (QEUH Glasgow)",
+   "url": "https://craniotomy-module.pplx.app/",
+   "note": "Trainee interactive module covering Taylor–Haughton craniometrics, Mayfield pin zones, tractography limits, 5-ALA, iUS, and QEVO.",
+   "ids": [
+    "frontal_tumour",
+    "temporal_tumour",
+    "parietal_tumour",
+    "pterional",
+    "retrosigmoid",
+    "craniometrics_rolandic",
+    "gbm_resection_5ala"
+   ],
+   "cats": [
+    "Cranial"
+   ]
+  },
+  {
+   "title": "Intraoperative Ultrasound in Neurosurgery Curriculum (QEUH Glasgow)",
+   "url": "https://ius-neurosurgery-qeuh.pplx.app/",
+   "note": "Companion neuro-oncology module on probe orientation, brain-shift compensation, saline-cavity scanning, and hyperechoic artefact pitfalls.",
+   "ids": [
+    "frontal_tumour",
+    "temporal_tumour",
+    "parietal_tumour",
+    "gbm_resection_5ala"
+   ]
+  },
+  {
+   "title": "CEREBRUM-7T: Fast & Fully-Volumetric 7T Brain Segmentation (University of Glasgow)",
+   "url": "https://rocknroll87q.github.io/cerebrum7t/",
+   "note": "0.63 mm isotropic 7T MP2RAGE cohort, pretrained weights, and open testing data on OpenNeuro (ds003642).",
+   "ids": [
+    "c7t_segmentation",
+    "c7t_eloquent_rois"
    ]
   }
  ]

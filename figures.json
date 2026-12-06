@@ -799,6 +799,44 @@
    "vert_lumb_lat",
    "disc_3",
    "sciatic"
+  ],
+  "frontal_tumour": [
+   "brain_regions",
+   "skull",
+   "meninges",
+   "brain_superior"
+  ],
+  "temporal_tumour": [
+   "brain_regions",
+   "lobes",
+   "meninges",
+   "circle_willis"
+  ],
+  "parietal_tumour": [
+   "brain_regions",
+   "brain_superior",
+   "lobes",
+   "skull_vertex"
+  ],
+  "craniometrics_rolandic": [
+   "skull",
+   "skull_vertex",
+   "brain_regions"
+  ],
+  "gbm_resection_5ala": [
+   "astrocyte",
+   "axial_bg",
+   "coronal_bg"
+  ],
+  "c7t_segmentation": [
+   "coronal_bg",
+   "axial_bg",
+   "csf"
+  ],
+  "c7t_eloquent_rois": [
+   "brain_regions",
+   "lobes",
+   "midsagittal"
   ]
  }
 }

@@ -3003,5 +3003,75 @@
   "teach": "Short frontoparietal U-shaped association fibres linking the right precentral (primary motor) and postcentral (primary somatosensory) gyri across the floor of the central sulcus, registered directly into BraDiPho right-hemisphere Specimen 12.",
   "surg": "Tight sensorimotor sensorimotor sensor-feedback loop exposed immediately upon sulcal decortication (Stage 2–3); subcortical injury beneath the central sulcus impairs fine contralateral left-hand motor dexterity.",
   "ref": "Vavassori et al., Nat Commun 2025;16:9801 (BraDiPho, CC BY-NC-SA 4.0)."
+ },
+ "left cerebral grey matter cortex (cerebrum-7t 7t)": {
+  "teach": "Left cerebral cortical grey-matter ribbon segmented directly at 0.63 mm isotropic 7T MP2RAGE resolution by the CEREBRUM-7T 3D fully volumetric CNN (Class 1, split at the interhemispheric midline) without nonlinear atlas warping. Preserves fine sulcal depth and individual cortical folding geometry.",
+  "surg": "Pre-operative sulcal-gyral mapping in dominant left-hemisphere tumour surgery relies on individual cortical anatomy rather than template averages—especially around the superior frontal sulcus, precentral hand knob, pars opercularis, and superior temporal sulcus. Toggle X-Ray or Peel (H) to inspect sub-millimetre white-matter gyral cores and manual 7T eloquent ROIs beneath.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "right cerebral grey matter cortex (cerebrum-7t 7t)": {
+  "teach": "Right cerebral cortical grey-matter ribbon segmented at 0.63 mm isotropic 7T MP2RAGE resolution by CEREBRUM-7T (Class 1, right hemisphere). Resolves deep intrasulcal banks and crown geometry from single-scan out-of-the-scanner 7T data.",
+  "surg": "Accurate grey-white boundary delineation aids planning of non-dominant frontoparietal and temporal craniotomies, transsulcal corridors, and preservation of sensorimotor and visuospatial networks.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "left cerebral white matter arborisation (cerebrum-7t 7t)": {
+  "teach": "Left subcortical white-matter arborisation (centrum semiovale, corona radiata, internal capsule blades, and gyral U-fibre cores; CEREBRUM-7T Class 3) reconstructed at 0.63 mm isotropic 7T resolution.",
+  "surg": "White-matter blades dictate subcortical functional limits during glioma resection. Because infiltrative tumour oedema degrades DTI fractional anisotropy, combining high-resolution structural white-matter anatomy with intraoperative subcortical stimulation (1 mA ≈ 1 mm CST proximity rule) remains essential.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "right cerebral white matter arborisation (cerebrum-7t 7t)": {
+  "teach": "Right subcortical white-matter arborisation segmented at 0.63 mm isotropic 7T resolution by CEREBRUM-7T (Class 3, right hemisphere), capturing fine subcortical U-fibre digitations into individual gyral crowns.",
+  "surg": "Guides orientation of transsulcal versus subpial trajectories and frames deep capsular, optic-radiation, and parietal association boundaries in right-hemisphere resections.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "left basal ganglia — striatum and pallidum (cerebrum-7t 7t)": {
+  "teach": "Left deep subcortical grey nuclei (caudate nucleus, putamen, globus pallidus, and periventricular striatal bridge; CEREBRUM-7T Class 2) segmented at 0.63 mm isotropic 7T resolution.",
+  "surg": "Forms the deep medial limit of left insular and opercular glioma resections, bounded posteriorly and medially by the posterior limb of the internal capsule and lenticulostriate perforators arising from dorsal M1.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "right basal ganglia — striatum and pallidum (cerebrum-7t 7t)": {
+  "teach": "Right deep subcortical grey nuclei (caudate nucleus, putamen, and pallidum; CEREBRUM-7T Class 2) extracted at 0.63 mm 7T resolution.",
+  "surg": "Deep anatomical limit in right insular and frontotemporal resections and primary stereotactic neighbourhood for GPi and STN functional neurosurgery.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "lateral, third and fourth ventricles (cerebrum-7t 7t)": {
+  "teach": "Internal ventricular CSF system (bilateral frontal, temporal, and occipital horns of the lateral ventricles, foramen of Monro, third ventricle, aqueduct, and fourth ventricle; CEREBRUM-7T Class 4) at 0.63 mm isotropic 7T resolution.",
+  "surg": "Entering a ventricular horn prematurely during intra-axial tumour resection accelerates CSF egress and nonlinear brain shift, degrading neuronavigation accuracy. Conversely, controlled entry into the frontal horn or atrium provides internal landmarks for deep glioma, colloid cyst, and intraventricular tumour corridors.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "cerebellum (cerebrum-7t 7t)": {
+  "teach": "Bilateral cerebellar hemispheres, folia, and midline vermis segmented as a unified posterior-fossa compartment at 0.63 mm isotropic 7T resolution (CEREBRUM-7T Class 5).",
+  "surg": "High-resolution 7T definition of the tentorial surface, cerebellomedullary fissure, and lateral hemisphere guides retrosigmoid, midline suboccipital telovelar, and supracerebellar infratentorial posterior-fossa tumour approaches.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "brainstem (cerebrum-7t 7t)": {
+  "teach": "Midbrain, pons, and medulla oblongata segmented from 0.63 mm isotropic 7T MP2RAGE MRI by CEREBRUM-7T (Class 6).",
+  "surg": "Ventral and lateral brainstem surfaces bound the prepontine and cerebellopontine cisterns in skull-base and posterior-fossa meningioma or vestibular schwannoma surgery; peritumoural pial adhesion mandates respecting the arachnoid plane.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "primary motor cortex — mcx (7t manual roi)": {
+  "teach": "Expert manual 7T cortical annotation slab (5 contiguous 0.63 mm sagittal paramedian slices, OpenNeuro ds003642 sub-025 MCX_manual) spanning the dorsal precentral, paracentral, and adjacent frontal/parietal grey ribbon used to benchmark CEREBRUM-7T in motor regions (~92% voxel agreement with the CNN).",
+  "surg": "Primary motor cortex and the precentral hand knob sit immediately anterior to the central sulcus and medial to the Taylor–Haughton superior Rolandic point (~2 cm behind the 50% nasion–inion midpoint). Confirm on MRI using the superior frontal sulcus–precentral T-sign, hand-knob omega sign, and pars marginalis bracket sign, and verify intraoperatively with N20 SSEP phase reversal and direct cortical stimulation.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "early visual cortex — evc (7t manual roi)": {
+  "teach": "Expert manual 7T cortical annotation slab (5 contiguous 0.63 mm axial occipital slices, OpenNeuro ds003642 sub-025 EVC_manual) traversing the calcarine sulcus banks (V1/V2 primary visual cortex; ~93% agreement with CEREBRUM-7T).",
+  "surg": "Occipital convexity, posterior interhemispheric, and falcotentorial resections bordering the calcarine banks risk contralateral homonymous hemianopia or macular splitting; preserve calcarine PCA branches and optic radiations terminating in the occipital pole.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "high-level visual cortex — hvc (7t manual roi)": {
+  "teach": "Expert manual 7T cortical annotation slab (5 contiguous 0.63 mm axial occipitotemporal slices, OpenNeuro ds003642 sub-025 HVC_manual) sampling ventral and lateral occipitotemporal visual association cortex (~84% agreement with CEREBRUM-7T).",
+  "surg": "Ventral occipitotemporal cortex along the fusiform and lingual gyri processes faces, colour, and written word form (visual word form area on the dominant side); basal subtemporal and occipital approaches should minimise retraction and respect the vein of Labbé.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "early auditory cortex — eac (7t manual roi)": {
+  "teach": "Expert manual 7T cortical annotation slab (5 contiguous 0.63 mm coronal slices, OpenNeuro ds003642 sub-025 EAC_manual) crossing Heschl transverse temporal gyrus and superior temporal plane (~87% agreement with CEREBRUM-7T).",
+  "surg": "Heschl gyrus sits within the Sylvian opercular plane just anterior to classical dominant posterior superior temporal language cortex; unilateral injury rarely causes deafness due to bilateral representation, but adjacent posterior STG/STS and arcuate fasciculus require awake mapping.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "hippocampus — hip (7t manual roi)": {
+  "teach": "Expert manual 7T sagittal annotation slab (5 contiguous 0.63 mm slices, OpenNeuro ds003642 sub-025 HIP_manual) resolving the hippocampal formation, parahippocampal cortex, and mesial temporal-occipital transition (~90% agreement with CEREBRUM-7T).",
+  "surg": "Dominant-hemisphere hippocampal resection carries verbal memory risk, while Meyer's loop of the optic radiation drapes over the roof of the temporal horn lateral to the amygdala and hippocampal head—putting contralateral superior quadrantanopia at risk during transcortical temporal approaches.",
+  "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
  }
 }

@@ -19,6 +19,11 @@ anatomy notes, operative approaches and pitfalls, and pointers to standard refer
   pons, medulla, cerebellum, spinal cord, C1–C7, occipital bone, vertebral arteries.
 - **SPL-PNL brain**: 327 expert-segmented MRI structures, down to individual gyri
   (the atlas's outer skin surface is removed; head and neck muscles start hidden).
+- **7T MRI brain & eloquent ROIs (`cerebrum7t_glasgow.glb`, 0.63 mm isotropic)**: CEREBRUM-7T
+  out-of-the-scanner 7T MP2RAGE 6-class volumetric segmentation (hemispherically split grey-matter
+  cortex, white-matter arborisation, and basal ganglia, plus ventricles, cerebellum and brainstem)
+  co-registered with five 5-slice expert manual 7T eloquent ROI validation slabs (`MCX`, `EAC`,
+  `EVC`, `HVC`, `HIP`) from OpenNeuro `ds003642` (CC0), plus two guided 7T walkthroughs.
 - **SPL Head & Neck CT**: skull, mandible, cervical spine, ribs, neck muscles, cartilage,
   glands, and vessels (carotids, vertebrals, subclavians, jugulars) — plus six schematic
   **craniotomy footprints** projected onto the skull surface (pterional, retrosigmoid,
@@ -61,6 +66,7 @@ anatomy notes, operative approaches and pitfalls, and pointers to standard refer
 - *Virtual structure peeling (`Hide`)*: hide individual obstructing bones, lobes or tumour compartments (`H` key or `Hide` button) and restore all hidden structures with one click.
 - *X-Ray mode (`X`)*: renders cortex, bone and soft tissue translucent so vascular trees, CSF ventricles, tracts and lesions stand out in 3D space.
 - *3D Surgical Caliper (`Measure` / `M`)*: point-to-point 3D distance (`mm`) with stereotactic `ΔR/L`, `ΔA/P`, `ΔS/I` offsets (approximate atlas scale — educational only), plus a live zoom-aware `mm` scale bar and clickable 3D **Anatomical Orientation Compass** (`R / L / A / P / S / I`).
+- *Tumour OR Studio (`Tumour OR` / `O`)*: interactive 4-tab neuro-oncological craniotomy companion paired directly with the 3D scene — (1) Taylor–Haughton Nasion–Inion Rolandic arc calculator + MRI central-sulcus sign explorer, (2) interactive 3D Mayfield 3-pin skull clamp placement checker (evaluating frontal sinus, thin squamous temporal bone, mastoid/sinus, SSS, vertex slip, flap collision, and cross-cranial opposition directly on 3D skull specimens) + registration sequence drill, (3) 6-tract white-matter 3D explorer + live DTI FA threshold sensitivity slider & QA checklist, and (4) live 3D `White Light` ↔ `Blue-Violet 405 nm (5-ALA)` fluorescence simulator, tumour margin guide, and intraoperative haemostasis matrix.
 - *Instant search (`/`)*, *Labels* (`L`), *Quiz* (Find-it and Name-it self-test with side-aware feedback), cross-linked *Related guides in this atlas* chips and one-click *Open-access reference search* links (`Radiopaedia` + `PubMed Central`) on structure cards, PNG *Snapshot* export, *3D* red-cyan anaglyph stereo, and *VR* on WebXR headsets.
 - Approach cards cite verified open-access primary literature (`StatPearls` / `PMC` / `Nature Communications`), include *Watch and learn* links across 17 curated free surgical and neuroimaging portals (`Neurosurgical Atlas`, `Rhoton`, `AO Surgery Reference`, `BraDiPho`, `Lead-DBS`, `EBRAINS Siibra`, `Radiopaedia`, etc.), and support `←` / `→` arrow-key stepping and `#specimen=<file>` / `#approach=<id>&step=<n>` deep links.
 
@@ -80,11 +86,13 @@ anatomy notes, operative approaches and pitfalls, and pointers to standard refer
   to the inner table, a smooth radial warp, then a local correction that keeps every structure
   inside the cranial cavity); HCP-1065 tracts and cranial nerves and intracranial arteries from a CC0 MRA atlas
   (Mouches & Forkert 2019) mapped from MNI space; schematic dural venous sinuses.
-- **34 guided approaches** with step-by-step cards, a surgeon's-view camera, progressive reveal
+- **37 guided approaches** (and **83 total walkthroughs** including syndromes, pathways & dissections) with step-by-step cards, a surgeon's-view camera, progressive reveal
   (incision → bone opening → corridor/trajectory) and highlighted structures at risk:
   - *Cranial:* pterional, orbitozygomatic, supraorbital keyhole, bifrontal subfrontal, anterior
     interhemispheric transcallosal, subtemporal, retrosigmoid, midline suboccipital/telovelar,
-    far-lateral, supracerebellar infratentorial.
+    far-lateral, supracerebellar infratentorial, plus left-hemisphere neuro-oncological tumour
+    craniotomies (frontal convexity/parasagittal, dominant temporal/peri-sylvian, and parietal
+    intraparietal transsulcal).
   - *Skull base & endoscopic:* endoscopic transsphenoidal, extended transplanum/transtuberculum,
     transclival, anterior petrosal (Kawase), presigmoid retrolabyrinthine, translabyrinthine, transcochlear.
   - *Ventricular & functional:* EVD at Kocher point, Keen, Frazier and Dandy points, ETV, and DBS
@@ -215,6 +223,12 @@ To convert a new MNI152 NIfTI atlas (continuous probabilistic volume or discrete
 python build_mni_glb.py --nifti volume.nii.gz --label "Atlas Name" --out overlay.glb
 ```
 
+To convert a 0.63 mm CEREBRUM-7T segmentation NIfTI + manual ROI derivatives into `cerebrum7t_glasgow.glb`:
+
+```bash
+python build_cerebrum7t_glb.py --seg sub-025_ses-003_CEREBRUM7T.nii.gz --rois derivatives/sub-025 --out cerebrum7t_glasgow.glb
+```
+
 `brain_cervical_spine.glb` is a hosted copy of the embedded core model, for the mobile page.
 
 ## Data sources & licences
@@ -247,6 +261,7 @@ python build_mni_glb.py --nifti volume.nii.gz --label "Atlas Name" --out overlay
 | Intracranial saccular aneurysms (`case_aneurysms.glb`, 5 phenotypes) | RSNA Intracranial Aneurysm 26-Class Segmentation (derived lumen contours only) | Open Research / Educational |
 | Meningioma (`case_library_meningioma.glb`, 9 cases) & Paediatric tumours (`case_peds_tumours.glb`, 5 cases) | ASNR-MICCAI BraTS Pre-op Meningioma (LaBella et al., *Sci Data* 2024) & BraTS-PEDs (Kazerooni et al.) | CC BY 4.0 |
 | Brain metastases & SRS response (`case_brain_mets.glb`, longitudinal) | PROTEAS Brain Metastases Dataset — Zenodo doi:10.5281/zenodo.17253793 | CC BY 4.0 |
+| 7T MRI brain & manual eloquent ROIs (`cerebrum7t_glasgow.glb`, 0.63 mm MP2RAGE) | CEREBRUM-7T — Svanera et al., *Hum Brain Mapp* 2021 (`doi:10.1002/hbm.25636`); OpenNeuro `ds003642` v1.1.0 (`doi:10.18112/openneuro.ds003642.v1.1.0`, QEUH Glasgow / EU HBP) | CC0 1.0 |
 
 Several datasets are **CC BY-SA**, so derived model files and this page inherit
 share-alike obligations: keep the attribution visible and redistribute under compatible
@@ -290,7 +305,7 @@ Part of the open-access neurosurgery, neuroimaging, neuro-oncology, and computat
 | **OpenNeuroAtlas** | [Open App](https://prazg.github.io/openneuroatlas/) | [`prazg/openneuroatlas`](https://github.com/prazg/openneuroatlas) | Living registry of 44 open neurosurgery & neuroimaging datasets, foundation models & MICCAI benchmarks |
 | **CNS5-Audit** | [Open App](https://prazg.github.io/cns5-audit/) | [`prazg/cns5-audit`](https://github.com/prazg/cns5-audit) | WHO CNS5 (2021) classifier, RANO 2.0 / RANO-BM / RANO-Resect calculators & CLAIM/TRIPOD+AI leakage auditor |
 | **NeuroCorridor-3D** | [Open App](https://prazg.github.io/neurocorridor-3d/) | [`prazg/neurocorridor-3d`](https://github.com/prazg/neurocorridor-3d) | Interactive 3D MNI-152 eloquent neuroanatomy, white-matter tractography & surgical corridor sandbox |
-| **3D Neurosurgical Atlas** *(this repo)* | [Open App](https://prazg.github.io/3D_Neurosurgical_Atlas/) | [`prazg/3D_Neurosurgical_Atlas`](https://github.com/prazg/3D_Neurosurgical_Atlas) | Interactive browser-based 3D atlas of craniospinal anatomy, 76 walkthroughs & neuro-oncological pathology |
+| **3D Neurosurgical Atlas** *(this repo)* | [Open App](https://prazg.github.io/3D_Neurosurgical_Atlas/) | [`prazg/3D_Neurosurgical_Atlas`](https://github.com/prazg/3D_Neurosurgical_Atlas) | Interactive browser-based 3D atlas of craniospinal anatomy, 83 walkthroughs & neuro-oncological pathology |
 | **Brain Trials Finder** | [Open App](https://prazg.github.io/brain_trials_finder/) | [`prazg/brain_trials_finder`](https://github.com/prazg/brain_trials_finder) | Discovers actively recruiting neuro-oncology clinical trials across ClinicalTrials.gov, ISRCTN, EU CTIS & WHO ICTRP |
 | **Brain Radiology FM** | [Open App](https://prazg.github.io/Brain_Radiology_FM_Portal/) | [`prazg/Brain_Radiology_FM_Portal`](https://github.com/prazg/Brain_Radiology_FM_Portal) | Interactive PACS portal & GPU runner for 28 open-weight 3D Brain MRI, Head CT & fMRI foundation models |
 | **Histology FM** | [Open App](https://prazg.github.io/Histology_FM_Portal/) | [`prazg/Histology_FM_Portal`](https://github.com/prazg/Histology_FM_Portal) | Graphical frontend & GPU runner for 55 open-weight clinical & preclinical histology foundation models |

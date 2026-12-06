@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark" />
 <meta name="theme-color" content="#0d1317" />
 <title>Advanced 3D Surgical Anatomy Atlas — Brain &amp; Spine</title>
-<meta name="description" content="Interactive 3D neurosurgical teaching portal of craniospinal anatomy, 76 guided operative approaches, lesion syndromes, white-matter pathways, Rhoton stereo plates, and neuro-oncological pathology." />
+<meta name="description" content="Interactive 3D neurosurgical teaching portal of craniospinal anatomy, 83 guided operative approaches, 7T segmentation, tumour craniotomy studio, Rhoton stereo plates, and neuro-oncological pathology." />
 <style>
   :root{
     --bg:#0d1317;
@@ -613,7 +613,7 @@
     <a class="prazg-suite-link" href="https://prazg.github.io/openneuroatlas/" rel="noopener" title="Living registry of 44 open neurosurgery &amp; neuroimaging datasets, foundation models &amp; MICCAI benchmarks">OpenNeuroAtlas</a>
     <a class="prazg-suite-link" href="https://prazg.github.io/cns5-audit/" rel="noopener" title="WHO CNS5 (2021) classifier, RANO 2.0 / RANO-BM / RANO-Resect calculators &amp; CLAIM/TRIPOD+AI leakage auditor">CNS5-Audit</a>
     <a class="prazg-suite-link" href="https://prazg.github.io/neurocorridor-3d/" rel="noopener" title="Interactive 3D MNI-152 eloquent neuroanatomy, white-matter tractography &amp; surgical corridor sandbox">NeuroCorridor-3D</a>
-    <a class="prazg-suite-link prazg-suite-link--active" href="https://prazg.github.io/3D_Neurosurgical_Atlas/" aria-current="page" rel="noopener" title="Interactive browser-based 3D atlas of craniospinal anatomy, 76 walkthroughs &amp; neuro-oncological pathology">3D Neurosurgical Atlas</a>
+    <a class="prazg-suite-link prazg-suite-link--active" href="https://prazg.github.io/3D_Neurosurgical_Atlas/" aria-current="page" rel="noopener" title="Interactive browser-based 3D atlas of craniospinal anatomy, 83 walkthroughs &amp; neuro-oncological pathology">3D Neurosurgical Atlas</a>
     <a class="prazg-suite-link" href="https://prazg.github.io/brain_trials_finder/" rel="noopener" title="Discovers actively recruiting neuro-oncology clinical trials across ClinicalTrials.gov, ISRCTN, EU CTIS &amp; WHO ICTRP">Brain Trials Finder</a>
     <span class="prazg-suite-sep" aria-hidden="true"></span>
     <a class="prazg-suite-link" href="https://prazg.github.io/Brain_Radiology_FM_Portal/" rel="noopener" title="Interactive PACS portal &amp; GPU runner for 28 open-weight 3D Brain MRI, Head CT &amp; fMRI foundation models">Brain Radiology FM</a>
@@ -646,18 +646,18 @@
         <a class="cta" id="ctaMain" href="atlas.html">Open Desktop Atlas &#8594;</a>
         <a class="cta2" id="ctaAlt" href="mobile.html">Mobile Edition</a>
         <a class="cta2 cta-cool" id="ctaOverlay" href="atlas.html#specimen=overlay">MNI152 Overlay (12 Layers)</a>
-        <a class="cta2" href="#explorer">Browse 76 Walkthroughs &#8595;</a>
+        <a class="cta2" href="#explorer">Browse 83 Walkthroughs &#8595;</a>
       </div>
-      <p class="note" id="ctaNote">Desktop embeds core craniospinal model (~9 MB) · 29 GLB cohorts stream on demand · Zero patient data upload</p>
+      <p class="note" id="ctaNote">Desktop embeds core craniospinal model (~9 MB) · 30 GLB cohorts stream on demand · Zero patient data upload</p>
 
       <div class="stats-strip" aria-label="Atlas scope summary">
         <div class="stat">
-          <div class="stat-val">29 <span>3D GLBs</span></div>
-          <div class="stat-lbl">2,031 named &amp; classified meshes with 436 surgical lookup notes</div>
+          <div class="stat-val">30 <span>3D GLBs</span></div>
+          <div class="stat-lbl">2,054 named &amp; classified meshes with 450 surgical lookup notes</div>
         </div>
         <div class="stat">
-          <div class="stat-val">76 <span>Walkthroughs</span></div>
-          <div class="stat-lbl">34 operative approaches, 23 syndromes, 17 pathways &amp; 2 Klingler dissections</div>
+          <div class="stat-val">83 <span>Walkthroughs</span></div>
+          <div class="stat-lbl">37 operative approaches, 23 syndromes, 21 pathways &amp; 2 Klingler dissections</div>
         </div>
         <div class="stat">
           <div class="stat-val">12 <span>MNI Layers</span></div>
@@ -672,20 +672,20 @@
 
     <div class="grid" aria-label="Core atlas capabilities">
       <div class="card">
-        <h2>Anatomy &amp; Skull Base</h2>
-        <p>Craniospinal specimen, 327-structure SPL MRI brain, 20-bone skull sutures &amp; 17 craniometric keypoints, 125 µm OpenEar temporal bone, TopCoW Circle of Willis variants, and PAM50 spinal cord tracts.</p>
+        <h2>Anatomy &amp; 7T Brain</h2>
+        <p>Craniospinal specimen, 0.63 mm CEREBRUM-7T MRI &amp; manual eloquent ROIs, 327-structure SPL brain, 20-bone skull sutures &amp; 17 keypoints, 125 µm OpenEar temporal bone, TopCoW Circle of Willis, and PAM50 spinal cord.</p>
       </div>
       <div class="card">
         <h2>MNI Overlay &amp; Caliper</h2>
         <p>Co-registered HCP-1065 87 bundles, VENAT 7T cerebral veins, 55 CIT168/AAN/SUIT deep nuclei &amp; cerebellar lobules, arterial territories, consensus AC–PC/DBS targets, and 3D mm surgical caliper.</p>
       </div>
       <div class="card">
-        <h2>76 Guided Walkthroughs</h2>
-        <p>34 cranial, endoscopic skull-base, ventricular/DBS &amp; spinal approaches with surgeon's-view camera, 23 lesion syndromes, 17 functional pathways &amp; safe-entry zones, plus left &amp; right BraDiPho dissections.</p>
+        <h2>83 Guided Walkthroughs</h2>
+        <p>37 cranial (including frontal, temporal &amp; parietal tumour flaps), endoscopic skull-base, ventricular/DBS &amp; spinal approaches, 23 syndromes, 21 functional &amp; resection pathways, plus BraDiPho dissections.</p>
       </div>
       <div class="card">
-        <h2>Pathology &amp; 2D Section</h2>
-        <p>Saccular aneurysms, 9 meningioma sites, 16-case GBM &amp; WHO 2021 molecular gliomas, longitudinal SRS brain metastases, paediatric tumours, vestibular schwannoma, Rhoton stereo &amp; live 2D section.</p>
+        <h2>Tumour OR &amp; Pathology</h2>
+        <p>Interactive Tumour OR studio (Taylor–Haughton Rolandic calc, 3D Mayfield pin checker, DTI FA threshold, 405 nm 5-ALA fluorescence), aneurysms, meningiomas, GBM/WHO 2021 gliomas, PROTEAS mets &amp; live 2D section.</p>
       </div>
     </div>
 
@@ -694,10 +694,10 @@
         <div>
           <p class="sec-eyebrow">Interactive Deep-Link Directory</p>
           <h2 class="sec-title" id="expHeading">Curriculum &amp; 3D Specimen Explorer</h2>
-          <p class="sec-sub">Filter all 76 step-by-step surgical walkthroughs and 18 standalone 3D anatomy &amp; pathology cohorts, then launch directly into the exact corridor or specimen.</p>
+          <p class="sec-sub">Filter all 83 step-by-step surgical walkthroughs and 19 standalone 3D anatomy &amp; pathology cohorts, then launch directly into the exact corridor or specimen.</p>
         </div>
         <div class="exp-meta">
-          <span class="sync-pill" id="syncBadge">Catalog ready · 94 modules</span>
+          <span class="sync-pill" id="syncBadge">Catalog ready · 102 modules</span>
           <div class="mode-switch" role="group" aria-label="Preferred viewer target">
             <button type="button" id="tgtDesktop" class="on" aria-pressed="true">Desktop</button>
             <button type="button" id="tgtMobile" aria-pressed="false">Mobile</button>
@@ -721,18 +721,18 @@
         </div>
 
         <div class="tabs" id="catTabs" role="tablist" aria-label="Curriculum categories">
-          <button type="button" class="tab" role="tab" data-cat="all" aria-selected="true" tabindex="0">All <span class="cnt" id="cnt-all">94</span></button>
-          <button type="button" class="tab" role="tab" data-cat="approaches" aria-selected="false" tabindex="-1">Cranial &amp; Skull-Base Approaches <span class="cnt" id="cnt-approaches">34</span></button>
+          <button type="button" class="tab" role="tab" data-cat="all" aria-selected="true" tabindex="0">All <span class="cnt" id="cnt-all">102</span></button>
+          <button type="button" class="tab" role="tab" data-cat="approaches" aria-selected="false" tabindex="-1">Cranial &amp; Skull-Base Approaches <span class="cnt" id="cnt-approaches">37</span></button>
           <button type="button" class="tab" role="tab" data-cat="syndromes" aria-selected="false" tabindex="-1">Lesion Syndromes <span class="cnt" id="cnt-syndromes">23</span></button>
-          <button type="button" class="tab" role="tab" data-cat="pathways" aria-selected="false" tabindex="-1">Functional Pathways <span class="cnt" id="cnt-pathways">17</span></button>
+          <button type="button" class="tab" role="tab" data-cat="pathways" aria-selected="false" tabindex="-1">Functional Pathways <span class="cnt" id="cnt-pathways">21</span></button>
           <button type="button" class="tab" role="tab" data-cat="pathology" aria-selected="false" tabindex="-1">3D Pathology &amp; Dissections <span class="cnt" id="cnt-pathology">11</span></button>
-          <button type="button" class="tab" role="tab" data-cat="anatomy" aria-selected="false" tabindex="-1">3D Anatomy &amp; MNI <span class="cnt" id="cnt-anatomy">9</span></button>
+          <button type="button" class="tab" role="tab" data-cat="anatomy" aria-selected="false" tabindex="-1">3D Anatomy &amp; MNI <span class="cnt" id="cnt-anatomy">10</span></button>
         </div>
 
         <div class="subtabs" id="apprSubtabs" role="group" aria-label="Operative approach sub-disciplines">
           <span class="subtab-lbl">Sub-discipline:</span>
-          <button type="button" class="subtab on" data-sub="all">All Approaches (34)</button>
-          <button type="button" class="subtab" data-sub="Cranial">Cranial (10)</button>
+          <button type="button" class="subtab on" data-sub="all">All Approaches (37)</button>
+          <button type="button" class="subtab" data-sub="Cranial">Cranial (13)</button>
           <button type="button" class="subtab" data-sub="Skull base &amp; endoscopic">Skull Base &amp; Endoscopic (7)</button>
           <button type="button" class="subtab" data-sub="Ventricular &amp; functional">Ventricular &amp; DBS (8)</button>
           <button type="button" class="subtab" data-sub="Spinal">Spinal (9)</button>
@@ -740,13 +740,13 @@
       </div>
 
       <div class="exp-status-bar">
-        <div id="expStatus" role="status" aria-live="polite">Showing 12 featured modules of 94</div>
-        <button type="button" class="link-btn" id="toggleAllBtn">Show all 94 modules &#8595;</button>
+        <div id="expStatus" role="status" aria-live="polite">Showing 12 featured modules of 102</div>
+        <button type="button" class="link-btn" id="toggleAllBtn">Show all 102 modules &#8595;</button>
       </div>
 
       <div class="exp-grid" id="expGrid" role="region" aria-label="Filtered curriculum modules"></div>
       <div class="exp-more-wrap" id="expMoreWrap">
-        <button type="button" class="link-btn" id="expMoreBtn">Show all 94 modules &#8595;</button>
+        <button type="button" class="link-btn" id="expMoreBtn">Show all 102 modules &#8595;</button>
       </div>
     </section>
 
@@ -787,10 +787,10 @@
           </ul>
         </div>
         <div class="gcard">
-          <h3>4 · Walkthroughs, Quiz &amp; Stereo</h3>
+          <h3>4 · Tumour OR, Quiz &amp; Stereo</h3>
           <ul>
-            <li><kbd>/</kbd> instant structure &amp; approach search · <kbd>?</kbd> shortcut sheet</li>
-            <li><kbd>&#8592;</kbd> <kbd>&#8594;</kbd> step progressive craniotomy reveals &amp; 102 Rhoton cadaveric plates</li>
+            <li><kbd>O</kbd> Tumour OR studio: Taylor–Haughton calc, 3D Mayfield pins, DTI slider &amp; 5-ALA 405 nm mode</li>
+            <li><kbd>/</kbd> instant structure &amp; approach search · <kbd>&#8592;</kbd> <kbd>&#8594;</kbd> step approaches &amp; Rhoton plates</li>
             <li><kbd>Quiz</kbd> active-recall self-test (<em>Find-it</em> &amp; <em>Name-it</em> with side-aware hints)</li>
             <li><kbd>3D</kbd> Dubois red–cyan anaglyph stereo, <kbd>VR</kbd> WebXR &amp; PNG snapshot export</li>
           </ul>
@@ -806,7 +806,7 @@
 
     <footer>
       <div>
-        Built from open anatomical and imaging collections — BodyParts3D, the SPL atlases, HCPex, HCP-1065,
+        Built from open anatomical and imaging collections — BodyParts3D, the SPL atlases, CEREBRUM-7T (OpenNeuro ds003642), HCPex, HCP-1065,
         JHU, Jülich, VENAT 7T veins, CIT168, Harvard AAN, SUIT, OpenEar temporal bone, PAM50 spinal cord, TopCoW, BraDiPho left &amp; right fibre dissections, TCIA/BraTS/PROTEAS/RSNA pathology cohorts, Servier Medical Art illustrations and Rhoton Collection plates (courtesy of the Rhoton Collection, American Association of Neurological Surgeons (AANS)/Neurosurgical Research and Education Foundation (NREF)) — each under its own terms. Full attribution is in the atlas's
         <em>Credits &amp; licence</em> panel and in
         <a href="https://github.com/prazg/3D_Neurosurgical_Atlas" target="_blank" rel="noopener noreferrer">the repository</a>.
@@ -877,7 +877,7 @@
       a.href = 'mobile.html';
       a.textContent = 'Mobile Edition';
       ov.href = 'atlas.html#specimen=overlay';
-      note.textContent = 'Desktop embeds core craniospinal model (~9 MB) · 29 GLB cohorts stream on demand · Zero patient data upload';
+      note.textContent = 'Desktop embeds core craniospinal model (~9 MB) · 30 GLB cohorts stream on demand · Zero patient data upload';
     }
   }
   syncHeroCTAs();
@@ -919,7 +919,7 @@
     if (tier === 'webgl1' || isFile) {
       pill.setAttribute('data-state', 'warn');
       var tierStr = tier === 'webgl2' ? 'WebGL2 Ready' : 'WebGL1 Compatible';
-      var extra = isFile ? 'file:// mode (serve via HTTP for all 29 GLBs)' : (devLabel + texLabel);
+      var extra = isFile ? 'file:// mode (serve via HTTP for all 30 GLBs)' : (devLabel + texLabel);
       txt.innerHTML = '<strong>' + esc(tierStr) + '</strong> <span class="cap-sep">·</span> <span class="cap-sub">' + esc(extra) + '</span>';
     } else {
       pill.setAttribute('data-state', 'ok');
@@ -938,14 +938,15 @@
   }
   probeWebGL();
 
-  /* 2. Complete Static Fallback Catalog (76 Walkthroughs + 18 Distinct 3D Specimens = 94 Modules) */
+  /* 2. Complete Static Fallback Catalog (83 Walkthroughs + 19 Distinct 3D Specimens = 102 Modules) */
   var STATIC_SPECS = [
     ['core', 'Brain & cervical spine (core specimen)', 'Anatomy', 'Core · Offline-ready', 'Embedded core craniospinal overview: cerebrum, diencephalon, midbrain, pons, medulla, cerebellum, spinal cord, C1–C7 vertebrae, occipital bone & vertebral arteries.', ['Embedded desktop', '11 regions']],
     ['overlay', 'MNI152 stereotactic & tractography overlay', 'Anatomy', '12 layers · MNI152', 'Co-registered ICBM152 shell with 87 HCP-1065 white-matter & cranial-nerve bundles, 20 JHU tracts, VENAT 7T cerebral veins, 55 CIT168/AAN/SUIT deep nuclei, cerebellar lobules, arterial territories, HCP-MMP/Jülich cortex & consensus AC–PC/DBS targets.', ['HCP-1065', 'VENAT 7T', 'DBS sweet spots']],
-    ['approaches_head.glb', 'Approaches, syndromes & pathways composite', 'Anatomy', 'Composite · 61 guides', 'Composite surgical teaching head combining SPL Head & Neck CT skull and cervical vessels, registered 327-structure SPL-PNL brain, HCP-1065 tracts/cranial nerves, MRA arteries & schematic dural sinuses.', ['Composite head', 'Craniotomy corridors']],
+    ['approaches_head.glb', 'Approaches, syndromes & pathways composite', 'Anatomy', 'Composite · 64 guides', 'Composite surgical teaching head combining SPL Head & Neck CT skull and cervical vessels, registered 327-structure SPL-PNL brain, HCP-1065 tracts/cranial nerves, MRA arteries & schematic dural sinuses.', ['Composite head', 'Craniotomy corridors']],
     ['skull_bones.glb', 'Skull, sutures & craniometric keypoints', 'Anatomy', '20 bones · 17 keypoints', 'Individually coloured cranial and facial bones (BodyParts3D) with 10 suture bands and 17 surgical keypoints including pterion, asterion, MacCarty keyhole, bregma, lambda, inion & basion.', ['BodyParts3D', 'Sutures & keyhole']],
     ['openear_temporal.glb', 'Temporal bone & otic capsule (125 µm)', 'Anatomy', '14 structures · OpenEar', 'High-resolution 125 µm CBCT & micro-slicing temporal bone housing intratemporal CN VII, chorda tympani, CN VIII, ossicles, cochlea, semicircular canals, petrous ICA & sigmoid sinus.', ['125 µm CBCT', 'CN VII / VIII']],
     ['spl_brain.glb', 'Brain, detailed MRI parcellation', 'Anatomy', '327 structures · SPL', 'Expert-segmented MRI neuroanatomy atlas (SPL-PNL) resolving individual cortical gyri, subcortical nuclei, brainstem subdivisions, ventricles and cranial nerves.', ['SPL-PNL MRI', '327 structures']],
+    ['cerebrum7t_glasgow.glb', '7T MRI brain & eloquent ROIs (0.63 mm)', 'Anatomy', '0.63 mm 7T · CEREBRUM-7T', 'Out-of-the-scanner 0.63 mm isotropic 7T MP2RAGE brain segmentation (cortical grey ribbon, white-matter arborisation, basal ganglia, ventricles, cerebellum, brainstem) co-registered with manual 7T eloquent ROI slabs (MCX, EVC, HVC, EAC, HIP).', ['CEREBRUM-7T 7T', '5 manual ROIs']],
     ['head_neck_ct.glb', 'Head, neck & craniotomy footprints', 'Anatomy', '59 structures · 6 flaps', 'Craniovertebral CT skeleton, neck musculature, carotids, vertebrals & internal jugulars with six schematic craniotomy footprints projected onto the outer table.', ['SPL Head & Neck', '6 bone flaps']],
     ['circle_of_willis.glb', 'Circle of Willis & angiographic variants', 'Anatomy', '4 MRA/CTA variants', 'Side-by-side comparison of four real 13-vessel TopCoW angiographic trees: complete balanced ring, aplastic A1, unilateral fetal-type PCA, and triplicated ACA (3rd-A2).', ['TopCoW MRA/CTA', 'Collateral variants']],
     ['pam50_spinal_cord.glb', 'Spinal cord & white-matter tracts', 'Anatomy', '39 structures · PAM50', 'C3–C7 cervical enlargement template with 30 bilateral ascending & descending white-matter tracts, ventral/intermediate/dorsal grey horns, dorsal rootlets & CSF contour.', ['PAM50 C3–C7', '30 tracts']],
@@ -1036,7 +1037,14 @@
     ['sc_myelotomy', 'Intramedullary spinal cord safe entry zones (myelotomy corridors)', 'Pathways', 'pathway', 'midline', 'pam50_spinal_cord.glb', 5, 4, 'Microsurgical safe-entry corridors for intramedullary tumours & cavernomas: posterior median sulcus, posterolateral sulcus / DREZ and lateral transpial corridor.'],
     ['oe_facial_recess', 'Facial recess (posterior tympanotomy) & cochlear round-window corridor', 'Pathways', 'pathway', 'right', 'openear_temporal.glb', 5, 4, 'Sub-millimetre 2–3 mm triangular keyhole bounded by mastoid CN VII, chorda tympani and fossa incudis leading to the round-window niche and scala tympani.'],
     ['oe_translab_anatomy', 'Translabyrinthine otic-capsule corridor to the internal auditory canal', 'Pathways', 'pathway', 'right', 'openear_temporal.glb', 5, 4, 'True 3D OpenEar microanatomy of semicircular-canal and vestibule labyrinthectomy exposing CN VII and CN VIII inside the internal auditory canal.'],
-    ['oe_petrous_carotid', 'Petrous internal carotid artery, cochlea & facial nerve 3D triad', 'Pathways', 'pathway', 'right', 'openear_temporal.glb', 4, 4, 'Sub-millimetre 3D triad relating the vertical/horizontal petrous ICA, basal cochlear turn and labyrinthine/geniculate CN VII for lateral skull-base drilling.']
+    ['oe_petrous_carotid', 'Petrous internal carotid artery, cochlea & facial nerve 3D triad', 'Pathways', 'pathway', 'right', 'openear_temporal.glb', 4, 4, 'Sub-millimetre 3D triad relating the vertical/horizontal petrous ICA, basal cochlear turn and labyrinthine/geniculate CN VII for lateral skull-base drilling.'],
+    ['frontal_tumour', 'Frontal convexity & parasagittal tumour craniotomy', 'Cranial', 'approach', 'left', 'approaches_head.glb', 7, 6, 'Pre-rolandic left frontal craniotomy for intrinsic gliomas and convexity/parasagittal meningiomas balancing EOR against SSS, FAT, motor strip and Broca cortex.'],
+    ['temporal_tumour', 'Dominant temporal & peri-sylvian tumour craniotomy', 'Cranial', 'approach', 'left', 'approaches_head.glb', 7, 7, 'Low left temporal craniotomy flush with the middle fossa floor highlighting CN VII temporalis protection, vein of Labbé preservation, awake language & Meyer loop limits.'],
+    ['parietal_tumour', 'Parietal & intraparietal transsulcal tumour craniotomy', 'Cranial', 'approach', 'left', 'approaches_head.glb', 7, 6, 'Left post-rolandic parietal craniotomy using an intraparietal transsulcal corridor sparing postcentral sensory strip, Gerstmann cortex, SLF and dorsal optic radiation.'],
+    ['craniometrics_rolandic', 'Craniometric keypoints & Taylor–Haughton Rolandic transfer', 'Pathways', 'pathway', 'bilateral', 'skull_bones.glb', 6, 4, 'Walk through nasion, bregma, lambda, pterion, keyhole, asterion and Taylor–Haughton Rolandic/Sylvian transfer while contrasting surface rules against MRI and DES.'],
+    ['gbm_resection_5ala', 'Glioblastoma 3-zone architecture & 5-ALA fluorescence', 'Pathways', 'pathway', 'right', 'case_gbm_upenn002.glb', 5, 3, 'Compartment-by-compartment walkthrough of right temporal-insular glioblastoma integrating enhancing core, necrosis and FLAIR margin with 405 nm 5-ALA resection limits.'],
+    ['c7t_segmentation', 'CEREBRUM-7T 0.63 mm volumetric 7T brain classes', 'Pathways', 'pathway', 'bilateral', 'cerebrum7t_glasgow.glb', 6, 4, 'Explore native 0.63 mm isotropic 7T MP2RAGE brain segmentation resolving cortical grey ribbon, white-matter arborisation, basal ganglia, ventricles, cerebellum and brainstem.'],
+    ['c7t_eloquent_rois', '7T manual eloquent ROIs (MCX, EAC, EVC, HVC, HIP)', 'Pathways', 'pathway', 'bilateral', 'cerebrum7t_glasgow.glb', 5, 5, 'Step through the five expert manual 7T validation slabs from OpenNeuro ds003642 connecting 7T cortical benchmarks to neurosurgical eloquent-cortex preservation.']
   ];
 
   var FEATURED_IDS = {
@@ -1045,12 +1053,12 @@
     'ap:eea_sella': 1,
     'ap:kawase': 1,
     'ap:retrosigmoid': 1,
+    'ap:parietal_tumour': 1,
     'ap:dbs_stn': 1,
     'ap:bradipho19': 1,
     'ap:lx_wallenberg': 1,
     'ap:pw_cst': 1,
-    'ap:pw_visual': 1,
-    'sp:overlay': 1,
+    'sp:cerebrum7t_glasgow.glb': 1,
     'sp:case_library_gbm.glb': 1
   };
 
@@ -1190,7 +1198,7 @@
     if (words.length) {
       status.innerHTML = 'Showing <strong>' + esc(shown.length) + '</strong> matching <strong>“' + esc(state.q.trim()) + '”</strong>';
     } else if (useCompactFeatured) {
-      status.innerHTML = 'Showing <strong>' + esc(shown.length) + ' featured</strong> of <strong>' + esc(filtered.length) + '</strong> modules (76 walkthroughs · 18 3D specimens)';
+      status.innerHTML = 'Showing <strong>' + esc(shown.length) + ' featured</strong> of <strong>' + esc(filtered.length) + '</strong> modules (83 walkthroughs · 19 3D specimens)';
     } else {
       status.innerHTML = 'Showing <strong>' + esc(shown.length) + '</strong> of <strong>' + esc(catalog.length) + '</strong> modules';
     }

@@ -50,6 +50,13 @@ ANATOMY
 - TopCoW Circle of Willis Benchmark (circle_of_willis.glb, subjects IXI012,
   IXI013, IXI034 & Tr0088), Yang K, Musio F, Ma Y, et al., Zenodo
   doi:10.5281/zenodo.15692630 (IXI MRA CC BY-SA 3.0 / educational research terms).
+- CEREBRUM-7T 0.63 mm isotropic 7T MP2RAGE Brain Segmentation & Manual ROI Slabs
+  (cerebrum7t_glasgow.glb, subject sub-025), Svanera M, Benini S, Bontempi D,
+  Muckli L, Human Brain Mapping 2021;42:5563-5580, doi:10.1002/hbm.25636;
+  OpenNeuro ds003642 v1.1.0, doi:10.18112/openneuro.ds003642.v1.1.0 (CC0 1.0,
+  Imaging Centre of Excellence, Queen Elizabeth University Hospital, University
+  of Glasgow; EU H2020 Human Brain Project SGA2 785907 & SGA3 945539). Strictly
+  intracranial tissue and ROI surfaces only (no scalp, skull or facial surface).
 
 APPROACHES SPECIMEN (approaches_head.glb) is a composite: SPL Head & Neck skull and
 neck vessels, SPL-PNL brain structures registered into that skull, and MNI-space
@@ -123,6 +130,16 @@ TCIA cases: only lesion meshes and a brain surface (skull-stripped in-house; no
 scalp or face) are redistributed. The SPL Head & Neck atlas includes a skull
 surface from the public MANIX sample CT, with no skin or face surface. The
 SPL-PNL brain atlas's skin surface has been removed.
+
+TEACHING CURRICULUM INSPIRATION
+- Neuro-oncological craniotomy planning workflows, Taylor-Haughton Rolandic
+  localisation, 3D Mayfield clamp pin-zone checks, DTI FA sensitivity guidance,
+  and 5-ALA 405 nm fluorescence principles (Tumour OR studio & tumour craniotomy
+  walkthroughs) contain original prose and 3D software inspired by "Craniotomy
+  for Brain Tumours: Planning, Navigation and Resection" (Hazem Eid, Institute
+  of Neurological Sciences, Queen Elizabeth University Hospital, Glasgow,
+  https://craniotomy-module.pplx.app/). No third-party code, SVG diagrams, or
+  images were copied.
 
 Several of the above are CC BY-SA: redistribution of derived model files must
 preserve attribution and use compatible share-alike terms.
