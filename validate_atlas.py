@@ -288,6 +288,45 @@ def main() -> int:
         f"  [OK] {len(figs.get('figures', {}))} Servier figures & {len(rhoton.get('plates', []))} Rhoton plates verified"
     )
 
+    # 6. Simulation dataset (sim_data.json) & skull-stripped MRI WebP mosaics
+    sim_path = ROOT / "sim_data.json"
+    if not sim_path.exists():
+        fail("Missing sim_data.json", errors)
+    else:
+        sim = json.loads(sim_path.read_text(encoding="utf-8"))
+        for mri_k in ("mni152", "cerebrum7t"):
+            mf_rel = (sim.get("mri", {}).get(mri_k) or {}).get("file", "")
+            mp = ROOT / mf_rel
+            if not mf_rel or not mp.exists() or mp.stat().st_size < 10_000:
+                fail(f"sim_data.json mri.{mri_k} missing or empty WebP: {mf_rel}", errors)
+        des_pts = sim.get("awakeDes", {}).get("points", [])
+        des_doms = sim.get("awakeDes", {}).get("domains", [])
+        if len(des_pts) < 1800 or len(des_doms) < 16:
+            fail(f"sim_data.json awakeDes incomplete ({len(des_pts)} points, {len(des_doms)} domains)", errors)
+        peds = sim.get("spinePedicles", [])
+        spine_set = {n.lower() for n in glb_meshes.get("case_spine_mets.glb", [])}
+        if len(peds) != 11 or any(p.get("mesh", "").lower() not in spine_set for p in peds):
+            fail("sim_data.json spinePedicles mismatch against case_spine_mets.glb", errors)
+        sez = sim.get("brainstemSez", [])
+        if len(sez) < 11:
+            fail(f"sim_data.json brainstemSez incomplete ({len(sez)})", errors)
+        viva = sim.get("viva", [])
+        dissect = sim.get("dissect", [])
+        for v in viva:
+            sp_nms = [n for n in glb_meshes.get(v.get("spec", ""), []) if not n.lower().startswith("approach:")]
+            if not any(re.search(v["targetRe"], n, re.I) for n in sp_nms):
+                fail(f"Viva '{v['id']}' regex /{v['targetRe']}/ matched 0 meshes in {v.get('spec')}", errors)
+            if "**" in v.get("prompt", "") or "`" in v.get("prompt", ""):
+                fail(f"Viva '{v['id']}' contains raw Markdown", errors)
+        for d in dissect:
+            sp_nms = [n for n in glb_meshes.get(d.get("spec", ""), []) if not n.lower().startswith("approach:")]
+            for fld in ("targetRe", "noTouchRe"):
+                if not any(re.search(d[fld], n, re.I) for n in sp_nms):
+                    fail(f"Dissect '{d['id']}' {fld} /{d[fld]}/ matched 0 meshes in {d.get('spec')}", errors)
+        print(
+            f"  [OK] sim_data.json & 2 MRI WebP mosaics verified ({len(des_pts):,} DES sites, {len(sez)} SEZs, {len(peds)} spine levels, {len(viva)} Viva, {len(dissect)} Dissect)"
+        )
+
     if errors:
         print(f"\nValidation FAILED with {len(errors)} error(s).")
         return 1

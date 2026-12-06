@@ -645,7 +645,8 @@
       <div class="ctas">
         <a class="cta" id="ctaMain" href="atlas.html">Open Desktop Atlas &#8594;</a>
         <a class="cta2" id="ctaAlt" href="mobile.html">Mobile Edition</a>
-        <a class="cta2 cta-cool" id="ctaOverlay" href="atlas.html#specimen=overlay">MNI152 Overlay (12 Layers)</a>
+        <a class="cta2 cta-cool" id="ctaOverlay" href="atlas.html#specimen=overlay">MNI152 Overlay (14 Layers)</a>
+        <a class="cta2" href="atlas.html#sim=scope">Launch Sim Lab &#8594;</a>
         <a class="cta2" href="#explorer">Browse 83 Walkthroughs &#8595;</a>
       </div>
       <p class="note" id="ctaNote">Desktop embeds core craniospinal model (~9 MB) · 30 GLB cohorts stream on demand · Zero patient data upload</p>
@@ -660,8 +661,8 @@
           <div class="stat-lbl">37 operative approaches, 23 syndromes, 21 pathways &amp; 2 Klingler dissections</div>
         </div>
         <div class="stat">
-          <div class="stat-val">12 <span>MNI Layers</span></div>
-          <div class="stat-lbl">HCP-1065 tracts, VENAT 7T veins, CIT168/AAN/SUIT nuclei &amp; DBS targets</div>
+          <div class="stat-val">14 <span>MNI Layers</span></div>
+          <div class="stat-lbl">HCP-1065 tracts, VENAT 7T veins, CIT168/AAN/SUIT, Awake DES hubs, SEZs &amp; DBS</div>
         </div>
         <div class="stat">
           <div class="stat-val">102 <span>Rhoton Plates</span></div>
@@ -684,8 +685,8 @@
         <p>37 cranial (including frontal, temporal &amp; parietal tumour flaps), endoscopic skull-base, ventricular/DBS &amp; spinal approaches, 23 syndromes, 21 functional &amp; resection pathways, plus BraDiPho dissections.</p>
       </div>
       <div class="card">
-        <h2>Tumour OR &amp; Pathology</h2>
-        <p>Interactive Tumour OR studio (Taylor–Haughton Rolandic calc, 3D Mayfield pin checker, DTI FA threshold, 405 nm 5-ALA fluorescence), aneurysms, meningiomas, GBM/WHO 2021 gliomas, PROTEAS mets &amp; live 2D section.</p>
+        <h2>Tumour OR &amp; Sim Lab</h2>
+        <p>5-tab Sim Lab (OR head positions, 0°/30°/45° endoscope, EVD/DBS &amp; CT pedicle trajectories, 11 Brainstem SEZs, 1,820-site Awake DES + IONM, CoW collateral solver &amp; brain shift) plus Tumour OR, Tri-MRI, iUS &amp; Viva.</p>
       </div>
     </div>
 
@@ -778,20 +779,20 @@
           </ul>
         </div>
         <div class="gcard">
-          <h3>3 · 3D Caliper &amp; 2D Section</h3>
+          <h3>3 · Caliper, Tri-MRI &amp; iUS</h3>
           <ul>
             <li><kbd>M</kbd> 3D surgical caliper: click two points for Euclidean <kbd>mm</kbd> + <kbd>ΔR/L · ΔA/P · ΔS/I</kbd> offsets</li>
-            <li><kbd>Sag</kbd> <kbd>Cor</kbd> <kbd>Ax</kbd> plane clipping with live radiological <kbd>2</kbd> 2D section view</li>
-            <li>Zoom, pan &amp; click contours inside the 2D slice panel to cross-select in 3D</li>
+            <li><kbd>2</kbd> panel modes: 2D mesh contours, synchronized <kbd>MRI</kbd> (7T &amp; MNI152 Axial/Coronal/Sagittal with 3D crosshair sync) &amp; sector <kbd>iUS</kbd></li>
+            <li><kbd>U</kbd> (<kbd>Share</kbd>) copy a zero-backend permalink encoding exact camera, layers, cuts &amp; calipers</li>
             <li><kbd>+ .glb</kbd> load custom local 3D Slicer / Blender meshes offline</li>
           </ul>
         </div>
         <div class="gcard">
-          <h3>4 · Tumour OR, Quiz &amp; Stereo</h3>
+          <h3>4 · Sim Lab, Tumour OR &amp; Viva</h3>
           <ul>
+            <li><kbd>S</kbd> Sim Lab: OR head positioning, 0°/30°/45° endoscope, EVD/DBS &amp; pedicle passes, Brainstem SEZs, Awake DES &amp; CoW flow</li>
             <li><kbd>O</kbd> Tumour OR studio: Taylor–Haughton calc, 3D Mayfield pins, DTI slider &amp; 5-ALA 405 nm mode</li>
-            <li><kbd>/</kbd> instant structure &amp; approach search · <kbd>&#8592;</kbd> <kbd>&#8594;</kbd> step approaches &amp; Rhoton plates</li>
-            <li><kbd>Quiz</kbd> active-recall self-test (<em>Find-it</em> &amp; <em>Name-it</em> with side-aware hints)</li>
+            <li><kbd>Q</kbd> (<kbd>Quiz</kbd>) <em>Find</em>, <em>Name</em>, 28 <em>Clinical Viva</em> vignettes &amp; 8 <em>Dissect</em> challenges with PGY spaced repetition</li>
             <li><kbd>3D</kbd> Dubois red–cyan anaglyph stereo, <kbd>VR</kbd> WebXR &amp; PNG snapshot export</li>
           </ul>
         </div>
@@ -806,7 +807,7 @@
 
     <footer>
       <div>
-        Built from open anatomical and imaging collections — BodyParts3D, the SPL atlases, CEREBRUM-7T (OpenNeuro ds003642), HCPex, HCP-1065,
+        Built from open anatomical and imaging collections — BodyParts3D, the SPL atlases, CEREBRUM-7T (OpenNeuro ds003642), ICBM152 2009c (TemplateFlow), Sarubbo et al. 2020 Awake DES Atlas (PMC6921148), HCPex, HCP-1065,
         JHU, Jülich, VENAT 7T veins, CIT168, Harvard AAN, SUIT, OpenEar temporal bone, PAM50 spinal cord, TopCoW, BraDiPho left &amp; right fibre dissections, TCIA/BraTS/PROTEAS/RSNA pathology cohorts, Servier Medical Art illustrations and Rhoton Collection plates (courtesy of the Rhoton Collection, American Association of Neurological Surgeons (AANS)/Neurosurgical Research and Education Foundation (NREF)) — each under its own terms. Full attribution is in the atlas's
         <em>Credits &amp; licence</em> panel and in
         <a href="https://github.com/prazg/3D_Neurosurgical_Atlas" target="_blank" rel="noopener noreferrer">the repository</a>.

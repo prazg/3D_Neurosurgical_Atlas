@@ -50,13 +50,32 @@ ANATOMY
 - TopCoW Circle of Willis Benchmark (circle_of_willis.glb, subjects IXI012,
   IXI013, IXI034 & Tr0088), Yang K, Musio F, Ma Y, et al., Zenodo
   doi:10.5281/zenodo.15692630 (IXI MRA CC BY-SA 3.0 / educational research terms).
-- CEREBRUM-7T 0.63 mm isotropic 7T MP2RAGE Brain Segmentation & Manual ROI Slabs
-  (cerebrum7t_glasgow.glb, subject sub-025), Svanera M, Benini S, Bontempi D,
+- CEREBRUM-7T 0.63 mm isotropic 7T MP2RAGE Brain Segmentation, Manual ROI Slabs,
+  and Skull-Stripped Tri-Planar T1w Reference Mosaic (cerebrum7t_glasgow.glb,
+  img/mri/cerebrum7t_t1.webp, subject sub-025), Svanera M, Benini S, Bontempi D,
   Muckli L, Human Brain Mapping 2021;42:5563-5580, doi:10.1002/hbm.25636;
   OpenNeuro ds003642 v1.1.0, doi:10.18112/openneuro.ds003642.v1.1.0 (CC0 1.0,
   Imaging Centre of Excellence, Queen Elizabeth University Hospital, University
   of Glasgow; EU H2020 Human Brain Project SGA2 785907 & SGA3 945539). Strictly
-  intracranial tissue and ROI surfaces only (no scalp, skull or facial surface).
+  intracranial tissue, ROI surfaces and brain-masked slices only (no scalp, skull
+  or facial surface).
+- Awake Direct Electrical Stimulation (DES) Functional Brain Atlas (sim_data.json
+  & MNI Awake DES hubs), Sarubbo S, Tate M, De Benedictis A, Merler S,
+  Moritz-Gasser S, Herbet G, Duffau H, NeuroImage 2020;205:116237
+  (doi:10.1016/j.neuroimage.2019.116237) and companion open dataset of 1,821
+  MNI-152 stimulation sites in Data in Brief 2020;28:104892 (PMC6921148,
+  doi:10.1016/j.dib.2019.104892). CC BY 4.0.
+- Skull-stripped ICBM 152 Nonlinear Asymmetric 2009c 1 mm T1w Tri-Planar Mosaic
+  (img/mri/mni152_t1.webp), Montreal Neurological Institute (Fonov et al.,
+  NeuroImage 2011) retrieved via TemplateFlow (Ciric et al., Nature Methods 2022)
+  and masked strictly by desc-brain_mask (zero non-brain voxels).
+- Simulation literature parameters (sim_data.json): Circle of Willis 0D/1D
+  Hagen-Poiseuille parameters adapted from Alastruey J et al., Journal of
+  Biomechanics 2007;40:1794-1805; brainstem safe entry zones after Cavalcanti DD
+  et al., Journal of Neurosurgery 2016;124:1359-1376 and Yagmurlu K et al.;
+  brain-shift and B-mode ultrasound parameters calibrated to RESECT (Xiao Y et
+  al., Medical Physics 2017) and ReMIND (Juvekar P et al., Scientific Data 2024,
+  TCIA, CC BY 4.0).
 
 APPROACHES SPECIMEN (approaches_head.glb) is a composite: SPL Head & Neck skull and
 neck vessels, SPL-PNL brain structures registered into that skull, and MNI-space

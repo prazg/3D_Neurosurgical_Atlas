@@ -1,6 +1,6 @@
 {
  "atlas": "Surgical Anatomy Atlas - brain & spine",
- "version": "2026.12.05",
+ "version": "2026.12.06",
  "feedback": {
   "url": "https://forms.cloud.microsoft/e/knw9EGFEYp",
   "note": "Microsoft Forms link for the atlas feedback questionnaire. Leave blank to hide the Feedback button."
@@ -478,11 +478,631 @@
       "ref": "Pauli et al., Sci Data 2018 (CIT168); StatPearls NBK557847."
      }
     ]
+   },
+   {
+    "markers": "awake_des_hubs",
+    "label": "Awake DES functional hubs (Sarubbo et al. 2020, CC BY 4.0)",
+    "off": true,
+    "swatch": "#ff7043",
+    "radius": 0.12,
+    "points": [
+     {
+      "name": "DES hub: Speech arrest (ventral premotor / Broca) — Cortical (L, n=198)",
+      "mni": [
+       -63.0,
+       4.0,
+       22.0
+      ],
+      "color": "#ffa726",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=198 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-63, 4, 22] mm). Monitored intraoperatively with: Counting (1 to 10) & DO-80 picture naming.",
+      "surg": "Typical 60 Hz stimulation response: Complete reproducible inability to emit speech sounds while awake and attentive. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Motor execution (positive movement) — Cortical (R, n=171)",
+      "mni": [
+       53.0,
+       -4.0,
+       49.0
+      ],
+      "color": "#ef5350",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (R hemisphere, n=171 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [53, -4, 49] mm). Monitored intraoperatively with: Resting / contralateral limb & facial observation + MEP.",
+      "surg": "Typical 60 Hz stimulation response: Involuntary contralateral tonic/clonic muscle contraction (face, hand, arm, or leg). Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Motor execution (positive movement) — Cortical (L, n=154)",
+      "mni": [
+       -55.0,
+       -5.0,
+       43.0
+      ],
+      "color": "#ef5350",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=154 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-55, -5, 43] mm). Monitored intraoperatively with: Resting / contralateral limb & facial observation + MEP.",
+      "surg": "Typical 60 Hz stimulation response: Involuntary contralateral tonic/clonic muscle contraction (face, hand, arm, or leg). Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Somatosensory paraesthesia / dysaesthesia — Cortical (R, n=94)",
+      "mni": [
+       49.0,
+       -18.0,
+       55.0
+      ],
+      "color": "#66bb6a",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (R hemisphere, n=94 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [49, -18, 55] mm). Monitored intraoperatively with: Awake sensory reporting + median/tibial SSEP N20.",
+      "surg": "Typical 60 Hz stimulation response: Contralateral tingling, numbness, or electric paraesthesia in face, hand, or limb. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Lexical retrieval / anomia — Cortical (L, n=89)",
+      "mni": [
+       -67.0,
+       -8.0,
+       1.0
+      ],
+      "color": "#26c6da",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=89 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-67, -8, 1] mm). Monitored intraoperatively with: DO-80 object picture naming (”This is a…”).",
+      "surg": "Typical 60 Hz stimulation response: Preserved fluency (”This is a…”) with inability to retrieve the target noun. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Phonemic paraphasia (dorsal stream / AF-SLF) — Subcortical white-matter (L, n=82)",
+      "mni": [
+       -32.0,
+       -3.0,
+       -10.0
+      ],
+      "color": "#ab47bc",
+      "r": 0.11,
+      "note": "Empirical subcortical white-matter awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=82 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-32, -3, -10] mm). Monitored intraoperatively with: DO-80 naming & pseudoword repetition.",
+      "surg": "Typical 60 Hz stimulation response: Syllable substitution/transposition (e.g., ”tefelone” for ”telephone”) — classic arcuate signature. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Articulatory / verbal apraxia — Cortical (L, n=81)",
+      "mni": [
+       -63.0,
+       4.0,
+       23.0
+      ],
+      "color": "#ffca28",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=81 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-63, 4, 23] mm). Monitored intraoperatively with: Counting & multisyllabic word repetition.",
+      "surg": "Typical 60 Hz stimulation response: Slurred dysarthric articulation, speech distortion, or orofacial articulatory breakdown. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Semantic paraphasia (ventral stream / IFOF) — Subcortical white-matter (L, n=78)",
+      "mni": [
+       -39.0,
+       -9.0,
+       -12.0
+      ],
+      "color": "#42a5f5",
+      "r": 0.11,
+      "note": "Empirical subcortical white-matter awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=78 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-39, -9, -12] mm). Monitored intraoperatively with: DO-80 picture naming & Pyramids-and-Palm-Trees test.",
+      "surg": "Typical 60 Hz stimulation response: Substitution of semantically related word (e.g., ”dog” for ”cat”) — classic IFOF signature. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Motor execution (positive movement) — Subcortical white-matter (R, n=66)",
+      "mni": [
+       27.0,
+       -2.0,
+       17.0
+      ],
+      "color": "#ef5350",
+      "r": 0.11,
+      "note": "Empirical subcortical white-matter awake Direct Electrical Stimulation cluster medoid (R hemisphere, n=66 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [27, -2, 17] mm). Monitored intraoperatively with: Resting / contralateral limb & facial observation + MEP.",
+      "surg": "Typical 60 Hz stimulation response: Involuntary contralateral tonic/clonic muscle contraction (face, hand, arm, or leg). Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Motor execution (positive movement) — Subcortical white-matter (L, n=66)",
+      "mni": [
+       -33.0,
+       -13.0,
+       1.0
+      ],
+      "color": "#ef5350",
+      "r": 0.11,
+      "note": "Empirical subcortical white-matter awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=66 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-33, -13, 1] mm). Monitored intraoperatively with: Resting / contralateral limb & facial observation + MEP.",
+      "surg": "Typical 60 Hz stimulation response: Involuntary contralateral tonic/clonic muscle contraction (face, hand, arm, or leg). Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Articulatory / verbal apraxia — Cortical (R, n=61)",
+      "mni": [
+       63.0,
+       4.0,
+       27.0
+      ],
+      "color": "#ffca28",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (R hemisphere, n=61 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [63, 4, 27] mm). Monitored intraoperatively with: Counting & multisyllabic word repetition.",
+      "surg": "Typical 60 Hz stimulation response: Slurred dysarthric articulation, speech distortion, or orofacial articulatory breakdown. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Somatosensory paraesthesia / dysaesthesia — Subcortical white-matter (R, n=59)",
+      "mni": [
+       34.0,
+       -28.0,
+       36.0
+      ],
+      "color": "#66bb6a",
+      "r": 0.11,
+      "note": "Empirical subcortical white-matter awake Direct Electrical Stimulation cluster medoid (R hemisphere, n=59 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [34, -28, 36] mm). Monitored intraoperatively with: Awake sensory reporting + median/tibial SSEP N20.",
+      "surg": "Typical 60 Hz stimulation response: Contralateral tingling, numbness, or electric paraesthesia in face, hand, or limb. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Somatosensory paraesthesia / dysaesthesia — Cortical (L, n=56)",
+      "mni": [
+       -51.0,
+       -18.0,
+       59.0
+      ],
+      "color": "#66bb6a",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=56 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-51, -18, 59] mm). Monitored intraoperatively with: Awake sensory reporting + median/tibial SSEP N20.",
+      "surg": "Typical 60 Hz stimulation response: Contralateral tingling, numbness, or electric paraesthesia in face, hand, or limb. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Speech arrest (ventral premotor / Broca) — Cortical (R, n=53)",
+      "mni": [
+       62.0,
+       7.0,
+       24.0
+      ],
+      "color": "#ffa726",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (R hemisphere, n=53 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [62, 7, 24] mm). Monitored intraoperatively with: Counting (1 to 10) & DO-80 picture naming.",
+      "surg": "Typical 60 Hz stimulation response: Complete reproducible inability to emit speech sounds while awake and attentive. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Negative motor / movement arrest — Cortical (R, n=51)",
+      "mni": [
+       59.0,
+       5.0,
+       31.0
+      ],
+      "color": "#ff7043",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (R hemisphere, n=51 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [59, 5, 31] mm). Monitored intraoperatively with: Continuous bimanual alternating arm flexion-extension.",
+      "surg": "Typical 60 Hz stimulation response: Sudden arrest or slowing of ongoing voluntary movement without loss of tone or consciousness. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Negative motor / movement arrest — Subcortical white-matter (R, n=45)",
+      "mni": [
+       23.0,
+       6.0,
+       35.0
+      ],
+      "color": "#ff7043",
+      "r": 0.11,
+      "note": "Empirical subcortical white-matter awake Direct Electrical Stimulation cluster medoid (R hemisphere, n=45 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [23, 6, 35] mm). Monitored intraoperatively with: Continuous bimanual alternating arm flexion-extension.",
+      "surg": "Typical 60 Hz stimulation response: Sudden arrest or slowing of ongoing voluntary movement without loss of tone or consciousness. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Negative motor / movement arrest — Cortical (L, n=38)",
+      "mni": [
+       -58.0,
+       3.0,
+       34.0
+      ],
+      "color": "#ff7043",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=38 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-58, 3, 34] mm). Monitored intraoperatively with: Continuous bimanual alternating arm flexion-extension.",
+      "surg": "Typical 60 Hz stimulation response: Sudden arrest or slowing of ongoing voluntary movement without loss of tone or consciousness. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Semantic paraphasia (ventral stream / IFOF) — Cortical (L, n=38)",
+      "mni": [
+       -60.0,
+       16.0,
+       13.0
+      ],
+      "color": "#42a5f5",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=38 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-60, 16, 13] mm). Monitored intraoperatively with: DO-80 picture naming & Pyramids-and-Palm-Trees test.",
+      "surg": "Typical 60 Hz stimulation response: Substitution of semantically related word (e.g., ”dog” for ”cat”) — classic IFOF signature. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Articulatory / verbal apraxia — Subcortical white-matter (L, n=35)",
+      "mni": [
+       -41.0,
+       -11.0,
+       26.0
+      ],
+      "color": "#ffca28",
+      "r": 0.11,
+      "note": "Empirical subcortical white-matter awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=35 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-41, -11, 26] mm). Monitored intraoperatively with: Counting & multisyllabic word repetition.",
+      "surg": "Typical 60 Hz stimulation response: Slurred dysarthric articulation, speech distortion, or orofacial articulatory breakdown. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Lexical retrieval / anomia — Subcortical white-matter (L, n=27)",
+      "mni": [
+       -47.0,
+       -19.0,
+       8.0
+      ],
+      "color": "#26c6da",
+      "r": 0.11,
+      "note": "Empirical subcortical white-matter awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=27 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-47, -19, 8] mm). Monitored intraoperatively with: DO-80 object picture naming (”This is a…”).",
+      "surg": "Typical 60 Hz stimulation response: Preserved fluency (”This is a…”) with inability to retrieve the target noun. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Negative motor / movement arrest — Subcortical white-matter (L, n=27)",
+      "mni": [
+       -20.0,
+       17.0,
+       41.0
+      ],
+      "color": "#ff7043",
+      "r": 0.11,
+      "note": "Empirical subcortical white-matter awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=27 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-20, 17, 41] mm). Monitored intraoperatively with: Continuous bimanual alternating arm flexion-extension.",
+      "surg": "Typical 60 Hz stimulation response: Sudden arrest or slowing of ongoing voluntary movement without loss of tone or consciousness. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Speech & motor perseveration (striatal loop) — Subcortical white-matter (L, n=23)",
+      "mni": [
+       -19.0,
+       27.0,
+       5.0
+      ],
+      "color": "#8d6e63",
+      "r": 0.11,
+      "note": "Empirical subcortical white-matter awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=23 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-19, 27, 5] mm). Monitored intraoperatively with: Serial picture naming & alternating motor sequence.",
+      "surg": "Typical 60 Hz stimulation response: Involuntary repetition of the previous picture name or movement (head of caudate / frontostriatal tract). Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Visuospatial neglect (line bisection) — Cortical (R, n=20)",
+      "mni": [
+       65.0,
+       -30.0,
+       32.0
+      ],
+      "color": "#ec407a",
+      "r": 0.13,
+      "note": "Empirical cortical awake Direct Electrical Stimulation cluster medoid (R hemisphere, n=20 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [65, -30, 32] mm). Monitored intraoperatively with: Intraoperative horizontal line bisection (20 cm line).",
+      "surg": "Typical 60 Hz stimulation response: Rightward deviation (>6.5 mm) on line bisection indicating transient left hemispatial neglect (right SLF II). Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     },
+     {
+      "name": "DES hub: Speech arrest (ventral premotor / Broca) — Subcortical white-matter (L, n=17)",
+      "mni": [
+       -45.0,
+       1.0,
+       31.0
+      ],
+      "color": "#ffa726",
+      "r": 0.11,
+      "note": "Empirical subcortical white-matter awake Direct Electrical Stimulation cluster medoid (L hemisphere, n=17 recorded stimulation sites in Sarubbo et al. 2020, MNI152 [-45, 1, 31] mm). Monitored intraoperatively with: Counting (1 to 10) & DO-80 picture naming.",
+      "surg": "Typical 60 Hz stimulation response: Complete reproducible inability to emit speech sounds while awake and attentive. Population probability hub only — individual functional boundaries shift with glioma plasticity and mass effect, requiring patient-specific awake DES mapping.",
+      "ref": "Sarubbo et al., NeuroImage 2020 (doi:10.1016/j.neuroimage.2019.116237) & Data in Brief 2020 (PMC6921148, CC BY 4.0)."
+     }
+    ]
+   },
+   {
+    "markers": "brainstem_sez",
+    "label": "Brainstem safe entry zones (Cavalcanti / Yagmurlu, schematic)",
+    "off": true,
+    "swatch": "#4ad295",
+    "radius": 0.09,
+    "lines": [
+     {
+      "a": [
+       7.3,
+       -4.1,
+       -14.14
+      ],
+      "b": [
+       5.5,
+       -15.5,
+       -11.5
+      ]
+     },
+     {
+      "a": [
+       21.34,
+       -18.1,
+       -12.2
+      ],
+      "b": [
+       11.5,
+       -23.5,
+       -8.0
+      ]
+     },
+     {
+      "a": [
+       0.0,
+       -45.02,
+       -1.5
+      ],
+      "b": [
+       0.0,
+       -33.5,
+       -4.5
+      ]
+     },
+     {
+      "a": [
+       22.14,
+       -15.2,
+       -25.14
+      ],
+      "b": [
+       13.5,
+       -23.0,
+       -22.5
+      ]
+     },
+     {
+      "a": [
+       19.7,
+       -15.14,
+       -29.94
+      ],
+      "b": [
+       12.5,
+       -24.5,
+       -28.5
+      ]
+     },
+     {
+      "a": [
+       27.82,
+       -25.6,
+       -35.9
+      ],
+      "b": [
+       17.5,
+       -31.0,
+       -33.5
+      ]
+     },
+     {
+      "a": [
+       6.3,
+       -45.78,
+       -30.1
+      ],
+      "b": [
+       4.5,
+       -34.5,
+       -26.5
+      ]
+     },
+     {
+      "a": [
+       6.0,
+       -49.9,
+       -39.5
+      ],
+      "b": [
+       4.2,
+       -38.5,
+       -36.5
+      ]
+     },
+     {
+      "a": [
+       13.1,
+       -24.4,
+       -49.66
+      ],
+      "b": [
+       6.5,
+       -34.0,
+       -47.5
+      ]
+     },
+     {
+      "a": [
+       19.7,
+       -33.1,
+       -50.3
+      ],
+      "b": [
+       9.5,
+       -38.5,
+       -48.5
+      ]
+     },
+     {
+      "a": [
+       0.0,
+       -57.02,
+       -55.5
+      ],
+      "b": [
+       0.0,
+       -45.5,
+       -52.5
+      ]
+     }
+    ],
+    "points": [
+     {
+      "name": "SEZ: Anterior mesencephalic (perioculomotor) zone (Midbrain)",
+      "mni": [
+       5.5,
+       -15.5,
+       -11.5
+      ],
+      "color": "#4ad295",
+      "r": 0.09,
+      "note": "Midbrain microsurgical landmark: Bounded medially by exiting CN III rootlets, superiorly by P1 PCA, inferiorly by SCA, and laterally by corticospinal fibres in the middle 3/5 of the cerebral peduncle. Safe window: 4 x 7 mm window, <=8 mm depth.",
+      "surg": "Recommended corridor: Orbitozygomatic or pterional transsylvian corridor. Pitfall: Medial deviation injures CN III fascicles or red nucleus (Weber/Benedikt syndrome); lateral >4 mm hits pyramidal tract. Schematic MNI152 projection — always rely on direct surface landmarks and IONM.",
+      "ref": "Cavalcanti et al., J Neurosurg 2016; Yagmurlu et al., Neurosurgery 2014; Rhoton Collection."
+     },
+     {
+      "name": "SEZ: Lateral mesencephalic sulcus (Midbrain)",
+      "mni": [
+       11.5,
+       -23.5,
+       -8.0
+      ],
+      "color": "#4ad295",
+      "r": 0.09,
+      "note": "Midbrain microsurgical landmark: Vertical sulcus between the cerebral peduncle anteriorly and mesencephalic tegmentum posteriorly, coursing between P2 PCA above and SCA/CN IV below. Safe window: 8 mm longitudinal sulcus, ~5 mm corridor width.",
+      "surg": "Recommended corridor: Subtemporal transtentorial or extreme lateral supracerebellar-infratentorial. Pitfall: Anterior drift enters cerebral peduncle (CST); deep medial drift contacts medial lemniscus and red nucleus. Schematic MNI152 projection — always rely on direct surface landmarks and IONM.",
+      "ref": "Cavalcanti et al., J Neurosurg 2016; Yagmurlu et al., Neurosurgery 2014; Rhoton Collection."
+     },
+     {
+      "name": "SEZ: Intercollicular safe entry zone (Midbrain)",
+      "mni": [
+       0.0,
+       -33.5,
+       -4.5
+      ],
+      "color": "#4ad295",
+      "r": 0.09,
+      "note": "Midbrain microsurgical landmark: Transverse groove separating superior colliculi (visual) from inferior colliculi (auditory) on the dorsal tectal plate, superior to CN IV frenulum. Safe window: Midline transverse cleft between superior & inferior colliculi.",
+      "surg": "Recommended corridor: Midline or paramedian supracerebellar-infratentorial (SCIT). Pitfall: Superior extension causes Parinaud vertical gaze palsy; inferior extension injures decussating trochlear nerve (CN IV); deep transgresses aqueduct/PAG. Schematic MNI152 projection — always rely on direct surface landmarks and IONM.",
+      "ref": "Cavalcanti et al., J Neurosurg 2016; Yagmurlu et al., Neurosurgery 2014; Rhoton Collection."
+     },
+     {
+      "name": "SEZ: Supratrigeminal zone (Pons)",
+      "mni": [
+       13.5,
+       -23.0,
+       -22.5
+      ],
+      "color": "#4ad295",
+      "r": 0.09,
+      "note": "Pons microsurgical landmark: Ventrolateral upper pons immediately superior to the trigeminal root entry zone (CN V) along the middle cerebellar peduncle transition. Safe window: 4-5 mm above CN V root entry zone.",
+      "surg": "Recommended corridor: Retrosigmoid suprameatal or subtemporal anterior transpetrosal (Kawase). Pitfall: Anterior-medial trajectory encounters dispersed pontine corticospinal bundles; inferior injury causes trigeminal sensory/motor neuropathy. Schematic MNI152 projection — always rely on direct surface landmarks and IONM.",
+      "ref": "Cavalcanti et al., J Neurosurg 2016; Yagmurlu et al., Neurosurgery 2014; Rhoton Collection."
+     },
+     {
+      "name": "SEZ: Peritrigeminal zone (Pons)",
+      "mni": [
+       12.5,
+       -24.5,
+       -28.5
+      ],
+      "color": "#4ad295",
+      "r": 0.09,
+      "note": "Pons microsurgical landmark: Narrow vertical strip just anterior/medial to CN V root entry and lateral to the corticospinal bundles in the basis pontis. Safe window: 2-4 mm corridor anterior-medial to CN V root entry.",
+      "surg": "Recommended corridor: Retrosigmoid or anterior petrosal (Kawase) corridor. Pitfall: Deep medial angulation hits CN VI/VII intrapontine fibres or CST; stay tangential between CN V and basis pontis. Schematic MNI152 projection — always rely on direct surface landmarks and IONM.",
+      "ref": "Cavalcanti et al., J Neurosurg 2016; Yagmurlu et al., Neurosurgery 2014; Rhoton Collection."
+     },
+     {
+      "name": "SEZ: Lateral pontine (middle cerebellar peduncle) zone (Pons)",
+      "mni": [
+       17.5,
+       -31.0,
+       -33.5
+      ],
+      "color": "#4ad295",
+      "r": 0.09,
+      "note": "Pons microsurgical landmark: Avascular corridor on the lateral aspect of the pons/MCP framed superiorly by CN V and inferiorly by the CN VII-VIII complex. Safe window: Vertical sulcus between CN V above and CN VII/VIII below.",
+      "surg": "Recommended corridor: Standard retrosigmoid cerebellopontine angle craniotomy. Pitfall: Inferior traction or heat injures CN VII/VIII at the pontomedullary junction; excessive medial depth reaches CST/lemniscus. Schematic MNI152 projection — always rely on direct surface landmarks and IONM.",
+      "ref": "Cavalcanti et al., J Neurosurg 2016; Yagmurlu et al., Neurosurgery 2014; Rhoton Collection."
+     },
+     {
+      "name": "SEZ: Suprafacial triangle (4th ventricle floor) (Pons)",
+      "mni": [
+       4.5,
+       -34.5,
+       -26.5
+      ],
+      "color": "#4ad295",
+      "r": 0.09,
+      "note": "Pons microsurgical landmark: Rhomboid fossa triangle bounded medially by the median sulcus (spare MLF!), laterally by superior/inferior cerebellar peduncles, and inferiorly by the facial colliculus. Safe window: ~10 mm rostrocaudal x 4 mm lateral to median sulcus (above facial colliculus).",
+      "surg": "Recommended corridor: Midline suboccipital telovelar approach. Pitfall: NEVER incise the facial colliculus inferiorly (CN VI nucleus + CN VII internal genu) or the midline median sulcus (MLF -> internuclear ophthalmoplegia). Schematic MNI152 projection — always rely on direct surface landmarks and IONM.",
+      "ref": "Cavalcanti et al., J Neurosurg 2016; Yagmurlu et al., Neurosurgery 2014; Rhoton Collection."
+     },
+     {
+      "name": "SEZ: Infrafacial triangle (4th ventricle floor) (Pons)",
+      "mni": [
+       4.2,
+       -38.5,
+       -36.5
+      ],
+      "color": "#4ad295",
+      "r": 0.09,
+      "note": "Pons microsurgical landmark: Caudal pontine rhomboid fossa inferior to the facial colliculus, superior to striae medullares/hypoglossal trigone, and lateral to MLF. Safe window: ~7-9 mm vertical triangle between facial colliculus and striae medullares.",
+      "surg": "Recommended corridor: Midline suboccipital telovelar approach. Pitfall: Superior transgression destroys the facial colliculus (complete ipsilateral facial paralysis + lateral gaze palsy); caudal drift hits hypoglossal/vagal trigones. Schematic MNI152 projection — always rely on direct surface landmarks and IONM.",
+      "ref": "Cavalcanti et al., J Neurosurg 2016; Yagmurlu et al., Neurosurgery 2014; Rhoton Collection."
+     },
+     {
+      "name": "SEZ: Anterolateral (pre-olivary) sulcus (Medulla)",
+      "mni": [
+       6.5,
+       -34.0,
+       -47.5
+      ],
+      "color": "#4ad295",
+      "r": 0.09,
+      "note": "Medulla microsurgical landmark: Ventrolateral medullary sulcus between the medullary pyramid medially and inferior olive laterally, caudal to lower hypoglossal rootlets. Safe window: Short ~6 mm longitudinal window between caudal CN XII rootlets and C1 rootlets.",
+      "surg": "Recommended corridor: Far-lateral transcondylar / supracondylar approach. Pitfall: Medial injury damages pyramidal decussation/tract; rostral injury severs CN XII rootlets or vertebral artery/ASA perforators. Schematic MNI152 projection — always rely on direct surface landmarks and IONM.",
+      "ref": "Cavalcanti et al., J Neurosurg 2016; Yagmurlu et al., Neurosurgery 2014; Rhoton Collection."
+     },
+     {
+      "name": "SEZ: Retro-olivary (post-olivary / lateral medullary) sulcus (Medulla)",
+      "mni": [
+       9.5,
+       -38.5,
+       -48.5
+      ],
+      "color": "#4ad295",
+      "r": 0.09,
+      "note": "Medulla microsurgical landmark: Longitudinal groove between the prominent inferior olivary eminence anteriorly and the rootlets of CN IX, X, and XI posteriorly. Safe window: Sulcal cleft immediately dorsal to inferior olive and ventral to CN IX/X/XI.",
+      "surg": "Recommended corridor: Far-lateral or extended inferior retrosigmoid approach. Pitfall: Dorsal retraction stretches CN IX/X rootlets (dysphagia, vocal-cord palsy, vagal bradycardia); deep dorsal injury causes Wallenberg lateral medullary deficits. Schematic MNI152 projection — always rely on direct surface landmarks and IONM.",
+      "ref": "Cavalcanti et al., J Neurosurg 2016; Yagmurlu et al., Neurosurgery 2014; Rhoton Collection."
+     },
+     {
+      "name": "SEZ: Posterior median sulcus (closed medulla) (Medulla)",
+      "mni": [
+       0.0,
+       -45.5,
+       -52.5
+      ],
+      "color": "#4ad295",
+      "r": 0.09,
+      "note": "Medulla microsurgical landmark: Exact dorsal midline sulcus separating left and right fasciculus gracilis below the obex / area postrema. Safe window: Strict midline raphe caudal to obex.",
+      "surg": "Recommended corridor: Midline suboccipital craniotomy (+ C1 posterior arch if needed). Pitfall: Rostral transgression into obex/area postrema causes intractable vomiting and cardiorespiratory instability; off-midline split impairs dorsal-column proprioception. Schematic MNI152 projection — always rely on direct surface landmarks and IONM.",
+      "ref": "Cavalcanti et al., J Neurosurg 2016; Yagmurlu et al., Neurosurgery 2014; Rhoton Collection."
+     },
+     {
+      "name": "NO-TOUCH: Facial colliculus (CN VI nucleus & CN VII internal genu)",
+      "mni": [
+       4.0,
+       -36.5,
+       -31.5
+      ],
+      "color": "#ef5350",
+      "r": 0.1,
+      "note": "No-Touch Hazard microsurgical landmark: Paired paramedian elevation on the pontine floor of the fourth ventricle ~14 mm rostral to obex, separating the suprafacial and infrafacial safe triangles. Safe window: 0 mm — STRICTLY AVOID INCISION.",
+      "surg": "Recommended corridor: Identify with direct floor-of-fourth-ventricle monopolar mapping (0.05-0.2 mA) during telovelar exposure. Pitfall: Incision produces dense ipsilateral LMN facial paralysis + ipsilateral conjugate horizontal gaze palsy (abducens nucleus) + internuclear ophthalmoplegia. Schematic MNI152 projection — always rely on direct surface landmarks and IONM.",
+      "ref": "Cavalcanti et al., J Neurosurg 2016; Yagmurlu et al., Neurosurgery 2014; Rhoton Collection."
+     }
+    ]
    }
   ],
   "theta": 2.5,
   "title": "MNI atlas overlay",
-  "sub": "Tracts, 7T veins, deep nuclei, parcellations & DBS targets",
+  "sub": "Tracts, 7T veins, deep nuclei, parcellations, Awake DES hubs, SEZs & DBS targets",
   "group": "Anatomy"
  },
  "attribution": [
@@ -514,9 +1134,13 @@
   "Brain metastases & longitudinal SRS specimen (case_brain_mets.glb): PROTEAS longitudinal brain metastasis dataset (Diagnostic and follow-up MRIs, CTs, Radiotherapy and Radiomics data of Brain Metastases, subjects P05, P12, P14), Zenodo doi:10.5281/zenodo.17253793, licensed CC BY 4.0. Only lesion masks and a skull-stripped brain mask are redistributed.",
   "Right-hemisphere fibre dissection specimen (bradipho_spc12.glb): BraDiPho Specimen 12 (right hemisphere, 12 photogrammetric Klingler dissection stages + co-registered SLS tractography), Vavassori L, Rheault F, Nocerino E, et al., Nat Commun 2025;16:9801, https://bradipho.eu — licensed CC BY-NC-SA 4.0 (non-commercial, share-alike). Adapted meshes and reconstructed tract envelopes are shared under the same CC BY-NC-SA 4.0 licence.",
   "7T MRI brain & eloquent ROIs specimen (cerebrum7t_glasgow.glb): CEREBRUM-7T 0.63 mm isotropic MP2RAGE out-of-the-scanner 6-class volumetric segmentation and 5-slice expert manual ROI slabs (MCX, EVC, HVC, EAC, HIP; subject sub-025), Svanera M, Benini S, Bontempi D, Muckli L, Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636), OpenNeuro ds003642 v1.1.0 (doi:10.18112/openneuro.ds003642.v1.1.0, CC0 1.0, Imaging Centre of Excellence, Queen Elizabeth University Hospital, University of Glasgow; EU H2020 Human Brain Project SGA2 785907 & SGA3 945539). Strictly intracranial tissue and ROI contours only — no skull, scalp or facial surface.",
-  "Neuro-oncological craniotomy teaching workflows (frontal, temporal & parietal tumour flaps, Tumour OR 3D Mayfield pin-zone checker, Taylor–Haughton Rolandic calculator, DTI threshold sensitivity explorer, and 5-ALA 405 nm mode): original prose and interactive 3D software inspired by Craniotomy for Brain Tumours: Planning, Navigation and Resection (Hazem Eid, Institute of Neurological Sciences, Queen Elizabeth University Hospital, Glasgow, craniotomy-module.pplx.app) and primary neurosurgical literature (Stummer et al., Lancet Oncol 2006; Yousry et al., Brain 1997; Raabe et al., J Neurosurg 2014). Educational approximations only — never for clinical targeting."
+  "Neuro-oncological craniotomy teaching workflows (frontal, temporal & parietal tumour flaps, Tumour OR 3D Mayfield pin-zone checker, Taylor–Haughton Rolandic calculator, DTI threshold sensitivity explorer, and 5-ALA 405 nm mode): original prose and interactive 3D software inspired by Craniotomy for Brain Tumours: Planning, Navigation and Resection (Hazem Eid, Institute of Neurological Sciences, Queen Elizabeth University Hospital, Glasgow, craniotomy-module.pplx.app) and primary neurosurgical literature (Stummer et al., Lancet Oncol 2006; Yousry et al., Brain 1997; Raabe et al., J Neurosurg 2014). Educational approximations only — never for clinical targeting.",
+  "Awake Direct Electrical Stimulation (DES) functional mapping dataset (sim_data.json & MNI Awake DES hubs): Sarubbo S, Tate M, De Benedictis A, Merler S, Moritz-Gasser S, Herbet G, Duffau H, Mapping critical cortical hubs and white matter pathways by direct electrical stimulation: an original functional atlas of the human brain, NeuroImage 2020;205:116237 (doi:10.1016/j.neuroimage.2019.116237) and companion open dataset of 1,821 MNI-152 responses in Data in Brief 2020;28:104892 (PMC6921148, doi:10.1016/j.dib.2019.104892), licensed CC BY 4.0.",
+  "Skull-stripped tri-planar T1w MRI reference mosaics (img/mri/mni152_t1.webp & img/mri/cerebrum7t_t1.webp): derived from the ICBM 152 Nonlinear Asymmetric 2009c 1 mm T1w template via TemplateFlow (Fonov et al., NeuroImage 2011; Ciric et al., Nat Methods 2022, MNI open licence) strictly masked to intracranial parenchyma, and OpenNeuro ds003642 v1.1.0 sub-025 0.63 mm 7T MP2RAGE T1w (Svanera et al., Hum Brain Mapp 2021, CC0 1.0) strictly masked by CEREBRUM-7T intracranial labels (zero scalp, skull, orbital or facial voxels).",
+  "Interactive simulation models (Sim Lab): Circle of Willis 0D/1D Hagen-Poiseuille collateral network adapted from Alastruey J, Parker KH, Peiro J, Byrd SM, Sherwin SJ, J Biomech 2007;40:1794-1805 coupled to TopCoW variants and Liu et al. 2023 arterial territories; brainstem safe entry zones synthesized after Cavalcanti DD et al., J Neurosurg 2016;124:1359-1376 and Yagmurlu K et al.; thoracolumbar pedicle morphometry derived from TCIA Spine-Mets-CT-SEG (CC BY 4.0); and brain-shift / B-mode iUS ranges calibrated to RESECT (Xiao et al., Med Phys 2017) and ReMIND (Juvekar et al., Sci Data 2024, TCIA CC BY 4.0). All simulations are simplified educational models and must never be used for clinical planning."
  ],
  "approaches": "approaches.json",
  "figures": "figures.json",
- "rhoton": "rhoton.json"
+ "rhoton": "rhoton.json",
+ "sim": "sim_data.json"
 }

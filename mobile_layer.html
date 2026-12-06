@@ -80,8 +80,10 @@
   body.m .readout.peek>*:not(.rohead):not(.name):not(.mrobar):not(.mromore):not(.rodepth){display:none!important}
   body.m .readout:not(.peek) .mromore{display:none}
   body.m .readout .eyebrow,body.m .readout .name{cursor:pointer}
-  body.m #quizcard,body.m #orcard{z-index:23!important}
-  body.m #orcard{top:auto!important;left:0!important;right:0!important;width:auto!important;bottom:var(--tabh)!important;max-height:66vh!important;border-radius:16px 16px 0 0;border-bottom:0;padding:12px 16px 16px;overscroll-behavior:contain}
+  body.m #quizcard,body.m #orcard,body.m #simcard{z-index:23!important}
+  body.m #orcard,body.m #simcard{top:auto!important;left:0!important;right:0!important;width:auto!important;bottom:var(--tabh)!important;max-height:66vh!important;border-radius:16px 16px 0 0;border-bottom:0;padding:12px 16px 16px;overscroll-behavior:contain}
+  body.m .endohud{right:8px!important;top:calc(var(--toph) + 6px)!important;bottom:auto!important;width:168px!important;padding:5px 6px!important;z-index:22}
+  body.m .endoring{width:152px!important;height:152px!important}
   body.m .hudbl{left:8px!important;top:calc(var(--toph) + 24px)!important;bottom:auto!important;z-index:18;display:flex!important}
   body.m #orientCv{width:56px;height:56px}
   body.m .scalebar{display:none!important}
@@ -119,7 +121,7 @@
     .mtabs button{flex-direction:row;gap:6px;font-size:11px}.mtabs button svg{width:18px;height:18px}
     .msheet{left:auto;right:0;top:0;bottom:var(--tabh);width:min(400px,52vw);max-height:none;border-radius:16px 0 0 0;border-left:1px solid var(--edge-2);transform:translateX(105%)}
     .msheet.on{transform:none}
-    body.m .readout,body.m .apcard,body.m #orcard{left:auto!important;width:min(380px,48vw)!important;top:var(--toph)!important;max-height:none!important;border-radius:14px 0 0 0;border-left:1px solid var(--edge-2)}
+    body.m .readout,body.m .apcard,body.m #orcard,body.m #simcard{left:auto!important;width:min(380px,48vw)!important;top:var(--toph)!important;max-height:none!important;border-radius:14px 0 0 0;border-left:1px solid var(--edge-2)}
     body.m .readout.peek{top:auto!important}
   }
 </style>
@@ -142,6 +144,7 @@
   <div class="mbody"><div class="msearch"><input id="mQ" type="search" placeholder="Search structures, e.g. caudate, CN VII, C5" autocomplete="off" aria-label="Search structures"/></div><div id="mFindList"></div></div></section>
 <section class="msheet" id="sh-tools" role="dialog" aria-label="View tools"><div class="mgrab"></div><header><h2>View tools</h2><button class="mx">Done</button></header>
   <div class="mbody" id="mToolsBody"><div class="mlinks">
+    <button id="mShare">Copy shareable 3D scene link<small>Share exact specimen, camera, section, calipers &amp; OR pose</small></button>
     <button id="mFeedback" hidden>Send feedback<small>A 5-minute questionnaire: what works and what is missing</small></button>
     <button id="mCredits">Credits &amp; licence<small>Data sources, licences and the educational-use disclaimer</small></button>
     <a href="atlas.html" id="mDesk">Desktop version<small>Full layout with the side panel; first load ~9 MB</small></a>
@@ -199,7 +202,8 @@ if($('peelBar'))$('mLayersBody').appendChild($('peelBar'));
 $('mLayersBody').appendChild($('layers'));
 const ln=document.createElement('p');ln.className='mnote';ln.id='mLayerNote';$('mLayersBody').appendChild(ln);
 const dock=document.querySelector('.dock');$('mToolsBody').insertBefore(dock,$('mToolsBody').firstChild);
-['quizBtn','orBtn','lblBtn','stereoBtn','vrBtn','rhBtn','secBtn','xrayBtn','measBtn'].forEach(id=>{const b=$(id);if(b)b.addEventListener('click',()=>setTimeout(closeSheet,120));});
+['quizBtn','orBtn','simBtn','lblBtn','stereoBtn','vrBtn','rhBtn','secBtn','xrayBtn','measBtn'].forEach(id=>{const b=$(id);if(b)b.addEventListener('click',()=>setTimeout(closeSheet,120));});
+if($('mShare'))$('mShare').onclick=()=>{closeSheet();if(typeof simCopyShare==='function')simCopyShare();};
 dock.querySelectorAll('.cap').forEach(c=>{c.textContent={Others:'Fade other structures',Light:'Brightness',Section:'Cross-section (tap again to turn off)'}[c.textContent]||c.textContent;});
 
 /* ---------- specimens ---------- */
@@ -278,7 +282,7 @@ function roToggle(){readout.classList.toggle('peek');readout.scrollTop=0;}
   bar.addEventListener('touchend',e=>{if(y0==null)return;const dy=e.changedTouches[0].clientY-y0;y0=null;
     if(dy<-30)readout.classList.remove('peek');else if(dy>40){if(readout.classList.contains('peek'))select(null);else readout.classList.add('peek');}},{passive:true});})();
 const _select=select;
-select=function(m){_select(m);if(QZ.on||(typeof OR!=='undefined'&&OR.on&&OR.tab==='pins'&&OR.pinMode)){readout.classList.remove('show');}else if(m){readout.classList.add('peek');readout.scrollTop=0;closeSheet();}isoQ.classList.toggle('on',isolate);mSync();};
+select=function(m){_select(m);if(QZ.on||(typeof OR!=='undefined'&&OR.on&&OR.tab==='pins'&&OR.pinMode)||(typeof SIM!=='undefined'&&SIM.on&&SIM.pickMode)){readout.classList.remove('show');}else if(m){readout.classList.add('peek');readout.scrollTop=0;closeSheet();}isoQ.classList.toggle('on',isolate);mSync();};
 isoBtn.addEventListener('click',()=>isoQ.classList.toggle('on',isolate));
 
 /* ---------- approach card ---------- */
@@ -313,7 +317,7 @@ function rscale(){const a=innerWidth/innerHeight;window.AP_RSCALE=landscape()?1:
 rscale();addEventListener('resize',rscale);
 const _apView=apView;apView=function(){rscale();const a=apCur();if(a&&a.fitWide&&!landscape())window.AP_RSCALE*=1.5;return _apView();};
 /* the card ducks while a structure's notes are open */
-function mSync(){const ro=readout.classList.contains('show')||(typeof orCard!=='undefined'&&orCard.classList.contains('show'));apCard.classList.toggle('ducked',!!(ro&&AP.active));
+function mSync(){const ro=readout.classList.contains('show')||(typeof orCard!=='undefined'&&orCard.classList.contains('show'))||(typeof simCard!=='undefined'&&simCard.classList.contains('show'));apCard.classList.toggle('ducked',!!(ro&&AP.active));
   empty.classList.toggle('off',!!(modelRoot&&selectable.length)||activeSpecimen>=0);
   tabs.querySelector('[data-sheet=layers]').disabled=!selectable.length;tabs.querySelector('[data-sheet=find]').disabled=!selectable.length;
   const ov=specimens[activeSpecimen]&&specimens[activeSpecimen].overlay;$('mLayerNote').textContent=ov?'Overlay layers download the first time you switch them on (size shown). Arterial territories, HCP-MMP and Jülich replace each other.':'Tap a system to hide or show it.';}
@@ -333,8 +337,8 @@ async function loadLayer(sp,L,row){const f=safeFile(L.file);if(!f)return;const s
 $('layers').addEventListener('click',e=>{const sp=specimens[activeSpecimen];if(!sp||!sp.overlay)return;const row=e.target.closest('.layer');if(!row)return;
   const i=[].indexOf.call($('layers').children,row),L=sp.layers[i];if(L&&L.file&&!layerLoaded(L))loadLayer(sp,L,row);},true);
 const _buildOverlayUI=buildOverlayUI;
-buildOverlayUI=function(sp){_buildOverlayUI(sp);[].forEach.call($('layers').children,(row,i)=>{const L=sp.layers[i];if(L&&L.file&&!layerLoaded(L)&&SIZES[L.file]){
-  const c=document.createElement('span');c.className='ct';c.textContent=mb(SIZES[L.file]);row.appendChild(c);}});mSync();};
+buildOverlayUI=function(sp){_buildOverlayUI(sp);[].forEach.call($('layers').children,(row,i)=>{const L=sp.layers[i];if(L&&L.file&&!layerLoaded(L)){if(overlayVis[L.label])loadLayer(sp,L,row);else if(SIZES[L.file]){
+  const c=document.createElement('span');c.className='ct';c.textContent=mb(SIZES[L.file]);row.appendChild(c);}}});mSync();};
 
 /* ---------- touch: two-finger pan, and no accidental taps after a pinch ---------- */
 let pm=null;

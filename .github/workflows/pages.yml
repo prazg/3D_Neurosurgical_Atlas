@@ -51,7 +51,7 @@ jobs:
       - name: Stage static site bundle
         run: |
           mkdir -p _site
-          cp index.html atlas.html mobile.html manifest.json approaches.json figures.json rhoton.json NOTICE LICENSE.md _site/
+          cp index.html atlas.html mobile.html manifest.json approaches.json figures.json rhoton.json sim_data.json NOTICE LICENSE.md _site/
           for f in *.glb; do
             if [ "$f" != "craniospinal.glb" ]; then
               cp "$f" _site/

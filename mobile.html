@@ -12,6 +12,8 @@
     --ink:#e9e4da;--muted:#8a97a0;--faint:#5c6a72;--accent:#e8834a;--cool:#5fb0ad;
     --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;}
   *{box-sizing:border-box}
+  html{color-scheme:dark}
+  .rail,.readout,.apcard{scrollbar-width:thin;scrollbar-color:rgba(159,176,184,.28) transparent}
   html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--sans);overflow:hidden;-webkit-tap-highlight-color:transparent}
   canvas{display:block;touch-action:none}
   body{background:radial-gradient(ellipse at 54% 46%,#142028 0%,#0b1014 72%,#070b0e 100%)}
@@ -185,12 +187,28 @@
   .rhquiz{margin-top:8px}
   .rhq{width:100%;box-sizing:border-box;margin:4px 0 8px;padding:8px 10px;border-radius:8px;border:1px solid #33404a;background:#0d1215;color:#e7e3da;font:14px var(--sans)}
 
-  .secpanel{position:fixed;right:16px;bottom:68px;width:340px;height:340px;z-index:19;background:rgba(11,15,18,.95);border:1px solid var(--edge-2);border-radius:12px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.45)}
-  .secpanel.big{width:min(600px,48vw);height:min(600px,72vh)}.secpanel[hidden]{display:none}
-  .sechd{display:flex;gap:6px;align-items:center;padding:6px 8px 4px;font-size:12px;color:var(--ink)}
-  .sechd button.tool{padding:2px 8px}.secname{flex:1;color:var(--cool);font-family:var(--mono);font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .secpanel{position:fixed;right:16px;bottom:68px;width:348px;height:352px;z-index:19;background:rgba(11,15,18,.95);border:1px solid var(--edge-2);border-radius:12px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.45)}
+  .secpanel.big{width:min(620px,50vw);height:min(620px,74vh)}.secpanel[hidden]{display:none}
+  .sechd{display:flex;gap:4px;align-items:center;padding:6px 8px 4px;font-size:12px;color:var(--ink);flex-wrap:wrap}
+  .sechd button.tool{padding:2px 7px;font-size:10px}.secname{flex:1;min-width:60px;color:var(--cool);font-family:var(--mono);font-size:10.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   #secCv{flex:1;width:100%;min-height:0;display:block;cursor:crosshair}.secft{font-size:10.5px;color:var(--faint);padding:3px 8px 6px;line-height:1.35}
-  body.secon .readout{max-height:calc(100vh - 492px)}
+  body.secon .readout{max-height:calc(100vh - 504px)}
+  .apcard.simcard{width:388px}
+  .endohud{position:fixed;right:16px;bottom:68px;width:252px;z-index:19;background:rgba(11,16,20,.95);border:1px solid var(--edge-2);border-radius:14px;padding:7px 9px 8px;box-shadow:0 8px 30px rgba(0,0,0,.55)}
+  .endohud[hidden]{display:none}
+  body.secon .endohud{right:374px}
+  .endobar{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:5px;font-family:var(--mono);font-size:10.5px;color:var(--cool)}
+  .endobar button.tool{padding:1px 7px;font-size:11px}
+  .endoring{position:relative;width:232px;height:232px;margin:0 auto;border-radius:50%;overflow:hidden;background:#05080a;border:2px solid rgba(95,176,173,.45);box-shadow:inset 0 0 24px rgba(0,0,0,.9)}
+  #endoCv{width:100%;height:100%;display:block;border-radius:50%}
+  .endoret{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .endoft{font-family:var(--mono);font-size:10px;color:var(--muted);text-align:center;margin-top:5px;line-height:1.35}
+  .ionmcv{width:100%;height:68px;display:block;background:#070c0f;border:1px solid var(--edge-2);border-radius:7px;margin-top:6px}
+  .simgrid{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:6px}
+  .qzmodes,.srbar{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+  .qzmodes button,.srbar button{font-family:var(--mono);font-size:10px;padding:3px 7px;border-radius:6px;border:1px solid var(--edge-2);background:var(--panel-2);color:var(--muted);cursor:pointer}
+  .qzmodes button.on{background:var(--accent);color:#1a0f06;border-color:var(--accent);font-weight:700}
+  .srbar button.on{background:rgba(95,176,173,.22);color:#e4f7f6;border-color:var(--cool)}
 
   .specgrp{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin:10px 8px 3px}
   .specgrp:first-child{margin-top:2px}
@@ -233,6 +251,7 @@
     <span class="badge" id="srcBadge">loading…</span>
     <div class="topacts">
       <button class="tool" id="fbBtn" hidden title="A 5-minute questionnaire: what works and what is missing">Feedback</button>
+      <button class="tool" id="shareBtn" title="Copy shareable URL for this exact 3D teaching scene (U)">Share</button>
       <button class="tool" id="snapBtn" title="Save high-resolution PNG snapshot of current 3D view">Snapshot</button>
       <button class="tool" id="creditsBtn">Credits &amp; licence</button>
       <button class="tool" id="helpBtn" title="Keyboard shortcuts and controls (?)">?</button>
@@ -256,7 +275,9 @@
   <div class="apcard" id="apcard" role="region" aria-label="Surgical approach"></div>
   <div class="apcard" id="quizcard" role="region" aria-label="Self-test"></div>
   <div class="apcard orcard" id="orcard" role="region" aria-label="Tumour craniotomy and OR companion"></div>
-  <div class="secpanel" id="secPanel" hidden role="region" aria-label="2D section"><div class="sechd"><b id="secTitle">Section</b><span class="secname" id="secName"></span><button class="tool" id="secFit" title="Reset 2D zoom &amp; pan">1:1</button><button class="tool" id="secBig" title="Larger or smaller">⤢</button><button class="tool" id="secX" aria-label="Close section panel">×</button></div><canvas id="secCv"></canvas><div class="secft" id="secFt"></div></div>
+  <div class="apcard simcard" id="simcard" role="region" aria-label="Neurosurgical simulation studio"></div>
+  <div class="endohud" id="endoHud" hidden role="region" aria-label="Virtual neuroendoscope"><div class="endobar"><span id="endoTitle">0° Endoscope</span><button class="tool" id="endoX" aria-label="Close endoscope">×</button></div><div class="endoring"><canvas id="endoCv" width="232" height="232"></canvas><svg class="endoret" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48.5" fill="none" stroke="rgba(95,176,173,0.5)" stroke-width="1.2"/><line x1="45" y1="50" x2="55" y2="50" stroke="rgba(255,255,255,0.28)" stroke-width="0.6"/><line x1="50" y1="45" x2="50" y2="55" stroke="rgba(255,255,255,0.28)" stroke-width="0.6"/><g id="endoNotch"><polygon points="50,1.5 46.5,8.5 53.5,8.5" fill="#e8834a"/></g></svg></div><div class="endoft" id="endoFt"></div></div>
+  <div class="secpanel" id="secPanel" hidden role="region" aria-label="2D section and MRI"><div class="sechd"><b id="secTitle">Section</b><span class="secname" id="secName"></span><button class="tool on" id="secModeCnt" title="2D anatomical mesh cross-section">2D</button><button class="tool" id="secModeMri" title="Synchronized Axial, Coronal &amp; Sagittal T1w MRI">MRI</button><button class="tool" id="secModeIus" title="Simulated B-mode intraoperative ultrasound fan">iUS</button><button class="tool" id="secFit" title="Reset 2D zoom &amp; pan">1:1</button><button class="tool" id="secBig" title="Larger or smaller">⤢</button><button class="tool" id="secX" aria-label="Close section panel">×</button></div><canvas id="secCv"></canvas><div class="secft" id="secFt"></div></div>
   <div id="labels3d"></div>
   <div class="hovertip" id="hoverTip"></div>
   <div class="measbar" id="measBar"></div>
@@ -297,8 +318,9 @@
         <kbd>H / Shift+H</kbd><span>Hide (peel) selected structure · Restore all hidden</span>
         <kbd>X</kbd><span>Toggle X-Ray translucent deep-anatomy view</span>
         <kbd>M</kbd><span>Toggle 3D surgical caliper (point-to-point mm + ΔR/A/S)</span>
-        <kbd>L · 2</kbd><span>Toggle 3D floating labels · Toggle live 2D cross-section</span>
-        <kbd>O</kbd><span>Toggle Tumour OR studio (Rolandic, 3D Mayfield pins, DTI, 5-ALA)</span>
+        <kbd>L · 2</kbd><span>Toggle 3D floating labels · Toggle 2D section / Tri-MRI / iUS</span>
+        <kbd>O · S</kbd><span>Toggle Tumour OR studio · Toggle Sim Lab (Endoscope, Trajectories, SEZ, DES, CoW)</span>
+        <kbd>Q · U</kbd><span>Toggle Quiz / Clinical Viva / Dissect · Copy shareable 3D scene URL</span>
         <kbd>← / →</kbd><span>Previous / next step in approach or Rhoton plate</span>
         <kbd>R · Esc</kbd><span>Reset camera view · Close active modal / tool / selection</span>
       </div>
@@ -318,7 +340,7 @@
     <div class="vline"></div>
     <div class="grp"><button class="tool" id="isoBtn" title="Isolate selected structure (I)">Isolate</button><button class="tool" id="xrayBtn" title="X-Ray translucent view for deep vessels, tracts &amp; lesions (X)">X-Ray</button><button class="tool" id="resetBtn" title="Reset camera view (R)">Reset</button></div>
     <div class="vline"></div>
-    <div class="grp"><button class="tool" id="lblBtn" title="Show or hide labels (L)">Labels</button><button class="tool" id="measBtn" title="Measure 3D distance &amp; stereotactic offsets in mm (M)">Measure</button><button class="tool" id="quizBtn" title="Self-test on the structures shown">Quiz</button><button class="tool" id="orBtn" title="Tumour craniotomy planning, 3D Mayfield pins, DTI &amp; 5-ALA studio (O)">Tumour OR</button><button class="tool" id="stereoBtn" title="Red-cyan anaglyph 3D (needs glasses)">3D</button><button class="tool" id="vrBtn" hidden title="View in a VR headset">VR</button><button class="tool" id="rhBtn" hidden title="Browse the Rhoton Collection cadaveric plates">Rhoton</button></div>
+    <div class="grp"><button class="tool" id="lblBtn" title="Show or hide labels (L)">Labels</button><button class="tool" id="measBtn" title="Measure 3D distance &amp; stereotactic offsets in mm (M)">Measure</button><button class="tool" id="quizBtn" title="Self-test, Clinical Viva &amp; Dissection challenges (Q)">Quiz</button><button class="tool" id="orBtn" title="Tumour craniotomy planning, 3D Mayfield pins, DTI &amp; 5-ALA studio (O)">Tumour OR</button><button class="tool" id="simBtn" title="Neurosurgical simulation studio: OR positioning, endoscope, trajectories, SEZ, Awake DES &amp; CoW flow (S)">Sim Lab</button><button class="tool" id="stereoBtn" title="Red-cyan anaglyph 3D (needs glasses)">3D</button><button class="tool" id="vrBtn" hidden title="View in a VR headset">VR</button><button class="tool" id="rhBtn" hidden title="Browse the Rhoton Collection cadaveric plates">Rhoton</button></div>
     <div class="vline"></div>
     <div class="grp"><span class="cap">Others</span><input type="range" id="opacity" min="15" max="100" value="100" aria-label="Opacity of unselected"/></div>
     <div class="vline"></div>
@@ -488,15 +510,16 @@ function loadGLBBuffer(buf,label,seq){if(seq!=null&&seq!==loadSeq)return;overlay
     srcBadge.textContent=label||'loaded';finishBuild();frameScene(true);},
     (err)=>{console.error(err);toast('Could not parse that model — valid .glb / .gltf?');});}
 
-function clearScene(){if(typeof measClear==='function')measClear();if(typeof lxMarks==='function')lxMarks(null);if(typeof orClearScene==='function')orClearScene();
+function clearScene(){if(typeof measClear==='function')measClear();if(typeof lxMarks==='function')lxMarks(null);if(typeof orClearScene==='function')orClearScene();if(typeof simClearScene==='function')simClearScene();
   hiddenMeshes.clear();syncPeelBar();
   if(modelRoot){scene.remove(modelRoot);
     modelRoot.traverse(o=>{if(o.isMesh){if(o.geometry&&o.geometry.dispose)o.geometry.dispose();
       if(o.material){if(o.material.map&&o.material.map.dispose)o.material.map.dispose();if(o.material.dispose)o.material.dispose();}}});}
   modelRoot=null;selectable.length=0;Object.keys(bySystem).forEach(k=>delete bySystem[k]);selected=null;}
-function finishBuild(){apInit();buildUI();syncClip();select(null);if(AP.pending){const _p=AP.pending,_st=AP.pendingStep||0;AP.pending=null;AP.pendingStep=0;setTimeout(()=>{apStart(_p);if(_st>0&&AP.active===_p){const a=apCur();if(a&&a.steps&&_st<a.steps.length){AP.step=_st;apRender();applyOpacity();}}},60);}
+function finishBuild(){if(modelRoot){modelRoot.userData._basePos=modelRoot.position.clone();modelRoot.userData._baseScale=modelRoot.scale.clone();modelRoot.userData._worldPivot=new THREE.Box3().setFromObject(modelRoot).getCenter(new THREE.Vector3());}
+  apInit();buildUI();syncClip();select(null);if(AP.pending){const _p=AP.pending,_st=AP.pendingStep||0;AP.pending=null;AP.pendingStep=0;setTimeout(()=>{apStart(_p);if(_st>0&&AP.active===_p){const a=apCur();if(a&&a.steps&&_st<a.steps.length){AP.step=_st;apRender();applyOpacity();}}},60);}
   else{const _sp=specimens[activeSpecimen];if(_sp&&_sp.autostart&&AP.all.some(x=>x.id===_sp.autostart&&x.specimen===_sp.url))setTimeout(()=>apStart(_sp.autostart),60);}
-  if(typeof orAfterLoad==='function')orAfterLoad();}
+  if(typeof orAfterLoad==='function')orAfterLoad();if(typeof simAfterLoad==='function')simAfterLoad();}
 /* fit the camera to what is actually on screen, and align section axes to the specimen's anatomical frame */
 let fitR=9;
 function frameScene(resetAngles){if(!modelRoot)return;modelRoot.updateMatrixWorld(true);var box=new THREE.Box3();
@@ -561,7 +584,8 @@ function applyOpacity(){const _pw=!!(AP.active&&(apCur()||{}).mode==='pathway');
   if(m.userData.apprPart){vis=vis&&apVisible(m);if(vis){if(/corridor/i.test(m.userData.name))base=Math.min(base,0.42);else if(/dissected fibres/i.test(m.userData.name))base=Math.min(base,0.62);else if(AP.ghost&&/^st\d/.test(m.userData.apprTag||''))base=Math.min(base,0.38);else if(m.userData.apprTag==='bone'&&apStepHas('corridor'))base=Math.min(base,0.3);}}
   else if(AP.active){var o=apOverride(m);if(o===0)vis=false;else if(o!=null)base=Math.min(base,o);apRisk=!!m.userData._risk;apLes=!!m.userData._lesion;}
   var orVis=typeof orStyleMesh==='function'?orStyleMesh(m,sel,base):null;if(orVis)base=orVis.base;
-  if(xrayMode&&!sel&&!apRisk&&!apLes&&!(orVis&&orVis.forceOp)){const sy=m.userData.system;base=Math.min(base,(sy==='vascular'||sy==='lesion'||sy==='csf'||sy==='approach')?0.78:0.17);}
+  var simVis=typeof simStyleMesh==='function'?simStyleMesh(m,sel,base):null;if(simVis)base=simVis.base;
+  if(xrayMode&&!sel&&!apRisk&&!apLes&&!(orVis&&orVis.forceOp)&&!(simVis&&simVis.forceOp)){const sy=m.userData.system;base=Math.min(base,(sy==='vascular'||sy==='lesion'||sy==='csf'||sy==='approach')?0.78:0.17);}
   m.visible=vis;
   var op=sel?1:Math.min(base,othersOpacity),tr=op<0.999;m.material.opacity=op;
   if(m.material.transparent!==tr){m.material.transparent=tr;m.material.needsUpdate=true;}m.material.depthWrite=!tr;
@@ -573,7 +597,9 @@ function applyOpacity(){const _pw=!!(AP.active&&(apCur()||{}).mode==='pathway');
   else if(apRisk){m.material.emissive.copy(RISKCOL);m.material.emissiveIntensity=0.45;}
   else if(apLes){m.material.emissive.copy(_pw?PWCOL:LESCOL);m.material.emissiveIntensity=0.55;}
   else if(orVis&&orVis.em){m.material.emissive.copy(orVis.em);m.material.emissiveIntensity=orVis.ei;}
+  else if(simVis&&simVis.em){m.material.emissive.copy(simVis.em);m.material.emissiveIntensity=simVis.ei;}
   else{m.material.emissive.setHex(0);m.material.emissiveIntensity=0;}
+  if(simVis&&simVis.tint&&!sel&&!apLes){if(!m.userData._cSim)m.userData._cSim=m.material.color.clone();m.material.color.copy(simVis.tint);}else if(m.userData._cSim){m.material.color.copy(m.userData._cSim);m.userData._cSim=null;}
   if(apLes&&!sel){if(!m.userData._c0)m.userData._c0=m.material.color.clone();m.material.color.copy(_pw?PWBASE:LESBASE);}else if(m.userData._c0){m.material.color.copy(m.userData._c0);m.userData._c0=null;}});
   if(overlayMode&&modelRoot)modelRoot.children.forEach(o=>{if(o.userData&&o.userData.overlayLayer)o.visible=(overlayVis[o.userData.overlayLayer]!==false)&&!(isolate&&selected);});}
 /* cross-link selected anatomy to matching surgical approaches, syndromes & pathways */
@@ -602,12 +628,13 @@ function showReadoutExt(mesh){const box=document.getElementById('ro-ext'),lbl=do
   const r1=el_('a',null,'Radiopaedia (MRI/CT): “'+q+'”');r1.href='https://radiopaedia.org/search?q='+encodeURIComponent(q);r1.target='_blank';r1.rel='noopener noreferrer';box.appendChild(r1);
   box.appendChild(document.createTextNode(' · '));
   const r2=el_('a',null,'PubMed Central (open access)');r2.href='https://pmc.ncbi.nlm.nih.gov/search/?term='+encodeURIComponent(q+' neurosurgery anatomy');r2.target='_blank';r2.rel='noopener noreferrer';box.appendChild(r2);}
-function select(mesh){if(QZ.on&&!QZ._int&&mesh){if(QZ.mode==='find'&&!QZ.answered){qzTap(mesh);return;}if(!QZ.answered)return;}selected=mesh;
+function select(mesh){if(QZ.on&&!QZ._int&&mesh){if(QZ.mode==='find'&&!QZ.answered){qzTap(mesh);return;}if(QZ.mode==='viva'&&!QZ.answered){qzVivaTap(mesh);return;}if(QZ.mode==='dissect'&&!QZ.answered){qzDissectTap(mesh);return;}if(!QZ.answered)return;}selected=mesh;
   if(mesh){const s=SYSTEMS[mesh.userData.system];readout.classList.add('show');roName.textContent=mesh.userData.name;roSys.textContent=s.name;
     roSw.style.background=hex(s.color);roTeach.textContent=mesh.userData.teach;roSurg.textContent=mesh.userData.surg||'';var _hs=!!mesh.userData.surg;roSurg.style.display=_hs?'':'none';if(roSurg.previousElementSibling)roSurg.previousElementSibling.style.display=_hs?'':'none';
     var _rf=mesh.userData.ref;roRef.textContent=_rf||'';roRef.style.display=_rf?'':'none';roRefLbl.style.display=_rf?'':'none';
     document.querySelectorAll('.srow').forEach(r=>r.classList.toggle('active',r.dataset.i==selectable.indexOf(mesh)));pin.textContent=mesh.userData.name.toLowerCase();
     syncPeelBar();syncDepthBadge();showReadoutGuides(mesh);showReadoutFigs(mesh);rhReadout(mesh);showReadoutExt(mesh);
+    if(typeof secSyncFromMesh==='function')secSyncFromMesh(mesh);
   }else{readout.classList.remove('show');pin.classList.remove('show');document.querySelectorAll('.srow').forEach(r=>r.classList.remove('active'));syncDepthBadge();}
   applyOpacity();}
 
@@ -634,10 +661,11 @@ function showReadoutFigs(mesh){const box=document.getElementById('ro-fig'),lbl=d
   const ids=mesh&&!mesh.userData.apprPart?figsFor(mesh.userData.name):[];lbl.style.display=ids.length?'':'none';if(!ids.length)return;box.appendChild(figThumbs(ids));box.appendChild(figCredit());}
 
 /* ---------- live 2D section panel: cuts every visible mesh with the clipping plane and draws the outlines (plain JS) ---------- */
-const SEC={on:false,big:false,items:[],view:null,tmr:0,ms:0,hover:null,basis:null,frame:null,zoom:1,px:0,py:0};
+const SEC={on:false,big:false,mode:'cnt',items:[],view:null,tmr:0,ms:0,hover:null,basis:null,frame:null,zoom:1,px:0,py:0,mriRas:[0,-14,4],mriSyncClip:true,mriPin:true,mriImgs:{},mriPinObj:null,mriNear:'',speckle:null};
 function secFrame(){const sp=specimens[activeSpecimen]||{};const f=sp.frame;if(f==='none')return null;
-  if(f&&Array.isArray(f.R)&&Array.isArray(f.A))return {R:new THREE.Vector3(...f.R),A:new THREE.Vector3(...f.A),S:new THREE.Vector3(0,1,0)};
-  return {R:new THREE.Vector3(1,0,0),A:new THREE.Vector3(0,0,-1),S:new THREE.Vector3(0,1,0)};}
+  const out=(f&&Array.isArray(f.R)&&Array.isArray(f.A))?{R:new THREE.Vector3(...f.R),A:new THREE.Vector3(...f.A),S:new THREE.Vector3(0,1,0)}:{R:new THREE.Vector3(1,0,0),A:new THREE.Vector3(0,0,-1),S:new THREE.Vector3(0,1,0)};
+  if(typeof SIM!=='undefined'&&SIM.qPos){out.R.applyQuaternion(SIM.qPos);out.A.applyQuaternion(SIM.qPos);out.S.applyQuaternion(SIM.qPos);}
+  return out;}
 function secBasis(){const n=clipPlane.normal,fr=secFrame()||{R:new THREE.Vector3(1,0,0),A:new THREE.Vector3(0,0,-1),S:new THREE.Vector3(0,1,0)};
   const R=fr.R,A=fr.A,S=fr.S,ab=v=>Math.abs(v.dot(n));
   // pick the in-plane axes in radiological convention: patient right on screen left, anterior up (axial) / anterior left (sagittal)
@@ -652,7 +680,7 @@ function secColor(m){if(m.userData._c0||!m.material.vertexColors)return '#'+m.ma
   if(c){let r=0,g=0,b=0,k=0;const st=Math.max(1,Math.floor(c.count/200));for(let i=0;i<c.count;i+=st){r+=c.getX(i);g+=c.getY(i);b+=c.getZ(i);k++;}
     if(k)out='#'+new THREE.Color(r/k,g/k,b/k).convertLinearToSRGB().getHexString();}
   m.userData._secCol=out;return out;}
-function secCompute(){SEC.tmr=0;if(!SEC.on)return;if(!clipOn||!modelRoot){SEC.items=[];secDraw();return;}
+function secCompute(){SEC.tmr=0;if(!SEC.on)return;if(SEC.mode==='mri'){secDraw();return;}if(!clipOn||!modelRoot){SEC.items=[];secDraw();return;}
   const t0=performance.now();modelRoot.updateMatrixWorld(true);const B=secBasis();SEC.basis=B;const P=clipPlane;const items=[];
   const inv=new THREE.Matrix4(),lp=new THREE.Plane(),box=new THREE.Box3(),vb=new THREE.Box3();
   for(const m of selectable){
@@ -694,6 +722,8 @@ function secXf(){const cv=document.getElementById('secCv'),W=cv.clientWidth,H=cv
 function secDraw(){const cv=document.getElementById('secCv');if(!cv||!SEC.on)return;const dpr=Math.min(devicePixelRatio||1,2),W=cv.clientWidth,H=cv.clientHeight;
   cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);const g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.fillStyle='#0b0f12';g.fillRect(0,0,W,H);
   const ft=document.getElementById('secFt'),ti=document.getElementById('secTitle');
+  if(SEC.mode==='mri'&&typeof secDrawMri==='function'){secDrawMri(cv,g,W,H,ft,ti);return;}
+  if(SEC.mode==='ius'&&typeof secDrawIus==='function'){secDrawIus(cv,g,W,H,ft,ti);return;}
   if(!clipOn){ti.textContent='Section';g.fillStyle='#8fa1a9';g.font='12px system-ui,sans-serif';g.textAlign='center';g.fillText('Choose Sag, Cor or Ax in the Section controls',W/2,H/2-8);g.fillText('then move the slider to cut the model.',W/2,H/2+10);ft.textContent='';return;}
   const offWorld=-(clipPlane.constant+clipPlane.normal.dot(clipCenter)),offStr=mmPerUnit?(' · '+(offWorld*mmPerUnit>=0?'+':'')+Math.round(offWorld*mmPerUnit)+' mm'):'';
   ti.textContent=(SEC.basis?SEC.basis.name:'')+' section'+offStr;
@@ -711,23 +741,32 @@ function secDraw(){const cv=document.getElementById('secCv');if(!cv||!SEC.on)ret
 function secHit(ev){const cv=document.getElementById('secCv'),r=cv.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top,g=cv.getContext('2d');
   for(let i=SEC.items.length-1;i>=0;i--){const it=SEC.items[i];if(!it.path)continue;if(g.isPointInPath(it.path,x,y,'evenodd'))return it.m;}
   g.lineWidth=6;for(let i=SEC.items.length-1;i>=0;i--){const it=SEC.items[i];if(it.path&&g.isPointInStroke(it.path,x,y))return it.m;}return null;}
+function secSetMode(md){SEC.mode=md;['Cnt','Mri','Ius'].forEach(k=>{const b=document.getElementById('secMode'+k);if(b)b.classList.toggle('on',k.toLowerCase()===md);});
+  const fitB=document.getElementById('secFit');if(fitB)fitB.style.display=(md==='mri')?'none':'';
+  if(!SEC.on)secOpen(true);
+  if(md==='ius'&&!clipOn&&modelRoot)setAxis('c');
+  if(md!=='mri'&&typeof secClearMriPin==='function')secClearMriPin();
+  else if(md==='mri'&&typeof secSyncMriPin==='function')secSyncMriPin();
+  secDirty();}
 function secOpen(on){SEC.on=on;const p=document.getElementById('secPanel');p.hidden=!on;document.body.classList.toggle('secon',on);document.getElementById('secBtn').classList.toggle('on',on);
-  if(on){if(!clipOn&&modelRoot)setAxis('s');secDirty();}}
+  if(!on&&typeof secClearMriPin==='function')secClearMriPin();
+  if(on){if(SEC.mode!=='mri'&&!clipOn&&modelRoot)setAxis(SEC.mode==='ius'?'c':'s');if(SEC.mode==='mri'&&typeof secSyncMriPin==='function')secSyncMriPin();secDirty();}}
 function secInit(){const b=document.getElementById('secBtn');if(!b)return;b.onclick=()=>secOpen(!SEC.on);document.getElementById('secX').onclick=()=>secOpen(false);
   document.getElementById('secBig').onclick=()=>{SEC.big=!SEC.big;document.getElementById('secPanel').classList.toggle('big',SEC.big);secDraw();};
   const fitB=document.getElementById('secFit');if(fitB)fitB.onclick=()=>{SEC.zoom=1;SEC.px=0;SEC.py=0;secDraw();};
-  const cv=document.getElementById('secCv');let pan=false,sx=0,sy=0,ox=0,oy=0;
-  cv.addEventListener('pointerdown',ev=>{pan=true;sx=ev.clientX;sy=ev.clientY;ox=SEC.px;oy=SEC.py;cv.setPointerCapture(ev.pointerId);});
-  cv.addEventListener('pointermove',ev=>{if(pan){SEC.px=ox+(ev.clientX-sx);SEC.py=oy+(ev.clientY-sy);secDraw();return;}
+  ['cnt','mri','ius'].forEach(md=>{const mb=document.getElementById('secMode'+md[0].toUpperCase()+md.slice(1));if(mb)mb.onclick=()=>secSetMode(md);});
+  const cv=document.getElementById('secCv');let pan=false,mriDrag=false,sx=0,sy=0,ox=0,oy=0;
+  cv.addEventListener('pointerdown',ev=>{if(SEC.mode==='mri'&&typeof secMriPointer==='function'){mriDrag=true;cv.setPointerCapture(ev.pointerId);secMriPointer(ev,true);return;}pan=true;sx=ev.clientX;sy=ev.clientY;ox=SEC.px;oy=SEC.py;cv.setPointerCapture(ev.pointerId);});
+  cv.addEventListener('pointermove',ev=>{if(SEC.mode==='mri'){if(mriDrag&&typeof secMriPointer==='function')secMriPointer(ev,false);return;}if(pan){SEC.px=ox+(ev.clientX-sx);SEC.py=oy+(ev.clientY-sy);secDraw();return;}
     const m=secHit(ev);if(m!==SEC.hover){SEC.hover=m;document.getElementById('secName').textContent=m?m.userData.name:'';secDraw();}});
-  cv.addEventListener('pointerup',ev=>{const moved=Math.hypot(ev.clientX-sx,ev.clientY-sy);pan=false;if(moved>5)return;const m=secHit(ev);if(m){select(m);document.getElementById('secName').textContent=m.userData.name;}});
-  cv.addEventListener('pointercancel',()=>{pan=false;});
-  cv.addEventListener('mouseleave',()=>{if(!pan){SEC.hover=null;document.getElementById('secName').textContent='';secDraw();}});
-  cv.addEventListener('wheel',ev=>{ev.preventDefault();const r=cv.getBoundingClientRect(),mx=ev.clientX-r.left-cv.clientWidth/2,my=ev.clientY-r.top-cv.clientHeight/2;
+  cv.addEventListener('pointerup',ev=>{if(SEC.mode==='mri'){mriDrag=false;return;}const moved=Math.hypot(ev.clientX-sx,ev.clientY-sy);pan=false;if(moved>5)return;const m=secHit(ev);if(m){select(m);document.getElementById('secName').textContent=m.userData.name;}});
+  cv.addEventListener('pointercancel',()=>{pan=false;mriDrag=false;});
+  cv.addEventListener('mouseleave',()=>{if(!pan){SEC.hover=null;if(SEC.mode!=='mri')document.getElementById('secName').textContent='';secDraw();}});
+  cv.addEventListener('wheel',ev=>{ev.preventDefault();if(SEC.mode==='mri'&&typeof secMriWheel==='function'){secMriWheel(ev);return;}const r=cv.getBoundingClientRect(),mx=ev.clientX-r.left-cv.clientWidth/2,my=ev.clientY-r.top-cv.clientHeight/2;
     const f=ev.deltaY<0?1.14:0.88,nz=Math.max(0.75,Math.min(12,SEC.zoom*f)),k=nz/SEC.zoom;SEC.px=mx-(mx-SEC.px)*k;SEC.py=my-(my-SEC.py)*k;SEC.zoom=nz;secDraw();},{passive:false});
-  cv.addEventListener('dblclick',ev=>{const m=secHit(ev);if(m){select(m);flyTo(m);}else{SEC.zoom=1;SEC.px=0;SEC.py=0;secDraw();}});
+  cv.addEventListener('dblclick',ev=>{if(SEC.mode==='mri')return;const m=secHit(ev);if(m){select(m);flyTo(m);}else{SEC.zoom=1;SEC.px=0;SEC.py=0;secDraw();}});
   const _ao=applyOpacity;applyOpacity=function(){_ao.apply(this,arguments);secDirty();};
-  const _uc=updateClip;updateClip=function(){_uc.apply(this,arguments);secDirty();};
+  const _uc=updateClip;updateClip=function(){_uc.apply(this,arguments);if(SEC.on&&SEC.mode==='mri'&&SEC.mriSyncClip&&typeof secClipToMri==='function')secClipToMri();secDirty();};
   const _sa=setAxis;setAxis=function(){_sa.apply(this,arguments);secDirty();};
   addEventListener('resize',()=>{if(SEC.on)secDraw();});}
 setTimeout(secInit,0);
@@ -893,6 +932,7 @@ function apMarkRisks(a){selectable.forEach(m=>{m.userData._risk=false;m.userData
 function apStart(id){const a=AP.all.find(x=>x.id===id);if(!a||!modelRoot)return;
   if(typeof QZ!=='undefined'&&QZ.on)qzEnd();
   if(typeof OR!=='undefined'&&OR.on)orToggle(false);
+  if(typeof SIM!=='undefined'&&SIM.on)simToggle(false);
   if(a.specimen&&AP.file!==a.specimen){const si=specimens.findIndex(s=>s.url===a.specimen);if(si>=0){AP.pending=id;if(si!==activeSpecimen)loadSpecimen(si);}return;}
   AP.active=id;AP.step=0;apMarkRisks(a);
   document.querySelectorAll('.aprow').forEach(r=>r.classList.toggle('active',r.dataset.id===id));
@@ -958,6 +998,8 @@ function apRender(){const a=apCur();if(!a){apCard.classList.remove('show');retur
   apCard.appendChild(el_('div','apwarn',a.mode==='pathway'?'Teaching schematic: tracts are population-average tractography and relay spheres are approximate. '+(a.schematic||'')+' Not for diagnosis or surgical planning.':a.mode==='syndrome'?'Teaching summary: real lesions rarely respect these boundaries and presentations vary. '+(a.schematic||'')+' Not for diagnosis or clinical decision-making.':(a.mode==='dissection'?'Data note: '+(a.schematic||''):'Model note: '+(a.schematic||'')+' Teaching illustration on a composite, partly schematic model.')+' Not for diagnosis, operative planning or navigation.'));
   apCard.classList.add('show');}
 function apDeepLink(){const h=location.hash||'';
+  if(typeof simApplyShare==='function'&&/[?&#]state=([A-Za-z0-9_-]+)/.test(h)){simApplyShare(h);return;}
+  if(/[?&#]sim=([a-z]+)/i.exec(h)&&typeof simToggle==='function'){const tb=/[?&#]sim=([a-z]+)/i.exec(h)[1].toLowerCase();if(['scope','traj','sez','des','cow'].indexOf(tb)>=0)SIM.tab=tb;simToggle(true);}
   const sm=/[?&#]specimen=([a-z0-9._-]+)/i.exec(h);
   if(sm){const q=sm[1].toLowerCase();const si=specimens.findIndex(s=>(q==='overlay'&&s.overlay)||(s.url&&s.url.toLowerCase()===q)||(s.url&&s.url.toLowerCase().replace(/\.glb$/,'')===q));
     if(si>=0&&si!==activeSpecimen){loadSpecimen(si);return;}}
@@ -987,7 +1029,7 @@ function buildSpecimenList(){const el=document.getElementById('specimens');el.in
     const go=()=>{loadSpecimen(i);if(innerWidth<=820)rail.classList.remove('open');};d.onclick=go;d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}};el.appendChild(d);});});}
 (function(){const h=document.getElementById('specHdr'),r=document.getElementById('rail');let c=false;try{c=localStorage.getItem('atlasSpecCollapsed')==='1';}catch(e){}r.classList.toggle('speccol',c);
   const t=()=>{const v=!r.classList.contains('speccol');r.classList.toggle('speccol',v);try{localStorage.setItem('atlasSpecCollapsed',v?'1':'0');}catch(e){}};h.onclick=t;h.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t();}};})();
-async function loadSpecimen(i){const seq=++loadSeq;if(typeof QZ!=='undefined'&&QZ.on)qzEnd();
+async function loadSpecimen(i){const seq=++loadSeq;if(typeof QZ!=='undefined'&&QZ.on&&!QZ._loading)qzEnd();
   activeSpecimen=i;buildSpecimenList();const sp=specimens[i];if(!sp)return;
   apOffset(false);AP.active=null;AP.file=sp.url||null;apCard.classList.remove('show');document.getElementById('apSec').style.display='none';
   Object.keys(layerState).forEach(function(k){delete layerState[k];});(sp.hide||[]).forEach(function(k){layerState[k]=true;});
@@ -1023,7 +1065,8 @@ async function loadOverlay(sp,seq){const _seq=seq!=null?seq:loadSeq;
     }catch(e){if(_seq===loadSeq)toast('Could not load '+L.label+' — host the .glb next to the page.');}
   }
   if(_seq!==loadSeq)return;
-  syncClip();buildOverlayUI(sp);applyOpacity();select(null);frameScene(true);if(typeof orAfterLoad==='function')orAfterLoad();
+  if(modelRoot){modelRoot.userData._basePos=modelRoot.position.clone();modelRoot.userData._baseScale=modelRoot.scale.clone();modelRoot.userData._worldPivot=new THREE.Box3().setFromObject(modelRoot).getCenter(new THREE.Vector3());}
+  syncClip();buildOverlayUI(sp);applyOpacity();select(null);frameScene(true);if(typeof orAfterLoad==='function')orAfterLoad();if(typeof simAfterLoad==='function')simAfterLoad();
 }
 function addMarkers(L){const defCol=/^#[0-9a-f]{6}$/i.test(String(L.swatch||''))?parseInt(L.swatch.slice(1),16):0xffcc44,defR=+L.radius||0.12;
   (L.points||[]).forEach(p=>{const col=/^#[0-9a-f]{6}$/i.test(String(p.color||''))?parseInt(p.color.slice(1),16):defCol;
@@ -1134,9 +1177,10 @@ function updateHover(e){if(!hoverTip||QZ.on||dragging||document.body.classList.c
   if(hoverTmr)return;hoverTmr=setTimeout(()=>{hoverTmr=0;},45);
   const res=pickRay(e.clientX,e.clientY),m=res.list[0];
   const pm=typeof OR!=='undefined'&&OR.on&&OR.tab==='pins'&&OR.pinMode;
-  el.style.cursor=(MEAS.on||pm)?'crosshair':(m?'pointer':'');
+  const spm=typeof SIM!=='undefined'&&SIM.on&&SIM.pickMode;
+  el.style.cursor=(MEAS.on||pm||spm)?'crosshair':(m?'pointer':'');
   if(!m){hoverTip.classList.remove('show');return;}
-  hoverTip.textContent=pm?('Place Mayfield pin on: '+shortName(m.userData.name)):(MEAS.on?('Measure on: '+shortName(m.userData.name)):shortName(m.userData.name));
+  hoverTip.textContent=spm?(SIM.pickPrompt+': '+shortName(m.userData.name)):(pm?('Place Mayfield pin on: '+shortName(m.userData.name)):(MEAS.on?('Measure on: '+shortName(m.userData.name)):shortName(m.userData.name)));
   hoverTip.style.left=Math.min(innerWidth-265,e.clientX+14)+'px';hoverTip.style.top=Math.max(54,e.clientY+14)+'px';
   hoverTip.classList.add('show');}
 
@@ -1170,6 +1214,8 @@ if(measBtn)measBtn.onclick=()=>measToggle();
 
 el.addEventListener('pointerup',e=>{if(e.button&&e.button!==0)return;if(Math.hypot(e.clientX-downX,e.clientY-downY)>6)return;
   const res=pickRay(e.clientX,e.clientY);
+  if(typeof SIM!=='undefined'&&SIM.on&&SIM.tab==='sez'&&SIM.sezObjs.length){ndc.x=(e.clientX/innerWidth)*2-1;ndc.y=-(e.clientY/innerHeight)*2+1;raycaster.setFromCamera(ndc,camera);const sh=raycaster.intersectObjects(SIM.sezObjs,false).find(x=>x.object.userData&&x.object.userData._sezId);if(sh){SIM.sezId=sh.object.userData._sezId;simBuildSez();simRender();return;}}
+  if(typeof SIM!=='undefined'&&SIM.on&&SIM.pickMode){simHandlePick(res);return;}
   if(typeof OR!=='undefined'&&OR.on&&OR.tab==='pins'&&OR.pinMode){orAddPinHit(res);return;}
   if(MEAS.on){const m0=res.list[0];if(m0)measAddPoint(res.hitMap.get(m0));return;}
   if(!res.list.length){RAY_CYCLE.list=[];select(null);hideHint();return;}
@@ -1177,6 +1223,7 @@ el.addEventListener('pointerup',e=>{if(e.button&&e.button!==0)return;if(Math.hyp
     RAY_CYCLE.list=res.list;RAY_CYCLE.idx=(RAY_CYCLE.list.indexOf(selected)+1)%RAY_CYCLE.list.length;
     select(RAY_CYCLE.list[RAY_CYCLE.idx]);}
   else{RAY_CYCLE.x=e.clientX;RAY_CYCLE.y=e.clientY;RAY_CYCLE.list=res.list;RAY_CYCLE.idx=0;select(res.list[0]);}
+  if(SEC.on&&SEC.mode==='mri'&&selected&&res.hitMap.has(selected)&&typeof secSyncFromWorld==='function')secSyncFromWorld(res.hitMap.get(selected).point,selected.userData.name);
   hideHint();});
 const proj=new THREE.Vector3(),pinWorld=new THREE.Vector3();
 function updatePin(){if(!selected||!selected.visible||innerWidth<=820){pin.classList.remove('show');pinline.style.opacity=0;pindot.style.opacity=0;return;}
@@ -1197,7 +1244,7 @@ const toastEl=document.getElementById('toast');let toastTimer;function toast(m){
 /* ---------- 3D anatomical orientation gizmo & live mm scale bar ---------- */
 const ORIENT={poles:[],cv:document.getElementById('orientCv')};
 function updateOrientAndScale(){
-  document.body.classList.toggle('cardopen',apCard.classList.contains('show')||qzCard.classList.contains('show')||orCard.classList.contains('show'));
+  document.body.classList.toggle('cardopen',apCard.classList.contains('show')||qzCard.classList.contains('show')||orCard.classList.contains('show')||(typeof simCard!=='undefined'&&simCard.classList.contains('show')));
   const hasModel=!!(modelRoot&&selectable.length);
   /* live mm scale bar */
   const sb=document.getElementById('scaleBar'),sl=document.getElementById('scaleLbl'),sline=document.getElementById('scaleLine');
@@ -1242,7 +1289,10 @@ if(ORIENT.cv){ORIENT.cv.addEventListener('click',ev=>{if(!ORIENT.poles.length||!
 function animate(){const xr=renderer.xr&&renderer.xr.isPresenting;if(!xr){const sp=Math.sin(orbit.phi);
   camera.position.set(target.x+orbit.r*sp*Math.sin(orbit.theta),target.y+orbit.r*Math.cos(orbit.phi),target.z+orbit.r*sp*Math.cos(orbit.theta));
   camera.lookAt(target);headLight.position.copy(camera.position);headLight.target.position.copy(target);}
-  if(STEREO.on&&!xr)stereoRender();else renderer.render(scene,camera);updatePin();updateLabels();updateOrientAndScale();}
+  if(!xr&&typeof simRenderEndo==='function')simRenderEndo();
+  if(STEREO.on&&!xr)stereoRender();else renderer.render(scene,camera);
+  if(typeof simTickIonm==='function')simTickIonm();
+  updatePin();updateLabels();updateOrientAndScale();}
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;if(AP.active)apOffset(true);camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);});
 
 /* ---------- fly-to camera ---------- */
@@ -1263,7 +1313,8 @@ addEventListener('keydown',e=>{const tg=e.target&&e.target.tagName;
   if(lightbox.classList.contains('show')){if(lbin.classList.contains('rhwide')&&RH.cur){if(e.key==='ArrowLeft'){e.preventDefault();rhNav(-1);}else if(e.key==='ArrowRight'){e.preventDefault();rhNav(1);}}return;}
   if(e.key==='Escape'){if(helpModal&&helpModal.style.display==='block'){helpModal.style.display='none';return;}
     if(document.getElementById('credits').style.display==='block'){document.getElementById('credits').style.display='none';return;}
-    if(MEAS.on){measToggle(false);return;}if(QZ.on){qzEnd();return;}if(typeof OR!=='undefined'&&OR.on){orToggle(false);return;}if(selected){select(null);return;}if(AP.active){apExit();return;}return;}
+    if(typeof ENDO!=='undefined'&&ENDO.on){endoClose();return;}
+    if(MEAS.on){measToggle(false);return;}if(QZ.on){qzEnd();return;}if(typeof OR!=='undefined'&&OR.on){orToggle(false);return;}if(typeof SIM!=='undefined'&&SIM.on){simToggle(false);return;}if(selected){select(null);return;}if(AP.active){apExit();return;}return;}
   if(e.key==='/'){const s=document.getElementById('railSearch');if(s&&!document.body.classList.contains('m')){e.preventDefault();if(innerWidth<=820)rail.classList.add('open');s.focus();s.select();}return;}
   if(e.key==='?'){if(helpModal){helpModal.style.display=helpModal.style.display==='block'?'none':'block';}return;}
   if(AP.active&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){const a=apCur();if(a&&a.steps){e.preventDefault();
@@ -1275,6 +1326,9 @@ addEventListener('keydown',e=>{const tg=e.target&&e.target.tagName;
   else if(k==='l')lblBtn.click();
   else if(k==='m')measToggle();
   else if(k==='o'&&typeof orToggle==='function')orToggle();
+  else if(k==='s'&&typeof simToggle==='function')simToggle();
+  else if(k==='q')quizBtn.click();
+  else if(k==='u'&&typeof simCopyShare==='function')simCopyShare();
   else if(k==='2')secOpen(!SEC.on);
   else if(k==='r')document.getElementById('resetBtn').click();
   else if(k==='f'&&selected)flyTo(selected);
@@ -1299,45 +1353,142 @@ function updateLabels(){if(!LBL.on||QZ.on){if(LBL.pool.length&&LBL.el.style.disp
     d.style.left=Math.round(r.x+r.w/2)+'px';d.style.top=Math.round(r.y+r.h/2)+'px';d.style.borderLeftColor=hex(SYSTEMS[r.m.userData.system].color);d.classList.toggle('on',r.m===selected);});}
 const lblBtn=document.getElementById('lblBtn');lblBtn.onclick=()=>{LBL.on=!LBL.on;lblBtn.classList.toggle('on',LBL.on);if(!LBL.on)LBL.el.style.display='none';};
 
-/* ---------- quiz / self-test ---------- */
-var QZ={on:false,mode:'find',q:null,n:0,score:0,tries:0,total:10,answered:false,used:new Set(),opts:[],_int:false};const QZCOL=lin(0x3ddc84);const LESCOL=lin(0xff5a00);const LESBASE=lin(0xff9a3c);const PWCOL=lin(0x0090d0);const PWBASE=lin(0x52d6ff);
+/* ---------- quiz, clinical viva, layered dissection & spaced repetition ---------- */
+var QZ={on:false,mode:'find',pgy:'all',q:null,n:0,score:0,tries:0,strikes:0,total:10,answered:false,hintOn:false,used:new Set(),opts:[],_int:false,_loading:false};
+const QZCOL=lin(0x3ddc84);const LESCOL=lin(0xff5a00);const LESBASE=lin(0xff9a3c);const PWCOL=lin(0x0090d0);const PWBASE=lin(0x52d6ff);
 const qzCard=document.getElementById('quizcard');
+const SR={key:'atlasSR_v1',db:{}};
+try{const raw=localStorage.getItem(SR.key);if(raw)SR.db=JSON.parse(raw)||{};}catch(e){}
+function srSave(){try{localStorage.setItem(SR.key,JSON.stringify(SR.db));}catch(e){}}
+function srRecord(id,ok){const now=Date.now(),cur=SR.db[id]||{ivl:0,n:0};
+  if(ok){const ivl=cur.ivl?Math.min(60,Math.round(cur.ivl*2.3*10)/10):1;SR.db[id]={ivl:ivl,n:(cur.n||0)+1,due:now+ivl*86400000};}
+  else{SR.db[id]={ivl:0.2,n:0,due:now};}
+  srSave();}
+function srDueCount(){const now=Date.now();return Object.keys(SR.db).filter(k=>SR.db[k]&&SR.db[k].due<=now).length;}
+function srIsDue(id){const r=SR.db[id];return !!(r&&r.due<=Date.now());}
 function qzBase(n){return String(n||'').toLowerCase().replace(/^(left|right)[ -]+/,'').replace(/\s+(l|r|left|right)$/,'').replace(/ (left|right) /,' ').trim();}
 function qzPool(){return selectable.filter(m=>m.visible&&!m.userData.apprPart&&m.userData.name&&m.userData.system!=='context'&&
   !/^(reference brain|brain surface|mni brain shell|interval growth)/i.test(m.userData.name));}
+function qzPgyForMesh(m){const n=(m.userData.name||'').toLowerCase();
+  if(/perforator|lenticulostriate|choroidal|subthalamic|pallidus|red nucleus|substantia nigra|petrous|tract|fasciculus|locus coeruleus|periaqueductal/.test(n))return '5+';
+  if(/gyrus|sulcus|lobule|insula|schwannoma|meningioma|glioma|gbm|astro|oligo|metastas|chorda|scala/.test(n))return '3-4';
+  return '1-2';}
 function qzSel(m){QZ._int=true;select(m);QZ._int=false;}
-function qzStart(){if(AP.active)apExit();if(typeof OR!=='undefined'&&OR.on)orToggle(false);if(MEAS.on)measToggle(false);const p=qzPool();if(p.length<4){toast('Load a specimen with at least four visible structures first.');return;}
-  QZ.on=true;QZ.n=0;QZ.score=0;QZ.used=new Set();quizBtn.classList.add('on');qzSel(null);frameScene(false);qzNext();}
 function qzClear(){selectable.forEach(m=>{m.userData._quiz=false;});}
-function qzNext(){qzClear();qzSel(null);QZ.n++;if(QZ.n>QZ.total){qzRender(true);return;}const p=qzPool().filter(m=>!QZ.used.has(qzBase(m.userData.name)));
-  if(!p.length){qzRender(true);return;}const m=p[Math.floor(Math.random()*p.length)];QZ.used.add(qzBase(m.userData.name));QZ.q=m;QZ.tries=0;QZ.answered=false;QZ.msg='';
+function qzEnsureSpec(file,cb){
+  const si=specimens.findIndex(s=>file==='overlay'?s.overlay:s.url===file);
+  if(si<0){toast('Specimen '+file+' not available yet.');return false;}
+  if(si===activeSpecimen&&modelRoot){cb();return true;}
+  QZ._loading=true;if(typeof SIM!=='undefined')SIM._qzAfter=()=>{QZ._loading=false;cb();};
+  loadSpecimen(si);return true;
+}
+function qzStart(){if(AP.active)apExit();if(typeof OR!=='undefined'&&OR.on)orToggle(false);if(typeof SIM!=='undefined'&&SIM.on)simToggle(false);if(MEAS.on)measToggle(false);
+  if((QZ.mode==='find'||QZ.mode==='name')&&qzPool().length<4){toast('Load a specimen with at least four visible structures first.');return;}
+  if((QZ.mode==='viva'||QZ.mode==='dissect')&&(typeof SIM==='undefined'||!SIM.data)){toast('Simulation & Viva dataset is still loading…');return;}
+  QZ.on=true;QZ.n=0;QZ.score=0;QZ.used=new Set();quizBtn.classList.add('on');qzSel(null);
+  if(LBL.on){LBL.on=false;lblBtn.classList.remove('on');LBL.el.style.display='none';}
+  QZ.total=QZ.mode==='dissect'?Math.min(6,(SIM.data.dissect||[]).length):10;
+  qzNext();}
+function qzFilterPgy(arr,getKey,getPgy){
+  if(QZ.pgy==='due'){const d=arr.filter(x=>srIsDue(getKey(x)));if(d.length)return d;}
+  if(QZ.pgy==='all'||QZ.pgy==='due')return arr;
+  const f=arr.filter(x=>getPgy(x)===QZ.pgy);return f.length?f:arr;
+}
+function qzNext(){qzClear();qzSel(null);QZ.tries=0;QZ.strikes=0;QZ.answered=false;QZ.hintOn=false;QZ.msg='';QZ.n++;
+  if(QZ.n>QZ.total){qzRender(true);return;}
+  if(QZ.mode==='viva'){
+    const all=(SIM.data&&SIM.data.viva)||[];
+    let pool=qzFilterPgy(all,v=>'viva:'+v.id,v=>v.pgy).filter(v=>!QZ.used.has(v.id));
+    if(!pool.length){qzRender(true);return;}
+    const v=pool[Math.floor(Math.random()*pool.length)];QZ.used.add(v.id);QZ.q=v;
+    qzRender(false);
+    qzEnsureSpec(v.spec,()=>{hiddenMeshes.clear();syncPeelBar();if(/arterial_territories|circle_of_willis|case_aneurysms|pam50|cerebrum7t|openear/.test(v.spec))xrayMode=false;else xrayMode=true;if(xrayBtn)xrayBtn.classList.toggle('on',xrayMode);applyOpacity();frameScene(false);qzRender(false);});
+    return;
+  }
+  if(QZ.mode==='dissect'){
+    const all=(SIM.data&&SIM.data.dissect)||[];
+    let pool=qzFilterPgy(all,d=>'dis:'+d.id,d=>d.pgy).filter(d=>!QZ.used.has(d.id));
+    if(!pool.length){qzRender(true);return;}
+    const d=pool[Math.floor(Math.random()*pool.length)];QZ.used.add(d.id);QZ.q=d;
+    qzRender(false);
+    qzEnsureSpec(d.spec,()=>{hiddenMeshes.clear();syncPeelBar();xrayMode=false;if(xrayBtn)xrayBtn.classList.toggle('on',false);isolate=false;isoBtn.classList.remove('on');applyOpacity();frameScene(true);qzRender(false);});
+    return;
+  }
+  let basePool=qzFilterPgy(qzPool(),m=>'anat:'+qzBase(m.userData.name),qzPgyForMesh).filter(m=>!QZ.used.has(qzBase(m.userData.name)));
+  if(!basePool.length)basePool=qzPool().filter(m=>!QZ.used.has(qzBase(m.userData.name)));
+  if(!basePool.length){qzRender(true);return;}
+  const m=basePool[Math.floor(Math.random()*basePool.length)];QZ.used.add(qzBase(m.userData.name));QZ.q=m;
   if(QZ.mode==='name'){const base=qzBase(m.userData.name),others=[],seen=new Set([base]);const pool=qzPool().sort(()=>Math.random()-0.5);
     pool.sort((a,b)=>(b.userData.system===m.userData.system)-(a.userData.system===m.userData.system));
     for(const o of pool){const b=qzBase(o.userData.name);if(!seen.has(b)){seen.add(b);others.push(o.userData.name);}if(others.length>=3)break;}
     QZ.opts=others.concat([m.userData.name]).sort(()=>Math.random()-0.5);m.userData._quiz=true;flyTo(m);}
   applyOpacity();qzRender(false);}
-function qzReveal(ok){QZ.answered=true;qzClear();qzSel(QZ.q);flyTo(QZ.q);if(ok)QZ.score++;qzRender(false);}
+function qzReveal(ok){QZ.answered=true;qzClear();
+  if(QZ.mode==='viva'){const rx=new RegExp(QZ.q.targetRe,'i'),hits=selectable.filter(m=>!m.userData.apprPart&&rx.test(m.userData.name||''));
+    hits.forEach(m=>{m.userData._quiz=true;});if(hits[0]){qzSel(hits[0]);flyTo(hits[0]);}srRecord('viva:'+QZ.q.id,ok&&QZ.tries===0);}
+  else if(QZ.mode==='dissect'){const rx=new RegExp(QZ.q.targetRe,'i'),t=selectable.find(m=>!m.userData.apprPart&&rx.test(m.userData.name||''));
+    if(t){hiddenMeshes.delete(t);t.userData._quiz=true;qzSel(t);flyTo(t);}syncPeelBar();srRecord('dis:'+QZ.q.id,ok&&QZ.strikes===0);}
+  else{qzSel(QZ.q);flyTo(QZ.q);srRecord('anat:'+qzBase(QZ.q.userData.name),ok&&QZ.tries===0);}
+  if(ok)QZ.score++;applyOpacity();qzRender(false);}
 function qzTap(mesh){if(QZ.answered)return;if(mesh===QZ.q){QZ.msg='Correct.';QZ.ok=true;qzReveal(true);return;}
   QZ.tries++;const same=qzBase(mesh.userData.name)===qzBase(QZ.q.userData.name);
   QZ.msg=same?'Right structure, other side.':('That is '+shortName(mesh.userData.name)+'.');
   if(QZ.tries>=2){QZ.msg+=' Here it is.';QZ.ok=false;qzReveal(false);}else{QZ.msg+=' Try again.';qzRender(false);}}
-function qzPick(name){if(QZ.answered)return;const ok=name===QZ.q.userData.name;QZ.msg=ok?'Correct.':('No, this is '+shortName(QZ.q.userData.name)+'.');QZ.ok=ok;qzReveal(ok);}
-function qzEnd(){QZ.on=false;qzClear();qzSel(null);qzCard.classList.remove('show');quizBtn.classList.remove('on');applyOpacity();}
-function qzRender(done){qzCard.innerHTML='';qzCard.appendChild(el_('div','eyebrow','Self-test · '+(QZ.mode==='find'?'Find it':'Name it')));
-  if(done){qzCard.appendChild(el_('h3',null,'Round complete: '+QZ.score+' / '+Math.min(QZ.total,QZ.n-1)));
-    qzCard.appendChild(el_('div','txt','Structures come from the specimen and layers currently shown. Change specimen or layers to practise different anatomy.'));
-    const r=el_('div','qzrow');const a=el_('button','tool','New round');a.onclick=qzStart;const b=el_('button','tool','Close');b.onclick=qzEnd;r.appendChild(a);r.appendChild(b);qzCard.appendChild(r);qzCard.classList.add('show');return;}
-  qzCard.appendChild(el_('div','lbl','Question '+QZ.n+' of '+QZ.total+' · score '+QZ.score));
-  const q=shortName(QZ.q.userData.name);
-  qzCard.appendChild(el_('h3',null,QZ.mode==='find'?('Find: '+q):'Name the highlighted structure'));
-  if(QZ.mode==='find'&&!QZ.answered)qzCard.appendChild(el_('div','txt','Tap or click it on the model. Rotate and zoom as needed; two tries.'));
-  if(QZ.mode==='name'){const g=el_('div','qzopts');QZ.opts.forEach(o=>{const b=el_('button','tool qzopt',shortName(o));
-      if(QZ.answered){if(o===QZ.q.userData.name)b.classList.add('ok');}b.onclick=()=>qzPick(o);g.appendChild(b);});qzCard.appendChild(g);}
-  if(QZ.msg)qzCard.appendChild(el_('div','qzmsg'+(QZ.answered?(QZ.ok?' ok':' no'):''),QZ.msg));
+function qzVivaTap(mesh){if(QZ.answered||!QZ.q)return;const rx=new RegExp(QZ.q.targetRe,'i');
+  if(rx.test(mesh.userData.name||'')){QZ.msg='Correct localisation: '+shortName(mesh.userData.name)+'.';QZ.ok=true;qzReveal(true);return;}
+  QZ.tries++;QZ.msg='Clicked '+shortName(mesh.userData.name)+' — not the primary culprit.';
+  if(QZ.tries>=2){QZ.msg+=' Revealing lesion target.';QZ.ok=false;qzReveal(false);}else{QZ.hintOn=true;QZ.msg+=' Try once more.';qzRender(false);}}
+function qzDissectTap(mesh){if(QZ.answered||!QZ.q)return;const nm=mesh.userData.name||'';
+  const tRx=new RegExp(QZ.q.targetRe,'i'),noRx=new RegExp(QZ.q.noTouchRe,'i');
+  if(tRx.test(nm)){QZ.ok=QZ.strikes===0;QZ.msg=QZ.strikes===0?('Target exposed cleanly ('+shortName(nm)+') with zero complications!'):('Target exposed ('+shortName(nm)+'), but with '+QZ.strikes+' iatrogenic hazard strike(s).');qzReveal(QZ.strikes===0);return;}
+  if(noRx.test(nm)){QZ.strikes++;QZ.msg='COMPLICATION ALERT: '+shortName(nm)+' is a critical no-touch structure! Preserve it and peel superficial layers instead.';qzRender(false);return;}
+  hiddenMeshes.add(mesh);syncPeelBar();applyOpacity();QZ.msg='Peeled '+shortName(nm)+' ('+hiddenMeshes.size+' retracted). Continue exposing target.';qzRender(false);}
+function qzPick(name){if(QZ.answered)return;const ok=name===QZ.q.userData.name;QZ.msg=ok?'Correct.':('No, this is '+shortName(QZ.q.userData.name)+'.');if(!ok)QZ.tries++;QZ.ok=ok;qzReveal(ok);}
+function qzEnd(){QZ.on=false;QZ._loading=false;qzClear();qzSel(null);qzCard.classList.remove('show');quizBtn.classList.remove('on');applyOpacity();}
+function qzHeaderUI(){
+  const hd=el_('div','rohead');hd.appendChild(el_('div','eyebrow','Neurosurgical Assessment & Viva'));
+  const xb=el_('button','tool','×');xb.style.padding='2px 8px';xb.onclick=qzEnd;hd.appendChild(xb);qzCard.appendChild(hd);
+  const mb=el_('div','qzmodes');
+  [['find','Find'],['name','Name'],['viva','Clinical Viva'],['dissect','Dissect']].forEach(m=>{
+    const b=el_('button',QZ.mode===m[0]?'on':'',m[1]);b.onclick=()=>{QZ.mode=m[0];qzStart();};mb.appendChild(b);});
+  qzCard.appendChild(mb);
+  const sb=el_('div','srbar'),due=srDueCount();
+  [['all','All PGY'],['1-2','PGY 1–2'],['3-4','PGY 3–4'],['5+','PGY 5+'],['due','Due ('+due+')']].forEach(p=>{
+    const b=el_('button',QZ.pgy===p[0]?'on':'',p[1]);b.onclick=()=>{QZ.pgy=p[0];qzStart();};sb.appendChild(b);});
+  qzCard.appendChild(sb);
+}
+function qzRender(done){qzCard.innerHTML='';qzHeaderUI();
+  if(done){const tot=Math.max(1,Math.min(QZ.total,QZ.n-1));
+    qzCard.appendChild(el_('h3',null,'Round complete: '+QZ.score+' / '+tot));
+    qzCard.appendChild(el_('div','txt','Spaced-repetition intervals updated in local browser storage ('+Object.keys(SR.db).length+' tracked items · '+srDueCount()+' due for review).'));
+    const r=el_('div','qzrow');const a=el_('button','tool on','New round');a.onclick=qzStart;const b=el_('button','tool','Close');b.onclick=qzEnd;r.appendChild(a);r.appendChild(b);qzCard.appendChild(r);qzCard.classList.add('show');return;}
+  if(!QZ.q)return;
+  qzCard.appendChild(el_('div','lbl','Case '+QZ.n+' of '+QZ.total+' · score '+QZ.score+(QZ.q.pgy?' · PGY '+QZ.q.pgy:'')));
+  if(QZ.mode==='viva'){
+    qzCard.appendChild(el_('h3',null,'Localise the neurological lesion'));
+    qzCard.appendChild(el_('div','txt',QZ.q.prompt));
+    if(QZ.hintOn||QZ.answered){const hb=el_('div','orbox');hb.innerHTML='<b>Localization pearl:</b> '+QZ.q.hint;qzCard.appendChild(hb);}
+    if(QZ.answered&&QZ.q.walkthrough){const wb=el_('button','orpill on','Open Full Syndrome / Pathway Guide');wb.style.marginTop='6px';wb.onclick=()=>{const wid=QZ.q.walkthrough;qzEnd();apStart(wid);};qzCard.appendChild(wb);}
+  }else if(QZ.mode==='dissect'){
+    qzCard.appendChild(el_('h3',null,QZ.q.title));
+    qzCard.appendChild(el_('div','txt',QZ.q.goal));
+    const hb=el_('div','orbox');hb.innerHTML='<b>Layered corridor:</b> '+(QZ.q.peelHint||[]).join(' → ')+'<br><b>Retracted:</b> '+hiddenMeshes.size+' · <b>Hazard strikes:</b> '+QZ.strikes;
+    qzCard.appendChild(hb);
+  }else{
+    const q=shortName(QZ.q.userData.name);
+    qzCard.appendChild(el_('h3',null,QZ.mode==='find'?('Find: '+q):'Name the highlighted structure'));
+    if(QZ.mode==='find'&&!QZ.answered)qzCard.appendChild(el_('div','txt','Click it on the 3D model (click through translucent layers or rotate as needed; two tries).'));
+    if(QZ.mode==='name'){const g=el_('div','qzopts');QZ.opts.forEach(o=>{const b=el_('button','tool qzopt',shortName(o));
+        if(QZ.answered&&o===QZ.q.userData.name)b.classList.add('ok');b.onclick=()=>qzPick(o);g.appendChild(b);});qzCard.appendChild(g);}
+  }
+  if(QZ.msg)qzCard.appendChild(el_('div','qzmsg'+(QZ.answered?(QZ.ok?' ok':' no'):(QZ.strikes?' no':'')),QZ.msg));
   const r=el_('div','qzrow');
   if(QZ.answered){const n=el_('button','tool on','Next ▶');n.onclick=qzNext;r.appendChild(n);}
-  else{const s=el_('button','tool','Reveal');s.onclick=()=>{QZ.msg='Here it is.';QZ.ok=false;qzReveal(false);};r.appendChild(s);}
-  const md=el_('button','tool',QZ.mode==='find'?'Switch to Name it':'Switch to Find it');md.onclick=()=>{QZ.mode=QZ.mode==='find'?'name':'find';qzStart();};r.appendChild(md);
+  else{
+    if(QZ.mode==='viva'&&!QZ.hintOn){const hb=el_('button','tool','Hint');hb.onclick=()=>{QZ.hintOn=true;qzRender(false);};r.appendChild(hb);}
+    if(QZ.mode==='dissect'&&hiddenMeshes.size>0){const rst=el_('button','tool','Restore layers');rst.onclick=()=>{hiddenMeshes.clear();syncPeelBar();applyOpacity();qzRender(false);};r.appendChild(rst);}
+    const s=el_('button','tool','Reveal');s.onclick=()=>{QZ.msg='Target revealed.';QZ.ok=false;qzReveal(false);};r.appendChild(s);
+  }
   const x=el_('button','tool','End');x.onclick=qzEnd;r.appendChild(x);qzCard.appendChild(r);qzCard.classList.add('show');}
 const quizBtn=document.getElementById('quizBtn');quizBtn.onclick=()=>{if(QZ.on)qzEnd();else qzStart();};
 
@@ -1561,7 +1712,7 @@ function orToggle(force){
   if(next===OR.on){if(next)orRender();return;}
   OR.on=next;
   if(orBtn)orBtn.classList.toggle('on',OR.on);
-  if(OR.on){if(AP.active)apExit();if(QZ.on)qzEnd();if(MEAS.on)measToggle(false);orRender();}
+  if(OR.on){if(AP.active)apExit();if(QZ.on)qzEnd();if(typeof SIM!=='undefined'&&SIM.on)simToggle(false);if(MEAS.on)measToggle(false);orRender();}
   else{OR.pinMode=false;if(OR.blue){OR.blue=false;orApplyLights(false);}orClearObjs();orClearGlow();orCard.classList.remove('show');applyOpacity();}
 }
 function orRender(){
@@ -1693,6 +1844,945 @@ function orRender(){
 }
 if(orBtn)orBtn.onclick=()=>orToggle();
 
+/* ---------- Sim Lab, Virtual Neuroendoscope, Tri-MRI, B-mode iUS & Shareable Permalinks ---------- */
+const simCard=document.getElementById('simcard'),simBtn=document.getElementById('simBtn'),endoHud=document.getElementById('endoHud');
+const OR_POS_DEFS={
+  upright:{lbl:'Upright 0°',eul:[0,0,0],note:'Standard anatomical upright reference (Rhoton / textbook orientation).'},
+  pterional:{lbl:'Pterional',eul:[-1.32,0.58,-0.22],note:'Supine + 35° contralateral head rotation + 15° malar extension: malar eminence sits highest so gravity retracts the frontal lobe away from the sphenoid ridge.'},
+  temporal:{lbl:'Temporal 75°',eul:[-1.45,1.22,-0.15],note:'Supine + ipsilateral shoulder roll, head turned ~75° laterally with slight vertex tilt down so the squamous temporal cortex lies horizontal.'},
+  retrosigmoid:{lbl:'Park-Bench',eul:[-1.52,-1.42,0.26],note:'Lateral park-bench position: asterion & petrous-cerebellar cleft uppermost; gravity gently drops the cerebellar hemisphere off the CPA without rigid retractors.'},
+  prone:{lbl:'Prone Concord',eul:[1.35,3.14,0],note:'Prone + 20° military chin-tuck (Concord): exposes midline suboccipital squama, foramen magnum, and telovelar 4th-ventricle corridor.'},
+  interhem:{lbl:'Interhemispheric',eul:[-1.18,0,0],note:'Supine neutral + 20° head-up flexion (or lateral sagittal-sinus horizontal) for anterior interhemispheric transcallosal corridor.'},
+  endonasal:{lbl:'Endonasal',eul:[-1.36,-0.20,0.08],note:'Supine + slight 12° right turn toward surgeon and gentle extension along the sphenoid-sellar surgical axis.'}
+};
+const SIM={
+  on:false,tab:'scope',data:null,posKey:'upright',qPos:new THREE.Quaternion(),
+  pickMode:null,pickPrompt:'',_afterLoad:null,_qzAfter:null,_sharePending:null,
+  trajMode:'cranial',trajId:'kocher_evd',trajCustom:null,trajRes:null,trajObjs:[],
+  pedLv:'L4',pedSide:'left',pedMed:16,pedSag:0,pedDia:6.0,pedLen:45,
+  sezId:'ptz',sezObjs:[],
+  desMa:3.0,desPt:null,desRes:null,desObjs:[],ionmT:0,
+  cowVar:'complete',mapMmHg:85,clips:{},cowRes:null,cowObjs:[],
+  shiftMm:0,navGhosts:[]
+};
+const ENDO={on:false,id:'etv_monro',lens:0,collar:0,depth:0.62,custom:null,cam:new THREE.PerspectiveCamera(68,1,0.02,30),light:new THREE.PointLight(0xfffaf0,0,8,1.6),objs:[]};
+scene.add(ENDO.light);
+document.getElementById('endoX').onclick=()=>endoClose();
+
+function simDisposeList(arr){arr.forEach(o=>{if(o.parent)o.parent.remove(o);if(o.geometry)o.geometry.dispose();if(o.material){if(Array.isArray(o.material))o.material.forEach(m=>m.dispose());else o.material.dispose();}});arr.length=0;}
+function simClearScene(){
+  simDisposeList(SIM.trajObjs);simDisposeList(SIM.sezObjs);simDisposeList(SIM.desObjs);simDisposeList(SIM.cowObjs);simDisposeList(ENDO.objs);
+  simClearShift();SIM.qPos.identity();SIM.posKey='upright';
+}
+function simLoadSpec(file,cb){
+  const si=specimens.findIndex(s=>file==='overlay'?s.overlay:s.url===file);
+  if(si<0){toast('Specimen '+file+' not loaded yet.');return;}
+  if(si===activeSpecimen&&modelRoot){if(cb)cb();return;}
+  SIM._afterLoad=cb;loadSpecimen(si);
+}
+function simAfterLoad(){
+  if(SIM.posKey!=='upright')simSetPos(SIM.posKey,true);
+  if(SIM.shiftMm>0)simApplyShift(SIM.shiftMm);
+  if(typeof SIM._qzAfter==='function'){const fn=SIM._qzAfter;SIM._qzAfter=null;setTimeout(fn,40);}
+  if(typeof SIM._afterLoad==='function'){const fn=SIM._afterLoad;SIM._afterLoad=null;setTimeout(fn,45);}
+  if(SIM._sharePending){const st=SIM._sharePending;SIM._sharePending=null;setTimeout(()=>simRestoreLoadedState(st),65);}
+  if(SIM.on)simSyncTabScene();
+  if(SEC.on&&SEC.mode==='mri')secDirty();
+}
+function simSyncAxes(){
+  if(!modelRoot)return;
+  const box=new THREE.Box3();selectable.forEach(m=>{if(m.visible)box.expandByObject(m);});
+  if(box.isEmpty())box.setFromObject(modelRoot);
+  const s=box.getSize(new THREE.Vector3()),fr=secFrame()||{R:new THREE.Vector3(1,0,0),A:new THREE.Vector3(0,0,-1),S:new THREE.Vector3(0,1,0)};
+  const span=v=>Math.abs(v.x)*s.x+Math.abs(v.y)*s.y+Math.abs(v.z)*s.z;
+  AXES.s.n.copy(fr.R).negate();AXES.s.ext=span(fr.R)/2*1.05;AXES.s.w=span(fr.A)*1.08;AXES.s.h=span(fr.S)*1.08;
+  AXES.c.n.copy(fr.A);AXES.c.ext=span(fr.A)/2*1.05;AXES.c.w=span(fr.R)*1.08;AXES.c.h=span(fr.S)*1.08;
+  AXES.a.n.copy(fr.S).negate();AXES.a.ext=span(fr.S)/2*1.05;AXES.a.w=span(fr.R)*1.08;AXES.a.h=span(fr.A)*1.08;
+  clipCenter.copy(box.getCenter(new THREE.Vector3()));
+  if(clipOn){clipPlane.normal.copy(AXES[curAxis].n);updateClip();}
+}
+function simSetPos(key,quiet){
+  if(!OR_POS_DEFS[key])key='upright';SIM.posKey=key;
+  const e=OR_POS_DEFS[key].eul;SIM.qPos.setFromEuler(new THREE.Euler(e[0],e[1],e[2],'YXZ'));
+  if(modelRoot&&modelRoot.userData._basePos){
+    const bp=modelRoot.userData._basePos,pv=modelRoot.userData._worldPivot||new THREE.Vector3();
+    modelRoot.quaternion.copy(SIM.qPos);
+    modelRoot.position.copy(bp).sub(pv).applyQuaternion(SIM.qPos).add(pv);
+    modelRoot.updateMatrixWorld(true);
+    simSyncAxes();
+    if(SIM.shiftMm>0)simApplyShift(SIM.shiftMm);
+    if(ENDO.on)endoBuild3D();
+    if(SIM.on&&SIM.tab!=='scope')simSyncTabScene();
+  }
+  if(!quiet&&SIM.on)simRender();
+}
+
+/* --- Gravity-Vector Brain Shift & Static Pre-Op Nav Ghost --- */
+function simClearShift(){
+  simDisposeList(SIM.navGhosts);
+  selectable.forEach(m=>{const g=m.geometry;if(g&&g.userData&&g.userData._origPos){g.attributes.position.array.set(g.userData._origPos);g.attributes.position.needsUpdate=true;g.computeBoundingSphere();g.computeBoundingBox();}});
+}
+function simApplyShift(mm){
+  SIM.shiftMm=Math.max(0,Math.min(15,+mm||0));
+  simClearShift();
+  if(SIM.shiftMm<=0.05||!modelRoot||!mmPerUnit)return;
+  modelRoot.updateMatrixWorld(true);
+  const wBox=new THREE.Box3();
+  const shiftMeshes=selectable.filter(m=>!m.userData.apprPart&&(m.userData.system==='neural'||m.userData.system==='csf'||m.userData.system==='lesion'||m.userData.system==='vascular'));
+  shiftMeshes.forEach(m=>wBox.expandByObject(m));
+  if(wBox.isEmpty())return;
+  const yMin=wBox.min.y,ySpan=Math.max(0.1,wBox.max.y-yMin),shiftW=SIM.shiftMm/mmPerUnit;
+  /* build frozen pre-op navigation ghost contours before deforming */
+  const ghostTargets=selectable.filter(m=>m.visible&&!m.userData.apprPart&&(m.userData.system==='lesion'||m===selected));
+  (ghostTargets.length?ghostTargets.slice(0,4):shiftMeshes.slice(0,2)).forEach(m=>{
+    const gm=new THREE.Mesh(m.geometry.clone(),new THREE.MeshBasicMaterial({color:0x38bdf8,wireframe:true,transparent:true,opacity:0.34,depthWrite:false}));
+    gm.position.copy(m.position);gm.quaternion.copy(m.quaternion);gm.scale.copy(m.scale);
+    (m.parent||modelRoot).add(gm);SIM.navGhosts.push(gm);
+  });
+  const vW=new THREE.Vector3(),invM=new THREE.Matrix4();
+  shiftMeshes.forEach(m=>{
+    const g=m.geometry;if(!g||!g.attributes||!g.attributes.position)return;
+    const pa=g.attributes.position;if(!g.userData._origPos)g.userData._origPos=new Float32Array(pa.array);
+    const orig=g.userData._origPos;invM.copy(m.matrixWorld).invert();
+    for(let i=0;i<pa.count;i++){
+      vW.set(orig[i*3],orig[i*3+1],orig[i*3+2]).applyMatrix4(m.matrixWorld);
+      const frac=0.15+0.85*Math.max(0,Math.min(1,(vW.y-yMin)/ySpan));
+      vW.y-=shiftW*frac;vW.applyMatrix4(invM);
+      pa.setXYZ(i,vW.x,vW.y,vW.z);
+    }
+    pa.needsUpdate=true;g.computeBoundingSphere();g.computeBoundingBox();
+  });
+  secDirty();
+}
+
+/* --- Coordinate Helpers (World <-> Native <-> MNI152 RAS) --- */
+function simWorldToMni(wp){
+  if(!modelRoot)return [0,-14,4];
+  const loc=modelRoot.worldToLocal(wp.clone()),sp=specimens[activeSpecimen]||{};
+  if(overlayMode||/^(arterial_territories|tracts|venat|deep_nuclei|suit|hcpex|juelich|mni_shell)/.test(sp.url||'')){
+    return [loc.x/FRAME.scale+FRAME.ref[0],-loc.z/FRAME.scale-FRAME.ref[2],loc.y/FRAME.scale+FRAME.ref[1]];
+  }
+  if(sp.url==='cerebrum7t_glasgow.glb'&&SIM.data&&SIM.data.mri&&SIM.data.mri.cerebrum7t){
+    const c=SIM.data.mri.cerebrum7t.centerRas;return [loc.x+c[0],c[1]-loc.z,loc.y+c[2]];
+  }
+  const sb=SIM.data&&SIM.data.mri&&SIM.data.mri.specimenBoxes;
+  const key=(sp.url&&sb&&sb[sp.url])?sp.url:((/case_/.test(sp.url||'')&&sb&&sb['case_gbm_upenn002.glb'])?'case_gbm_upenn002.glb':null);
+  if(key&&SIM.data.mri.mni152){
+    const bx=sb[key],mm=SIM.data.mri.mni152,ux=(loc.x-bx.min[0])/Math.max(1,bx.max[0]-bx.min[0]),uy=(loc.y-bx.min[1])/Math.max(1,bx.max[1]-bx.min[1]),uz=(bx.max[2]-loc.z)/Math.max(1,bx.max[2]-bx.min[2]);
+    return [mm.rasMin[0]+ux*(mm.rasMax[0]-mm.rasMin[0]),mm.rasMin[1]+uz*(mm.rasMax[1]-mm.rasMin[1]),mm.rasMin[2]+uy*(mm.rasMax[2]-mm.rasMin[2])];
+  }
+  return [loc.x*(mmPerUnit?1:20),-loc.z*(mmPerUnit?1:20),loc.y*(mmPerUnit?1:20)];
+}
+function simMniToWorld(ras){
+  if(!modelRoot)return new THREE.Vector3();
+  const sp=specimens[activeSpecimen]||{};
+  if(overlayMode||/^(arterial_territories|tracts|venat|deep_nuclei|suit|hcpex|juelich|mni_shell)/.test(sp.url||'')){
+    return modelRoot.localToWorld(mni(ras[0],ras[1],ras[2]));
+  }
+  if(sp.url==='cerebrum7t_glasgow.glb'&&SIM.data&&SIM.data.mri&&SIM.data.mri.cerebrum7t){
+    const c=SIM.data.mri.cerebrum7t.centerRas;
+    return modelRoot.localToWorld(new THREE.Vector3(ras[0]-c[0],ras[2]-c[2],-(ras[1]-c[1])));
+  }
+  const sb=SIM.data&&SIM.data.mri&&SIM.data.mri.specimenBoxes;
+  const key=(sp.url&&sb&&sb[sp.url])?sp.url:((/case_/.test(sp.url||'')&&sb&&sb['case_gbm_upenn002.glb'])?'case_gbm_upenn002.glb':null);
+  if(key&&SIM.data.mri.mni152){
+    const bx=sb[key],mm=SIM.data.mri.mni152;
+    const ux=(ras[0]-mm.rasMin[0])/(mm.rasMax[0]-mm.rasMin[0]),uz=(ras[1]-mm.rasMin[1])/(mm.rasMax[1]-mm.rasMin[1]),uy=(ras[2]-mm.rasMin[2])/(mm.rasMax[2]-mm.rasMin[2]);
+    return modelRoot.localToWorld(new THREE.Vector3(bx.min[0]+ux*(bx.max[0]-bx.min[0]),bx.min[1]+uy*(bx.max[1]-bx.min[1]),bx.max[2]-uz*(bx.max[2]-bx.min[2])));
+  }
+  return modelRoot.localToWorld(new THREE.Vector3(ras[0],ras[2],-ras[1]));
+}
+
+/* --- Tri-Planar Real T1w MRI & B-Mode Intraoperative Ultrasound in #secPanel --- */
+function secActiveMriMeta(){
+  if(!SIM.data||!SIM.data.mri)return null;
+  const sp=specimens[activeSpecimen]||{};
+  if(sp.url&&/^(circle_of_willis|case_aneurysms|case_spine_mets|pam50|openear|skull_bones|head_neck_ct)/.test(sp.url))return null;
+  return sp.url==='cerebrum7t_glasgow.glb'?{key:'c7t',meta:SIM.data.mri.cerebrum7t,lbl:'CEREBRUM-7T 0.63 mm T1w'}:{key:'mni',meta:SIM.data.mri.mni152,lbl:'ICBM152 2009c 1 mm T1w'};
+}
+function secClearMriPin(){if(SEC.mriPinObj){if(SEC.mriPinObj.parent)SEC.mriPinObj.parent.remove(SEC.mriPinObj);SEC.mriPinObj.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)o.material.dispose();});SEC.mriPinObj=null;}}
+function secSyncMriPin(){
+  secClearMriPin();if(!SEC.on||SEC.mode!=='mri'||!SEC.mriPin||!modelRoot||!secActiveMriMeta())return;
+  const wp=simMniToWorld(SEC.mriRas),g=new THREE.Group(),r=Math.max(0.04,fitR*0.011),arm=r*3.2;
+  const sp=new THREE.Mesh(new THREE.SphereGeometry(r,16,12),new THREE.MeshBasicMaterial({color:0x38bdf8,depthTest:false,transparent:true,opacity:0.92}));
+  g.add(sp);
+  [[arm,0,0],[0,arm,0],[0,0,arm]].forEach(v=>{const ln=new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-v[0],-v[1],-v[2]),new THREE.Vector3(v[0],v[1],v[2])]),new THREE.LineBasicMaterial({color:0x38bdf8,depthTest:false}));g.add(ln);});
+  g.position.copy(wp);g.renderOrder=15;scene.add(g);SEC.mriPinObj=g;
+  /* find nearest visible 3D structure */
+  let best='',bd=1e9;const c=new THREE.Vector3();
+  selectable.forEach(m=>{if(!m.visible||m.userData.apprPart||m.userData.system==='context')return;const rad=meshCenter(m,c),d=Math.max(0,c.distanceTo(wp)-rad*0.65);if(d<bd){bd=d;best=shortName(m.userData.name);}});
+  SEC.mriNear=best;const sn=document.getElementById('secName');if(sn)sn.textContent=best;
+}
+function secSyncFromWorld(wp,nm){if(!secActiveMriMeta())return;const r=simWorldToMni(wp);SEC.mriRas=[Math.round(r[0]*10)/10,Math.round(r[1]*10)/10,Math.round(r[2]*10)/10];if(nm)SEC.mriNear=shortName(nm);if(SEC.on&&SEC.mode==='mri'){secSyncMriPin();secDraw();}}
+function secSyncFromMesh(m){if(!m||!SEC.on||SEC.mode!=='mri')return;const c=new THREE.Vector3();meshCenter(m,c);secSyncFromWorld(c,m.userData.name);}
+function secClipToMri(){if(!secActiveMriMeta()||!modelRoot||!clipOn)return;const offWorld=-(clipPlane.constant+clipPlane.normal.dot(clipCenter));
+  const wp=clipCenter.clone().addScaledVector(clipPlane.normal,-offWorld),r=simWorldToMni(wp);
+  if(curAxis==='s')SEC.mriRas[0]=Math.round(r[0]*10)/10;else if(curAxis==='c')SEC.mriRas[1]=Math.round(r[1]*10)/10;else SEC.mriRas[2]=Math.round(r[2]*10)/10;
+  secSyncMriPin();}
+function secMriSyncToClip(axis){if(!SEC.mriSyncClip||!modelRoot)return;if(!clipOn||curAxis!==axis)setAxis(axis);
+  const wp=simMniToWorld(SEC.mriRas),ax=AXES[axis],off=-ax.n.dot(wp.clone().sub(clipCenter));
+  const t=Math.max(0,Math.min(100,((ax.ext-off)/Math.max(1e-5,2*ax.ext))*100));
+  clipSlider.value=String(Math.round(t));
+  clipPlane.constant=-ax.n.dot(clipCenter)+off;
+  if(clipRing){clipRing.visible=true;clipRing.position.copy(clipCenter).addScaledVector(ax.n,-off);}
+}
+function secDrawMri(cv,g,W,H,ft,ti){
+  const inf=secActiveMriMeta();
+  if(!inf){ti.textContent='Tri-MRI';g.fillStyle='#8fa1a9';g.font='12px system-ui,sans-serif';g.textAlign='center';
+    g.fillText('Tri-planar brain MRI applies to cranial brain specimens.',W/2,H/2-10);
+    g.fillStyle='#5fb0ad';g.fillText('Click here to load 7T Brain or MNI152 Overlay →',W/2,H/2+12);
+    ft.textContent='Skull-stripped 7T & MNI152 T1w atlases';return;}
+  const M=inf.meta;ti.textContent='Tri-MRI · '+inf.key.toUpperCase();
+  let im=SEC.mriImgs[inf.key];
+  if(!im){im=new Image();im.onload=()=>secDraw();im.src=M.file;SEC.mriImgs[inf.key]=im;}
+  if(!im.complete||!im.naturalWidth){g.fillStyle='#8fa1a9';g.font='12px system-ui,sans-serif';g.textAlign='center';g.fillText('Loading '+inf.lbl+'…',W/2,H/2);return;}
+  const hw=Math.floor(W/2),hh=Math.floor(H/2),pad=4,sz=Math.max(40,Math.min(hw-pad*2,hh-pad*2));
+  const rx=Math.max(M.rasMin[0],Math.min(M.rasMax[0],SEC.mriRas[0])),ry=Math.max(M.rasMin[1],Math.min(M.rasMax[1],SEC.mriRas[1])),rz=Math.max(M.rasMin[2],Math.min(M.rasMax[2],SEC.mriRas[2]));
+  const slIdx=(val,rng)=>Math.max(0,Math.min(M.nSlices-1,Math.round(((val-rng[0])/Math.max(1e-4,rng[1]-rng[0]))*(M.nSlices-1))));
+  const panes=[
+    {k:'ax',lbl:'Axial',ox:Math.floor((hw-sz)/2),oy:Math.floor((hh-sz)/2),slot:slIdx(rz,M.sliceRangeRas.ax),u:(M.rasMax[0]-rx)/(M.rasMax[0]-M.rasMin[0]),v:(M.rasMax[1]-ry)/(M.rasMax[1]-M.rasMin[1]),lt:['R','L','A','P']},
+    {k:'cor',lbl:'Coronal',ox:hw+Math.floor((hw-sz)/2),oy:Math.floor((hh-sz)/2),slot:M.nSlices+slIdx(ry,M.sliceRangeRas.cor),u:(M.rasMax[0]-rx)/(M.rasMax[0]-M.rasMin[0]),v:(M.rasMax[2]-rz)/(M.rasMax[2]-M.rasMin[2]),lt:['R','L','S','I']},
+    {k:'sag',lbl:'Sagittal',ox:Math.floor((hw-sz)/2),oy:hh+Math.floor((hh-sz)/2),slot:2*M.nSlices+slIdx(rx,M.sliceRangeRas.sag),u:(M.rasMax[1]-ry)/(M.rasMax[1]-M.rasMin[1]),v:(M.rasMax[2]-rz)/(M.rasMax[2]-M.rasMin[2]),lt:['A','P','S','I']}
+  ];
+  SEC._mriPanes=panes.map(p=>({k:p.k,x:p.ox,y:p.oy,s:sz}));
+  panes.forEach(p=>{
+    const r0=Math.floor(p.slot/M.cols),c0=p.slot%M.cols;
+    g.drawImage(im,c0*M.tile,r0*M.tile,M.tile,M.tile,p.ox,p.oy,sz,sz);
+    g.strokeStyle='rgba(255,255,255,0.12)';g.lineWidth=1;g.strokeRect(p.ox,p.oy,sz,sz);
+    const cx=p.ox+Math.max(0,Math.min(1,p.u))*sz,cy=p.oy+Math.max(0,Math.min(1,p.v))*sz;
+    g.strokeStyle='rgba(56,189,248,0.78)';g.setLineDash([3,3]);g.beginPath();g.moveTo(p.ox,cy);g.lineTo(p.ox+sz,cy);g.moveTo(cx,p.oy);g.lineTo(cx,p.oy+sz);g.stroke();g.setLineDash([]);
+    g.fillStyle='#e8834a';g.beginPath();g.arc(cx,cy,2.6,0,Math.PI*2);g.fill();
+    g.fillStyle='rgba(159,176,184,0.85)';g.font='600 9.5px ui-monospace,monospace';
+    g.textAlign='left';g.fillText(p.lt[0],p.ox+3,p.oy+sz/2+3);g.textAlign='right';g.fillText(p.lt[1],p.ox+sz-3,p.oy+sz/2+3);
+    g.textAlign='center';g.fillText(p.lt[2],p.ox+sz/2,p.oy+10);g.fillText(p.lt[3],p.ox+sz/2,p.oy+sz-3);
+  });
+  /* Telemetry & Toggle Quadrant (bottom-right) */
+  const qx=hw+8,qy=hh+10;
+  g.fillStyle='#5fb0ad';g.font='600 10.5px ui-monospace,monospace';g.textAlign='left';
+  g.fillText(inf.lbl,qx,qy+8);
+  g.fillStyle='#e9e4da';g.font='11px ui-monospace,monospace';
+  g.fillText('R/L: '+(rx>=0?'+':'')+rx.toFixed(1)+' mm',qx,qy+26);
+  g.fillText('A/P: '+(ry>=0?'+':'')+ry.toFixed(1)+' mm',qx,qy+42);
+  g.fillText('S/I: '+(rz>=0?'+':'')+rz.toFixed(1)+' mm',qx,qy+58);
+  if(SEC.mriNear){g.fillStyle='#e8834a';g.font='10.5px system-ui,sans-serif';g.fillText(SEC.mriNear.slice(0,24),qx,qy+76);}
+  const bY=qy+88,bW=Math.min(76,hw-16);
+  SEC._mriBtns=[{k:'sync',x:qx,y:bY,w:bW,h:20,lbl:SEC.mriSyncClip?'Cut: Sync':'Cut: Free',on:SEC.mriSyncClip},{k:'pin',x:qx,y:bY+24,w:bW,h:20,lbl:SEC.mriPin?'3D Pin: ON':'3D Pin: OFF',on:SEC.mriPin}];
+  SEC._mriBtns.forEach(b=>{g.fillStyle=b.on?'rgba(95,176,173,0.24)':'rgba(27,38,44,0.9)';g.strokeStyle=b.on?'#5fb0ad':'rgba(255,255,255,0.18)';g.lineWidth=1;
+    g.fillRect(b.x,b.y,b.w,b.h);g.strokeRect(b.x,b.y,b.w,b.h);g.fillStyle=b.on?'#e4f7f6':'#9fb0b8';g.font='10px ui-monospace,monospace';g.fillText(b.lbl,b.x+6,b.y+13.5);});
+  ft.textContent='Click/drag any MRI plane to move 3D crosshair · scroll to step slices';
+}
+function secMriPointer(ev,isDown){
+  const cv=document.getElementById('secCv'),r=cv.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top;
+  const inf=secActiveMriMeta();
+  if(!inf){if(isDown)simLoadSpec('cerebrum7t_glasgow.glb',()=>secDraw());return;}
+  if(isDown&&SEC._mriBtns){for(const b of SEC._mriBtns){if(x>=b.x&&x<=b.x+b.w&&y>=b.y&&y<=b.y+b.h){
+    if(b.k==='sync')SEC.mriSyncClip=!SEC.mriSyncClip;else{SEC.mriPin=!SEC.mriPin;secSyncMriPin();}secDraw();return;}}}
+  const M=inf.meta;
+  for(const p of (SEC._mriPanes||[])){
+    if(x>=p.x&&x<=p.x+p.s&&y>=p.y&&y<=p.y+p.s){
+      const u=Math.max(0,Math.min(1,(x-p.x)/p.s)),v=Math.max(0,Math.min(1,(y-p.y)/p.s));
+      if(p.k==='ax'){SEC.mriRas[0]=Math.round((M.rasMax[0]-u*(M.rasMax[0]-M.rasMin[0]))*10)/10;SEC.mriRas[1]=Math.round((M.rasMax[1]-v*(M.rasMax[1]-M.rasMin[1]))*10)/10;secMriSyncToClip('a');}
+      else if(p.k==='cor'){SEC.mriRas[0]=Math.round((M.rasMax[0]-u*(M.rasMax[0]-M.rasMin[0]))*10)/10;SEC.mriRas[2]=Math.round((M.rasMax[2]-v*(M.rasMax[2]-M.rasMin[2]))*10)/10;secMriSyncToClip('c');}
+      else{SEC.mriRas[1]=Math.round((M.rasMax[1]-u*(M.rasMax[1]-M.rasMin[1]))*10)/10;SEC.mriRas[2]=Math.round((M.rasMax[2]-v*(M.rasMax[2]-M.rasMin[2]))*10)/10;secMriSyncToClip('s');}
+      secSyncMriPin();secDraw();return;
+    }
+  }
+}
+function secMriWheel(ev){
+  const inf=secActiveMriMeta();if(!inf)return;
+  const cv=document.getElementById('secCv'),r=cv.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top,step=ev.deltaY<0?2.0:-2.0,M=inf.meta;
+  for(const p of (SEC._mriPanes||[])){
+    if(x>=p.x&&x<=p.x+p.s&&y>=p.y&&y<=p.y+p.s){
+      if(p.k==='ax'){SEC.mriRas[2]=Math.max(M.rasMin[2],Math.min(M.rasMax[2],SEC.mriRas[2]+step));secMriSyncToClip('a');}
+      else if(p.k==='cor'){SEC.mriRas[1]=Math.max(M.rasMin[1],Math.min(M.rasMax[1],SEC.mriRas[1]+step));secMriSyncToClip('c');}
+      else{SEC.mriRas[0]=Math.max(M.rasMin[0],Math.min(M.rasMax[0],SEC.mriRas[0]+step));secMriSyncToClip('s');}
+      secSyncMriPin();secDraw();return;
+    }
+  }
+}
+function secEnsureSpeckle(){
+  if(SEC.speckle)return SEC.speckle;
+  const c=document.createElement('canvas');c.width=160;c.height=160;const x=c.getContext('2d'),im=x.createImageData(160,160),d=im.data;
+  let s=1337;const rnd=()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296;};
+  for(let i=0;i<d.length;i+=4){const v=Math.round(140+115*(rnd()*rnd()));d[i]=v;d[i+1]=v+4;d[i+2]=v+8;d[i+3]=42;}
+  x.putImageData(im,0,0);SEC.speckle=c;return c;
+}
+function secDrawIus(cv,g,W,H,ft,ti){
+  if(!clipOn){ti.textContent='B-Mode iUS';g.fillStyle='#8fa1a9';g.font='12px system-ui,sans-serif';g.textAlign='center';g.fillText('Select Sag, Cor or Ax to sweep the ultrasound probe.',W/2,H/2);return;}
+  ti.textContent='Intraop B-Mode iUS'+(SIM.shiftMm>0?(' · Shift '+SIM.shiftMm.toFixed(1)+' mm'):'');
+  const X=secXf();if(!X||!SEC.items.length){g.fillStyle='#8fa1a9';g.font='12px system-ui,sans-serif';g.textAlign='center';g.fillText('Move section slider over brain parenchyma.',W/2,H/2);return;}
+  const apexX=W/2,apexY=14,rad=H-26,halfAng=0.60;
+  g.save();g.beginPath();g.moveTo(apexX,apexY);g.arc(apexX,apexY,rad,Math.PI/2-halfAng,Math.PI/2+halfAng);g.closePath();
+  g.fillStyle='#141b20';g.fill();g.clip();
+  SEC.items.forEach(it=>{
+    const p=new Path2D();let any=false;it.loops.forEach(L=>{const q=L.pts;p.moveTo(X.X(q[0][0]),X.Y(q[0][1]));for(let i=1;i<q.length;i++)p.lineTo(X.X(q[i][0]),X.Y(q[i][1]));if(L.closed){p.closePath();any=true;}});
+    it.path=p;const nm=(it.m.userData.name||'').toLowerCase(),sy=it.m.userData.system;
+    let fill='#536069',strk='rgba(205,216,224,0.42)',lw=1.0,al=0.82;
+    if(sy==='csf'||/necrotic/.test(nm)){fill='#06090c';strk='#c8d8e2';lw=1.5;al=0.95;}
+    else if(sy==='lesion'){fill=/oedema|edema|flair/.test(nm)?'#7d8d98':'#e2ecf2';strk='#ffffff';lw=1.8;al=0.92;}
+    else if(sy==='vascular'){fill='#ff3b4e';strk='#38bdf8';lw=1.6;al=0.90;}
+    else if(sy==='skeletal'){fill='#eef5f9';strk='#ffffff';lw=2.2;al=0.95;}
+    else if(/context|shell|brain surface/.test(nm)){fill='#3e4a52';strk='#9fb2be';lw=1.1;al=0.45;}
+    if(any){g.globalAlpha=al;g.fillStyle=fill;g.fill(p,'evenodd');}
+    g.globalAlpha=1;g.strokeStyle=(it.m===selected)?'#ffb070':strk;g.lineWidth=(it.m===selected)?2.5:lw;g.stroke(p);
+  });
+  const spk=g.createPattern(secEnsureSpeckle(),'repeat');if(spk){g.fillStyle=spk;g.fillRect(0,0,W,H);}
+  if(SIM.shiftMm>0){g.strokeStyle='rgba(56,189,248,0.75)';g.setLineDash([4,4]);g.lineWidth=1.4;
+    const dyPx=(SIM.shiftMm/Math.max(mmPerUnit||1,1e-3))*X.s*0.65;
+    SEC.items.filter(it=>it.m.userData.system==='lesion').forEach(it=>{g.save();g.translate(0,-dyPx);g.stroke(it.path);g.restore();});g.setLineDash([]);}
+  g.restore();
+  /* Sector outline & depth ticks */
+  g.strokeStyle='rgba(95,176,173,0.55)';g.lineWidth=1.2;g.beginPath();g.moveTo(apexX,apexY);g.arc(apexX,apexY,rad,Math.PI/2-halfAng,Math.PI/2+halfAng);g.closePath();g.stroke();
+  if(mmPerUnit>0){const pxMm=X.s/mmPerUnit;[20,40,60,80].forEach(mm=>{const rr=mm*pxMm;if(rr>24&&rr<rad){g.strokeStyle='rgba(255,255,255,0.12)';g.beginPath();g.arc(apexX,apexY,rr,Math.PI/2-halfAng,Math.PI/2+halfAng);g.stroke();
+    const tx=apexX+Math.sin(halfAng)*rr+4,ty=apexY+Math.cos(halfAng)*rr;g.fillStyle='#8fa1a9';g.font='9.5px ui-monospace,monospace';g.textAlign='left';g.fillText((mm/10)+'cm',tx,ty);}});}
+  ft.textContent='Hyperechoic: tumour/choroid/bone · Anechoic: CSF · Color-Doppler: vessels'+(SIM.shiftMm>0?' · Cyan dash = pre-op nav drift':'');
+}
+
+/* --- Virtual Neuroendoscope (0 / 30 / 45 deg + Rotary Collar) --- */
+function endoGetPts(){
+  if(ENDO.custom&&ENDO.custom.a&&ENDO.custom.b)return [ENDO.custom.a.clone(),ENDO.custom.b.clone()];
+  const list=(SIM.data&&SIM.data.endoscopeCorridors)||[],pr=list.find(x=>x.id===ENDO.id)||list[0];
+  if(!pr||!modelRoot)return [camera.position.clone(),target.clone()];
+  const sp=specimens[activeSpecimen]||{};
+  if(sp.url==='approaches_head.glb')return [modelRoot.localToWorld(new THREE.Vector3(...pr.entryAh)),modelRoot.localToWorld(new THREE.Vector3(...pr.targetAh))];
+  return [target.clone().add(new THREE.Vector3(fitR*0.32,fitR*0.28,fitR*0.32)),target.clone()];
+}
+function endoBuild3D(){
+  simDisposeList(ENDO.objs);if(!ENDO.on||!modelRoot)return;
+  const [A,B]=endoGetPts(),dir=B.clone().sub(A),len=Math.max(0.05,dir.length());dir.normalize();
+  const tip=A.clone().lerp(B,ENDO.depth),rS=Math.max(0.016,fitR*0.0045);
+  const shaftGeo=new THREE.CylinderGeometry(rS,rS,A.distanceTo(tip),14);shaftGeo.translate(0,A.distanceTo(tip)/2,0);shaftGeo.rotateX(Math.PI/2);
+  const shaft=new THREE.Mesh(shaftGeo,new THREE.MeshStandardMaterial({color:0xd8e2e8,metalness:0.55,roughness:0.25}));
+  shaft.position.copy(A);shaft.lookAt(tip);scene.add(shaft);ENDO.objs.push(shaft);
+  const coneLen=Math.max(0.18,len*(1-ENDO.depth)*1.15),coneR=coneLen*Math.tan(34*Math.PI/180);
+  const coneGeo=new THREE.ConeGeometry(coneR,coneLen,24,1,true);coneGeo.translate(0,-coneLen/2,0);coneGeo.rotateX(-Math.PI/2);
+  const cone=new THREE.Mesh(coneGeo,new THREE.MeshBasicMaterial({color:0x5fb0ad,transparent:true,opacity:0.16,side:THREE.DoubleSide,depthWrite:false}));
+  const lookDir=endoLookDir(A,B);cone.position.copy(tip);cone.lookAt(tip.clone().add(lookDir));scene.add(cone);ENDO.objs.push(cone);
+  const notch=document.getElementById('endoNotch');if(notch)notch.setAttribute('transform','rotate('+ENDO.collar+' 50 50)');
+  document.getElementById('endoTitle').textContent=ENDO.lens+'° Endoscope · Collar '+ENDO.collar+'°';
+  const dMm=mmPerUnit?Math.round(A.distanceTo(tip)*mmPerUnit)+' / '+Math.round(len*mmPerUnit)+' mm':Math.round(ENDO.depth*100)+'%';
+  document.getElementById('endoFt').textContent='Depth '+dMm+(ENDO.lens?(' · '+ENDO.lens+'° angled prism'):' · straight 0°');
+}
+function endoLookDir(A,B){
+  const fwd=B.clone().sub(A).normalize();
+  const refUp=Math.abs(fwd.y)>0.92?new THREE.Vector3(0,0,-1):new THREE.Vector3(0,1,0);
+  const rt=new THREE.Vector3().crossVectors(fwd,refUp).normalize(),up0=new THREE.Vector3().crossVectors(rt,fwd).normalize();
+  ENDO._up=up0;
+  if(!ENDO.lens)return fwd;
+  const cr=ENDO.collar*Math.PI/180,lr=ENDO.lens*Math.PI/180;
+  const tilt=rt.clone().multiplyScalar(Math.cos(cr)).addScaledVector(up0,Math.sin(cr));
+  return fwd.clone().multiplyScalar(Math.cos(lr)).addScaledVector(tilt,Math.sin(lr)).normalize();
+}
+function endoOpen(on){ENDO.on=!!on;endoHud.hidden=!ENDO.on;if(ENDO.on)endoBuild3D();else{simDisposeList(ENDO.objs);ENDO.light.intensity=0;}if(SIM.on)simRender();}
+function endoClose(){endoOpen(false);}
+function simRenderEndo(){
+  if(!ENDO.on||endoHud.hidden||!modelRoot)return;
+  const cv=document.getElementById('endoCv');if(!cv)return;
+  const pr=renderer.getPixelRatio(),vw=Math.min(232,innerWidth-8),vh=Math.min(232,innerHeight-8);
+  if(vw<40||vh<40)return;
+  const tw=Math.round(vw*pr),th=Math.round(vh*pr);if(cv.width!==tw||cv.height!==th){cv.width=tw;cv.height=th;}
+  const [A,B]=endoGetPts(),tip=A.clone().lerp(B,ENDO.depth),look=endoLookDir(A,B);
+  ENDO.cam.near=Math.max(0.008,fitR/600);ENDO.cam.far=fitR*12;ENDO.cam.updateProjectionMatrix();
+  ENDO.cam.position.copy(tip);ENDO.cam.up.copy(ENDO._up||new THREE.Vector3(0,1,0));ENDO.cam.lookAt(tip.clone().add(look));
+  ENDO.light.position.copy(tip);ENDO.light.distance=fitR*1.6;ENDO.light.intensity=1.35;
+  ENDO.objs.forEach(o=>{o.visible=false;});
+  renderer.setClearAlpha(1);renderer.setViewport(0,innerHeight-vh,vw,vh);renderer.setScissor(0,innerHeight-vh,vw,vh);renderer.setScissorTest(true);
+  renderer.clear();renderer.render(scene,ENDO.cam);
+  const ctx=cv.getContext('2d');ctx.drawImage(renderer.domElement,0,0,tw,th,0,0,tw,th);
+  ENDO.objs.forEach(o=>{o.visible=true;});ENDO.light.intensity=0;
+  renderer.setScissorTest(false);renderer.setViewport(0,0,innerWidth,innerHeight);renderer.setClearAlpha(0);renderer.clear();
+}
+
+/* --- Cranial EVD / Biopsy / DBS & Spine Pedicle Screw Trajectory Engine --- */
+function simEvalCranialPass(){
+  simDisposeList(SIM.trajObjs);if(!modelRoot)return;
+  let A=null,B=null,note='';
+  if(SIM.trajCustom&&SIM.trajCustom.a&&SIM.trajCustom.b){A=SIM.trajCustom.a.clone();B=SIM.trajCustom.b.clone();note='Custom 2-point stereotactic trajectory.';}
+  else{
+    const list=(SIM.data&&SIM.data.trajectories)||[],pr=list.find(x=>x.id===SIM.trajId)||list[0];
+    if(!pr)return;note=pr.note||'';
+    const sp=specimens[activeSpecimen]||{};
+    if(sp.url==='approaches_head.glb'){A=modelRoot.localToWorld(new THREE.Vector3(...pr.ahEntry));B=modelRoot.localToWorld(new THREE.Vector3(...pr.ahTarget));}
+    else{A=simMniToWorld(pr.mniEntry);B=simMniToWorld(pr.mniTarget);}
+  }
+  const dir=B.clone().sub(A),lenW=dir.length(),lenMm=mmPerUnit?lenW*mmPerUnit:lenW*20;
+  if(lenW<1e-4)return;dir.normalize();
+  /* Raycast layers along Entry -> Target */
+  const rc=new THREE.Raycaster(A,dir,0,lenW*1.04),hits=rc.intersectObjects(selectable.filter(m=>m.visible&&!m.userData.apprPart),false);
+  const seen=new Set(),layers=[];
+  hits.forEach(h=>{const nm=shortName(h.object.userData.name);if(!seen.has(nm)){seen.add(nm);layers.push({nm:nm,sys:h.object.userData.system,dMm:mmPerUnit?h.distance*mmPerUnit:h.distance*20});}});
+  /* Radial vascular & eloquent clearance check along 24 sample stations */
+  let minVascMm=999,vascNm='',minEloqMm=999,eloqNm='';
+  const crit=selectable.filter(m=>m.visible&&!m.userData.apprPart&&(m.userData.system==='vascular'||/corticospinal|internal capsule|optic radiation|arcuate|fronto-occipital|oculomotor|red nucleus|facial nerve|sulcus/i.test(m.userData.name||'')));
+  const pt=new THREE.Vector3(),c=new THREE.Vector3();
+  const upRef=Math.abs(dir.y)>0.9?new THREE.Vector3(1,0,0):new THREE.Vector3(0,1,0);
+  const u1=new THREE.Vector3().crossVectors(dir,upRef).normalize(),u2=new THREE.Vector3().crossVectors(dir,u1).normalize();
+  const r2Mm=mmPerUnit?(2.2/mmPerUnit):0.1;
+  /* cast 4 radial offset rays for accurate vascular/sulcal wall collision */
+  [new THREE.Vector3(),u1.clone().multiplyScalar(r2Mm),u1.clone().multiplyScalar(-r2Mm),u2.clone().multiplyScalar(r2Mm),u2.clone().multiplyScalar(-r2Mm)].forEach((off,oi)=>{
+    const r2=new THREE.Raycaster(A.clone().add(off),dir,lenW*0.04,lenW*0.96);
+    r2.intersectObjects(crit,false).forEach(h=>{
+      const d=oi===0?0:2.0,nm=shortName(h.object.userData.name);
+      if(h.object.userData.system==='vascular'){if(d<minVascMm){minVascMm=d;vascNm=nm;}}
+      else if(d<minEloqMm){minEloqMm=d;eloqNm=nm;}
+    });
+  });
+  /* Exact point-to-segment clearance against sampled 3D vertices of vascular & eloquent structures */
+  const vTmp=new THREE.Vector3(),ab=B.clone().sub(A),abLenSq=Math.max(1e-6,ab.lengthSq()),projPt=new THREE.Vector3();
+  crit.forEach(m=>{
+    const pos=m.geometry&&m.geometry.attributes&&m.geometry.attributes.position;if(!pos)return;
+    const step=Math.max(1,Math.floor(pos.count/220));
+    for(let i=0;i<pos.count;i+=step){
+      vTmp.fromBufferAttribute(pos,i).applyMatrix4(m.matrixWorld);
+      const t=Math.max(0.06,Math.min(0.96,vTmp.clone().sub(A).dot(ab)/abLenSq));
+      projPt.copy(A).addScaledVector(ab,t);
+      const dMm=vTmp.distanceTo(projPt)*(mmPerUnit||20);
+      if(m.userData.system==='vascular'){if(dMm<minVascMm){minVascMm=dMm;vascNm=shortName(m.userData.name);}}
+      else if(dMm<minEloqMm){minEloqMm=dMm;eloqNm=shortName(m.userData.name);}
+    }
+  });
+  const st=(minVascMm<2.2||minEloqMm<1.5)?'avoid':((minVascMm<4.5||minEloqMm<3.5)?'caution':'safe');
+  const col=st==='avoid'?0xef6b5b:(st==='caution'?0xf5b041:0x4ad295),rT=Math.max(0.015,fitR*0.0042);
+  const cyl=new THREE.CylinderGeometry(rT,rT*0.75,lenW,14);cyl.translate(0,lenW/2,0);cyl.rotateX(Math.PI/2);
+  const probe=new THREE.Mesh(cyl,new THREE.MeshStandardMaterial({color:lin(col),emissive:lin(col),emissiveIntensity:0.35,roughness:0.3}));
+  probe.position.copy(A);probe.lookAt(B);scene.add(probe);SIM.trajObjs.push(probe);
+  [A,B].forEach((p,idx)=>{const sp=new THREE.Mesh(new THREE.SphereGeometry(rT*(idx?1.8:2.1),16,12),new THREE.MeshBasicMaterial({color:idx?0x38bdf8:col}));sp.position.copy(p);scene.add(sp);SIM.trajObjs.push(sp);});
+  const fr=secFrame()||{R:new THREE.Vector3(1,0,0),A:new THREE.Vector3(0,0,-1),S:new THREE.Vector3(0,1,0)};
+  const corAng=Math.abs(Math.atan2(dir.dot(fr.R),-dir.dot(fr.S))*180/Math.PI),sagAng=Math.atan2(dir.dot(fr.A),-dir.dot(fr.S))*180/Math.PI;
+  SIM.trajRes={st:st,lenMm:lenMm,corAng:corAng,sagAng:sagAng,layers:layers,minVascMm:minVascMm,vascNm:vascNm,minEloqMm:minEloqMm,eloqNm:eloqNm,note:note};
+}
+function simEvalPedicle(){
+  simDisposeList(SIM.trajObjs);if(!modelRoot||!SIM.data||!SIM.data.spinePedicles)return;
+  const sp=specimens[activeSpecimen]||{};if(sp.url!=='case_spine_mets.glb')return;
+  const lv=(SIM.data.spinePedicles||[]).find(x=>x.level===SIM.pedLv)||SIM.data.spinePedicles[0];if(!lv)return;
+  const sides=SIM.pedSide==='both'?['left','right']:[SIM.pedSide];
+  const results=[];
+  sides.forEach(sd=>{
+    const P=lv[sd],signZ=(sd==='left'?1:-1); /* left has negative Z, converging medially means +Z */
+    const medRad=SIM.pedMed*Math.PI/180,sagRad=SIM.pedSag*Math.PI/180;
+    const dirLoc=new THREE.Vector3(Math.cos(medRad)*Math.cos(sagRad),Math.sin(sagRad),signZ*Math.sin(medRad)*Math.cos(sagRad)).normalize();
+    const entLoc=new THREE.Vector3(...P.entry),tipLoc=entLoc.clone().addScaledVector(dirLoc,SIM.pedLen);
+    /* Evaluate excursion at pedicle isthmus depth (~14 mm along screw) */
+    const isthPt=entLoc.clone().addScaledVector(dirLoc,14.0);
+    const zErr=(isthPt.z-P.isthmus[2])*signZ; /* positive = medial toward spinal canal, negative = lateral */
+    const halfClear=Math.max(0.2,(P.pedicleWidthMm-SIM.pedDia)/2);
+    const medBreach=Math.max(0,zErr-halfClear),latBreach=Math.max(0,-zErr-halfClear),supInfBreach=Math.max(0,Math.abs(isthPt.y-P.isthmus[1])-(5.5-SIM.pedDia*0.4));
+    const antBreach=Math.max(0,tipLoc.x-P.antCortexX);
+    const maxB=Math.max(medBreach,latBreach,supInfBreach,antBreach);
+    const gr=maxB<=0.1?'Grade A (0 mm — Intrapedicular)':(maxB<2?'Grade B (<2 mm cortical breach)':(maxB<4?'Grade C (2–4 mm breach)':(maxB<6?'Grade D (4–6 mm breach)':'Grade E (>6 mm severe breach)')));
+    const st=(medBreach>=2||antBreach>=2.5||maxB>=4)?'avoid':(maxB>0.1?'caution':'safe');
+    const col=st==='avoid'?0xef6b5b:(st==='caution'?0xf5b041:0x4ad295);
+    const A=modelRoot.localToWorld(entLoc),B=modelRoot.localToWorld(tipLoc),lenW=A.distanceTo(B),rW=lenW*(SIM.pedDia/2)/Math.max(SIM.pedLen,1);
+    const sGeo=new THREE.CylinderGeometry(rW,rW*0.72,lenW,16);sGeo.translate(0,lenW/2,0);sGeo.rotateX(Math.PI/2);
+    const screw=new THREE.Mesh(sGeo,new THREE.MeshStandardMaterial({color:lin(col),metalness:0.55,roughness:0.28,emissive:lin(col),emissiveIntensity:0.25}));
+    screw.position.copy(A);screw.lookAt(B);scene.add(screw);SIM.trajObjs.push(screw);
+    const tulip=new THREE.Mesh(new THREE.CylinderGeometry(rW*1.65,rW*1.35,rW*2.4,14),new THREE.MeshStandardMaterial({color:0x9fb4c4,metalness:0.7,roughness:0.2}));
+    tulip.position.copy(A);tulip.lookAt(B);tulip.rotateX(Math.PI/2);scene.add(tulip);SIM.trajObjs.push(tulip);
+    let detail='Isthmus width '+P.pedicleWidthMm+' mm · Safe chord '+P.maxChordMm+' mm.';
+    if(medBreach>0.1)detail='MEDIAL CANAL BREACH ('+medBreach.toFixed(1)+' mm) toward thecal sac / nerve root!';
+    else if(antBreach>0.1)detail='ANTERIOR CORTEX BREACH ('+antBreach.toFixed(1)+' mm) — aorta / vena cava / iliac risk!';
+    else if(latBreach>0.1)detail='Lateral pedicle wall breach ('+latBreach.toFixed(1)+' mm) — reduced pullout purchase.';
+    else if(supInfBreach>0.1)detail='Foraminal superior/inferior breach ('+supInfBreach.toFixed(1)+' mm) — exiting root risk.';
+    results.push({sd:sd.toUpperCase(),st:st,gr:gr,detail:detail,idealMed:P.idealMedialDeg});
+  });
+  const mMesh=selectable.find(m=>m.userData.name===lv.mesh);if(mMesh)flyTo(mMesh);
+  SIM.pedRes=results;
+}
+
+/* --- Brainstem Safe Entry Zones (11 Cavalcanti / Yagmurlu SEZs + Facial Colliculus) --- */
+function simBuildSez(){
+  simDisposeList(SIM.sezObjs);if(!modelRoot||!SIM.data||!SIM.data.brainstemSez)return;
+  const sp=specimens[activeSpecimen]||{};
+  if(sp.url==='approaches_head.glb'){
+    /* Automatically peel skull & outer soft tissue so brainstem & cranial nerves are clearly exposed */
+    selectable.forEach(m=>{if(/^(skull|mandible|left temporalis|right temporalis|left sternocleido|right sternocleido|left trapezius|right trapezius)/i.test(m.userData.name||''))hiddenMeshes.add(m);});
+    syncPeelBar();
+  }
+  const r=Math.max(0.032,fitR*0.0085);
+  SIM.data.brainstemSez.forEach(s=>{
+    const isCur=s.id===SIM.sezId,noT=!!s.noTouch;
+    const ptW=(sp.url==='approaches_head.glb')?modelRoot.localToWorld(new THREE.Vector3(...s.ah)):simMniToWorld(s.mni);
+    const dVec=(sp.url==='approaches_head.glb')?new THREE.Vector3(...s.dirAh).transformDirection(modelRoot.matrixWorld):simMniToWorld([s.mni[0]-s.dirMni[0]*12,s.mni[1]-s.dirMni[1]*12,s.mni[2]-s.dirMni[2]*12]).sub(ptW).normalize();
+    const col=noT?0xef5350:(isCur?0xffb040:0x4ad295);
+    const mk=new THREE.Mesh(new THREE.SphereGeometry(isCur?r*1.55:r,18,14),new THREE.MeshStandardMaterial({color:lin(col),emissive:lin(col),emissiveIntensity:isCur?0.75:0.42,roughness:0.25}));
+    mk.position.copy(ptW);mk.userData._sezId=s.id;scene.add(mk);SIM.sezObjs.push(mk);
+    if(!noT){
+      const ext=ptW.clone().addScaledVector(dVec.normalize(),r*(isCur?9:5));
+      const ln=new THREE.Line(new THREE.BufferGeometry().setFromPoints([ext,ptW]),new THREE.LineBasicMaterial({color:col,transparent:true,opacity:isCur?0.95:0.55}));
+      scene.add(ln);SIM.sezObjs.push(ln);
+    }
+    if(isCur){
+      const lookFrom=ptW.clone().addScaledVector(dVec,Math.max(fitR*0.36,0.9)),dv=lookFrom.sub(ptW).normalize();
+      apTween(ptW,dv,Math.max(fitR*0.38,0.85));
+    }
+  });
+  applyOpacity();
+}
+
+/* --- Awake Direct Electrical Stimulation (1,820 Sarubbo 2020 MNI Sites + Live IONM) --- */
+function simProbeAt(wp,meshName){
+  SIM.desPt=wp.clone();simDisposeList(SIM.desObjs);
+  const rMm=SIM.desMa,rW=mmPerUnit?(rMm/mmPerUnit):(fitR*0.012*rMm);
+  const fld=new THREE.Mesh(new THREE.SphereGeometry(Math.max(0.02,rW),24,18),new THREE.MeshBasicMaterial({color:0xff7043,transparent:true,opacity:0.28,depthWrite:false}));
+  fld.position.copy(wp);scene.add(fld);SIM.desObjs.push(fld);
+  /* Bipolar fork tips (5 mm spacing) */
+  const tipGap=mmPerUnit?(2.5/mmPerUnit):(fitR*0.012);
+  [-1,1].forEach(sg=>{const t=new THREE.Mesh(new THREE.SphereGeometry(Math.max(0.012,fitR*0.0038),12,10),new THREE.MeshStandardMaterial({color:0xf8fafc,metalness:0.8,roughness:0.2}));
+    t.position.copy(wp).add(new THREE.Vector3(sg*tipGap,0,0));scene.add(t);SIM.desObjs.push(t);});
+  const ras=simWorldToMni(wp),des=SIM.data&&SIM.data.awakeDes;
+  const searchR=Math.max(4.5,rMm*1.6),counts={},hits=[];
+  if(des&&des.points){
+    for(let i=0;i<des.points.length;i++){
+      const p=des.points[i],d=Math.hypot(p[0]-ras[0],p[1]-ras[1],p[2]-ras[2]);
+      if(d<=searchR){counts[p[3]]=(counts[p[3]]||0)+1;hits.push({d:d,dom:p[3],sub:p[4]});}
+    }
+  }
+  const ranked=Object.keys(counts).map(k=>({idx:+k,n:counts[k],dom:des.domains[+k]})).sort((a,b)=>b.n-a.n);
+  /* Also evaluate direct 3D anatomical structure identity (e.g. cranial nerves, spinal cord, schwannoma) */
+  const nm=(meshName||'').toLowerCase();
+  let anatOverride=null;
+  if(/facial nerve|schwannoma|chorda/.test(nm))anatOverride={lbl:'CN VII Facial EMG Neurotonic Burst',task:'Free-running & triggered CN VII EMG (orbicularis oculi/oris)',sym:'High-frequency neurotonic EMG train at <=0.1–0.3 mA; preserve capsule on nerve!',ionm:'emg'};
+  else if(/precentral|mcx|corticospinal|ventral horn/.test(nm))anatOverride={lbl:'Primary Motor / Pyramidal MEP Response',task:'Motor Evoked Potentials + contralateral limb observation',sym:'Contralateral muscle twitch / MEP threshold ~'+rMm.toFixed(1)+' mA (~'+rMm.toFixed(0)+' mm to motor fibres).',ionm:'mep'};
+  else if(/postcentral|cuneatus|gracilis|medial lemniscus/.test(nm))anatOverride={lbl:'Somatosensory Paraesthesia & N20 Phase Reversal',task:'Awake sensory report + median-nerve SSEP strip',sym:'Contralateral paraesthesia; N20–P20 phase reversal localises the central sulcus.',ionm:'ssep'};
+  else if(/inferior fronto-occipital/.test(nm))anatOverride={lbl:'Ventral Semantic Stream (IFOF)',task:'DO-80 picture naming + Pyramids & Palm Trees',sym:'Reproducible semantic paraphasias (word-meaning substitutions).',ionm:'lang'};
+  else if(/arcuate|superior longitudinal/.test(nm))anatOverride={lbl:'Dorsal Phonological / Visuospatial Stream (AF/SLF)',task:'DO-80 naming, repetition & line bisection',sym:/right|\br$/.test(nm)?'Rightward deviation on line bisection (spatial neglect risk).':'Phonemic paraphasias and repetition arrest.',ionm:'lang'};
+  else if(/optic radiation|visual cortex|evc|hvc|optic/.test(nm))anatOverride={lbl:'Geniculocalcarine Visual Pathway',task:'Quadrant screen object naming',sym:'Contralateral visual phosphenes or transient quadrant scotoma.',ionm:'vis'};
+  SIM.desRes={ras:ras,mesh:shortName(meshName||'Brain'),searchR:searchR,total:hits.length,ranked:ranked.slice(0,4),anat:anatOverride};
+  applyOpacity();if(SIM.on)simRender();
+}
+function simTickIonm(){
+  if(!SIM.on||SIM.tab!=='des')return;
+  const cv=document.getElementById('ionmCv');if(!cv)return;
+  const dpr=Math.min(devicePixelRatio||1,2),W=cv.clientWidth||320,H=cv.clientHeight||68;
+  if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);}
+  const g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);
+  g.fillStyle='#060b0e';g.fillRect(0,0,W,H);
+  g.strokeStyle='rgba(95,176,173,0.12)';g.lineWidth=1;
+  for(let x=0;x<W;x+=32){g.beginPath();g.moveTo(x,0);g.lineTo(x,H);g.stroke();}
+  g.beginPath();g.moveTo(0,H/2);g.lineTo(W,H/2);g.stroke();
+  SIM.ionmT+=0.075;
+  const R=SIM.desRes,mode=(R&&R.anat&&R.anat.ionm)||(R&&R.ranked&&R.ranked[0]&&R.ranked[0].dom.ionm)||'idle';
+  const col=mode==='mep'?'#ef5350':(mode==='emg'?'#ffca28':(mode==='ssep'?'#4ad295':(mode==='lang'||mode==='vis'?'#38bdf8':'#5fb0ad')));
+  g.strokeStyle=col;g.lineWidth=1.6;g.beginPath();
+  for(let x=0;x<W;x++){
+    const u=x/W,ph=u*18-SIM.ionmT;let y=H/2;
+    if(mode==='mep'){const env=Math.exp(-Math.pow((u-0.36)*11,2));y-=env*Math.sin(u*85)*24*Math.min(1.2,SIM.desMa/3);}
+    else if(mode==='emg'){const burst=Math.sin(ph*1.7)>0.1?1:0.18;y-=burst*(Math.sin(ph*11)*14+Math.cos(ph*19)*9);}
+    else if(mode==='ssep'){const n20=Math.exp(-Math.pow((u-0.32)*14,2));y-=n20*18;const g2=cv.getContext('2d');}
+    else if(mode==='lang'||mode==='vis'){const arrest=(u>0.35&&u<0.78)?0.08:1;y-=arrest*Math.sin(ph*6)*13*Math.cos(ph*2.3);}
+    else{y-=Math.sin(ph*2)*2.5;}
+    if(x===0)g.moveTo(x,y);else g.lineTo(x,y);
+  }
+  g.stroke();
+  if(mode==='ssep'){/* Phase-reversed P20 mirror channel across central sulcus */
+    g.strokeStyle='#e8834a';g.lineWidth=1.3;g.beginPath();
+    for(let x=0;x<W;x++){const u=x/W,p20=Math.exp(-Math.pow((u-0.32)*14,2)),y=H/2+p20*17;if(x===0)g.moveTo(x,y);else g.lineTo(x,y);}g.stroke();}
+  g.fillStyle=col;g.font='600 9.5px ui-monospace,monospace';
+  const lbl={mep:'IONM: Compound Muscle MEP ('+SIM.desMa.toFixed(1)+' mA)',emg:'IONM: CN VII Free-Running EMG Train!',ssep:'IONM: Median SSEP N20 (green) / P20 Phase Reversal (orange)',lang:'Awake Speech / Naming Acoustic Envelope (Arrest Window)',vis:'Visual Evoked / Quadrant Task Monitor',idle:'IONM Standby — Click 3D brain with Bipolar Probe'}[mode];
+  g.fillText(lbl,7,12);
+}
+
+/* --- Hagen-Poiseuille Circle of Willis Hemodynamic Solver --- */
+function simSolveCow(){
+  if(!SIM.data||!SIM.data.cowHemodynamics)return null;
+  const C=SIM.data.cowHemodynamics,vr=(C.variants.find(v=>v.id===SIM.cowVar)||C.variants[0]),rScale=vr.radiusScale||{};
+  const idx={};C.nodes.forEach((n,i)=>{idx[n.id]=i;});
+  /* Unknown internal nodes: 1..7 (sys=0 fixed at MAP, ven=8 fixed at 6 mmHg) */
+  const P=new Array(9).fill(50);P[0]=SIM.mapMmHg;P[8]=6.0;
+  for(let iter=0;iter<3;iter++){
+    const A=Array.from({length:7},()=>new Array(7).fill(0)),B=new Array(7).fill(0);
+    C.segments.forEach(s=>{
+      const u=idx[s.u],v=idx[s.v],rs=(rScale[s.id]!=null?rScale[s.id]:1)*(SIM.clips[s.id]?0.015:1);
+      const rEff=Math.max(0.005,s.r*rs);
+      /* Poiseuille conduit resistance in mmHg/(mL/min): 8*mu*L/(pi*r^4)*(1000/60), mu=2.625e-5 mmHg*s */
+      let R=(8*2.625e-5*s.L)/(Math.PI*Math.pow(rEff,4))*(1000/60);
+      if(s.bedCbfMlMin){
+        const cpp=Math.max(5,P[u]-P[8]),auto=Math.max(0.58,Math.min(1.42,cpp/70.0));
+        R+=(70.0/s.bedCbfMlMin)*auto;
+      }
+      const G=1/Math.max(1e-6,R);
+      if(u>=1&&u<=7){A[u-1][u-1]+=G;if(v>=1&&v<=7)A[u-1][v-1]-=G;else B[u-1]+=G*P[v];}
+      if(v>=1&&v<=7){A[v-1][v-1]+=G;if(u>=1&&u<=7)A[v-1][u-1]-=G;else B[v-1]+=G*P[u];}
+    });
+    /* Solve 7x7 linear system via Gaussian elimination with partial pivoting */
+    for(let i=0;i<7;i++){
+      let piv=i;for(let r=i+1;r<7;r++)if(Math.abs(A[r][i])>Math.abs(A[piv][i]))piv=r;
+      if(piv!==i){const t=A[i];A[i]=A[piv];A[piv]=t;const tb=B[i];B[i]=B[piv];B[piv]=tb;}
+      const d=A[i][i]||1e-9;
+      for(let r=i+1;r<7;r++){const f=A[r][i]/d;for(let c=i;c<7;c++)A[r][c]-=f*A[i][c];B[r]-=f*B[i];}
+    }
+    for(let i=6;i>=0;i--){let sum=B[i];for(let c=i+1;c<7;c++)sum-=A[i][c]*P[c+1];P[i+1]=sum/(A[i][i]||1e-9);}
+  }
+  const flows={},beds=[];
+  C.segments.forEach(s=>{
+    const u=idx[s.u],v=idx[s.v],rs=(rScale[s.id]!=null?rScale[s.id]:1)*(SIM.clips[s.id]?0.015:1),rEff=Math.max(0.005,s.r*rs);
+    let R=(8*2.625e-5*s.L)/(Math.PI*Math.pow(rEff,4))*(1000/60);
+    if(s.bedCbfMlMin){const cpp=Math.max(5,P[u]-P[8]);R+=(70.0/s.bedCbfMlMin)*Math.max(0.58,Math.min(1.42,cpp/70.0));}
+    const q=(P[u]-P[v])/Math.max(1e-6,R);flows[s.id]=q;
+    if(s.bedCbfMlMin){const cbf=Math.max(0,54.0*(q/s.bedCbfMlMin));beds.push({id:s.id,name:s.name,q:q,cbf:cbf,terrRe:s.terrRe,st:cbf>=42?'safe':(cbf>=22?'caution':'avoid')});}
+  });
+  SIM.cowRes={P:P,flows:flows,beds:beds,variant:vr};
+  simBuildCowClips();applyOpacity();
+  return SIM.cowRes;
+}
+function simBuildCowClips(){
+  simDisposeList(SIM.cowObjs);if(!SIM.on||SIM.tab!=='cow'||!modelRoot||!SIM.data)return;
+  const C=SIM.data.cowHemodynamics,c=new THREE.Vector3(),r=Math.max(0.032,fitR*0.009);
+  Object.keys(SIM.clips).forEach(k=>{
+    if(!SIM.clips[k])return;const seg=C.segments.find(s=>s.id===k);if(!seg||!seg.meshRe)return;
+    const rx=new RegExp(seg.meshRe,'i'),m=selectable.find(x=>x.visible&&rx.test(x.userData.name||''));if(!m)return;
+    meshCenter(m,c);
+    const blade=new THREE.Mesh(new THREE.BoxGeometry(r*0.7,r*3.2,r*0.7),new THREE.MeshStandardMaterial({color:0xdfe8ee,metalness:0.85,roughness:0.18,emissive:lin(0x38bdf8),emissiveIntensity:0.3}));
+    blade.position.copy(c);scene.add(blade);SIM.cowObjs.push(blade);
+  });
+}
+
+/* --- Centralized Mesh Styling Hook for Sim Lab --- */
+const SIM_GREEN=lin(0x4ad295),SIM_AMBER=lin(0xf5b041),SIM_ORANGE=lin(0xff7a1a),SIM_RED=lin(0xef5350),SIM_CYAN=lin(0x38bdf8);
+function simStyleMesh(m,sel,base){
+  if(!SIM.on)return null;
+  const nm=m.userData.name||'';
+  if(SIM.tab==='sez'&&SIM.data&&SIM.data.brainstemSez){
+    const s=SIM.data.brainstemSez.find(x=>x.id===SIM.sezId);
+    if(s&&s.riskRe&&new RegExp(s.riskRe,'i').test(nm))return {base:Math.max(base,0.92),em:s.noTouch?SIM_RED:SIM_CYAN,ei:0.52,forceOp:true};
+    if(/gyrus|lobule|cerebral hemisphere|white matter of (left|right) cerebral/i.test(nm))return {base:Math.min(base,0.12),em:null,ei:0,forceOp:false};
+  }
+  if(SIM.tab==='des'&&SIM.desRes&&SIM.desPt){
+    const c=new THREE.Vector3(),rad=meshCenter(m,c);
+    if(c.distanceTo(SIM.desPt)<rad+fitR*0.08&&m.userData.system!=='context'&&m.userData.system!=='skeletal')return {base:Math.max(base,0.88),em:SIM_ORANGE,ei:0.45,forceOp:true};
+  }
+  if(SIM.tab==='cow'&&SIM.cowRes&&SIM.data){
+    const sp=specimens[activeSpecimen]||{};
+    if(sp.url==='circle_of_willis.glb'&&SIM.cowRes.variant.meshFilter){
+      if(nm.indexOf(SIM.cowRes.variant.meshFilter)<0)return {base:0.06,em:null,ei:0,forceOp:true};
+    }
+    for(const b of SIM.cowRes.beds){
+      if(b.terrRe&&new RegExp(b.terrRe,'i').test(nm)){
+        const col=b.cbf>=42?SIM_GREEN:(b.cbf>=24?SIM_AMBER:(b.cbf>=12?SIM_ORANGE:SIM_RED));
+        return {base:Math.max(base,0.86),em:col,ei:b.cbf<42?0.55:0.18,tint:col,forceOp:true};
+      }
+    }
+    for(const seg of SIM.data.cowHemodynamics.segments){
+      if(seg.meshRe&&new RegExp(seg.meshRe,'i').test(nm)){
+        if(SIM.clips[seg.id])return {base:0.95,em:SIM_RED,ei:0.75,tint:SIM_RED,forceOp:true};
+      }
+    }
+  }
+  return null;
+}
+
+/* --- Interactive 3D Viewport Picking Router for Sim Lab --- */
+function simHandlePick(res){
+  const m0=res.list[0];if(!m0){toast('Click directly on a visible 3D anatomical structure.');return;}
+  const hit=res.hitMap.get(m0);if(!hit)return;
+  const md=SIM.pickMode;
+  if(md==='endoA'){ENDO.custom={a:hit.point.clone(),b:null};SIM.pickMode='endoB';SIM.pickPrompt='Click Endoscope Target';toast('Entry set — now click deep target.');simRender();return;}
+  if(md==='endoB'){ENDO.custom.b=hit.point.clone();SIM.pickMode=null;endoOpen(true);simRender();return;}
+  if(md==='trajA'){SIM.trajCustom={a:hit.point.clone(),b:null};SIM.pickMode='trajB';SIM.pickPrompt='Click Stereotactic Target';toast('Entry set — now click deep target.');simRender();return;}
+  if(md==='trajB'){SIM.trajCustom.b=hit.point.clone();SIM.pickMode=null;simEvalCranialPass();simRender();return;}
+  if(md==='des'){simProbeAt(hit.point,m0.userData.name);return;}
+  if(md==='cowClip'&&SIM.data){
+    const nm=m0.userData.name||'',seg=SIM.data.cowHemodynamics.segments.find(s=>s.clippable&&((s.meshRe&&new RegExp(s.meshRe,'i').test(nm))||(s.terrRe&&new RegExp(s.terrRe,'i').test(nm))));
+    if(!seg){toast('Click a Circle of Willis artery or arterial territory to clip/unclip.');return;}
+    SIM.clips[seg.id]=!SIM.clips[seg.id];toast((SIM.clips[seg.id]?'Placed Yasargil clip on ':'Removed clip from ')+seg.name);
+    simSolveCow();simRender();
+  }
+}
+
+/* --- Sim Lab UI & Lifecycle --- */
+function simSyncTabScene(){
+  SIM.pickMode=null;
+  simDisposeList(SIM.trajObjs);simDisposeList(SIM.sezObjs);simDisposeList(SIM.desObjs);simDisposeList(SIM.cowObjs);
+  if(SIM.tab==='scope'){if(ENDO.on)endoBuild3D();}
+  else if(SIM.tab==='traj'){if(SIM.trajMode==='cranial')simEvalCranialPass();else simEvalPedicle();}
+  else if(SIM.tab==='sez')simBuildSez();
+  else if(SIM.tab==='cow')simSolveCow();
+  applyOpacity();
+}
+function simToggle(force){
+  const next=force!=null?force:!SIM.on;
+  if(next===SIM.on){if(next)simRender();return;}
+  SIM.on=next;if(simBtn)simBtn.classList.toggle('on',SIM.on);
+  if(SIM.on){if(AP.active)apExit();if(QZ.on)qzEnd();if(OR.on)orToggle(false);if(MEAS.on)measToggle(false);simSyncTabScene();simRender();}
+  else{SIM.pickMode=null;simDisposeList(SIM.trajObjs);simDisposeList(SIM.sezObjs);simDisposeList(SIM.desObjs);simDisposeList(SIM.cowObjs);simCard.classList.remove('show');applyOpacity();}
+}
+function simRender(){
+  if(!SIM.on){simCard.classList.remove('show');return;}
+  simCard.innerHTML='';
+  const hd=el_('div','rohead');hd.appendChild(el_('div','eyebrow','Sim Lab · Operative & Functional Simulation'));
+  const xb=el_('button','tool','×');xb.style.padding='2px 8px';xb.onclick=()=>simToggle(false);hd.appendChild(xb);simCard.appendChild(hd);
+  const tabs=el_('div','ortabs');
+  [['scope','OR Scope'],['traj','Trajectory'],['sez','SEZ'],['des','Awake DES'],['cow','CoW & Shift']].forEach(t=>{
+    const b=el_('button','ortab'+(SIM.tab===t[0]?' on':''),t[1]);
+    b.onclick=()=>{SIM.tab=t[0];simSyncTabScene();simRender();};tabs.appendChild(b);});
+  simCard.appendChild(tabs);
+
+  if(!SIM.data){simCard.appendChild(el_('div','orbox','Loading open-source simulation & MRI dataset (sim_data.json)…'));simCard.classList.add('show');return;}
+
+  if(SIM.tab==='scope'){
+    simCard.appendChild(el_('div','lbl','OR table head position (rotates 3D head & compass)'));
+    const pp=el_('div','orpills');
+    Object.keys(OR_POS_DEFS).forEach(k=>{const b=el_('button','orpill'+(SIM.posKey===k?' on':''),OR_POS_DEFS[k].lbl);
+      b.onclick=()=>{simSetPos(k,false);};pp.appendChild(b);});
+    simCard.appendChild(pp);
+    const pb=el_('div','orbox');pb.innerHTML='<b>'+OR_POS_DEFS[SIM.posKey].lbl+':</b> '+OR_POS_DEFS[SIM.posKey].note;simCard.appendChild(pb);
+
+    simCard.appendChild(el_('div','lbl','Virtual neuroendoscope (0° / 30° / 45° QEVO)'));
+    const ep=el_('div','orpills');
+    const tg=el_('button','orpill'+(ENDO.on?' on':''),ENDO.on?'Endoscope HUD: ON':'Launch Endoscope HUD');
+    tg.onclick=()=>endoOpen(!ENDO.on);ep.appendChild(tg);
+    const pk=el_('button','orpill'+(SIM.pickMode&&SIM.pickMode.indexOf('endo')===0?' on':''),SIM.pickMode==='endoA'?'Click Entry…':(SIM.pickMode==='endoB'?'Click Target…':'Custom 2-Click Scope'));
+    pk.onclick=()=>{SIM.pickMode='endoA';SIM.pickPrompt='Click Endoscope Entry';simRender();};ep.appendChild(pk);
+    simCard.appendChild(ep);
+
+    const cp=el_('div','orpills');
+    (SIM.data.endoscopeCorridors||[]).forEach(c=>{const b=el_('button','orpill'+(!ENDO.custom&&ENDO.id===c.id?' on':''),c.label.split(':')[0]);
+      b.onclick=()=>{ENDO.custom=null;ENDO.id=c.id;ENDO.lens=c.lensDeg||0;simLoadSpec(c.spec,()=>{endoOpen(true);simRender();});};cp.appendChild(b);});
+    simCard.appendChild(cp);
+
+    const lp=el_('div','orpills');
+    [0,30,45].forEach(dg=>{const b=el_('button','orpill'+(ENDO.lens===dg?' on':''),dg+'° '+(dg===0?'Straight':(dg===30?'Angled':'QEVO')));
+      b.onclick=()=>{ENDO.lens=dg;endoOpen(true);simRender();};lp.appendChild(b);});
+    simCard.appendChild(lp);
+
+    const dLbl=el_('div','lbl','Advance / withdraw along corridor: '+Math.round(ENDO.depth*100)+'%');simCard.appendChild(dLbl);
+    const dSl=document.createElement('input');dSl.type='range';dSl.min='8';dSl.max='95';dSl.value=String(Math.round(ENDO.depth*100));dSl.style.width='100%';
+    dSl.oninput=()=>{ENDO.depth=+dSl.value/100;dLbl.textContent='Advance / withdraw along corridor: '+dSl.value+'%';if(!ENDO.on)endoOpen(true);else endoBuild3D();};
+    simCard.appendChild(dSl);
+
+    const cLbl=el_('div','lbl','Rotate angled scope collar: '+ENDO.collar+'°');simCard.appendChild(cLbl);
+    const cSl=document.createElement('input');cSl.type='range';cSl.min='0';cSl.max='360';cSl.value=String(ENDO.collar);cSl.style.width='100%';
+    cSl.oninput=()=>{ENDO.collar=+cSl.value;cLbl.textContent='Rotate angled scope collar: '+ENDO.collar+'°';if(!ENDO.on)endoOpen(true);else endoBuild3D();};
+    simCard.appendChild(cSl);
+
+    const curC=(SIM.data.endoscopeCorridors||[]).find(x=>x.id===ENDO.id);
+    if(curC&&!ENDO.custom){const cb=el_('div','orbox');cb.innerHTML='<b>Corridor pearl:</b> '+curC.note;simCard.appendChild(cb);}
+  }
+  else if(SIM.tab==='traj'){
+    const mp=el_('div','orpills');
+    [['cranial','Cranial EVD / DBS / Biopsy'],['spine','Spine Pedicle Screws (T7–L5)']].forEach(m=>{
+      const b=el_('button','orpill'+(SIM.trajMode===m[0]?' on':''),m[1]);
+      b.onclick=()=>{SIM.trajMode=m[0];if(m[0]==='spine')simLoadSpec('case_spine_mets.glb',()=>{simEvalPedicle();simRender();});else{simEvalCranialPass();simRender();}};mp.appendChild(b);});
+    simCard.appendChild(mp);
+
+    if(SIM.trajMode==='cranial'){
+      simCard.appendChild(el_('div','lbl','Stereotactic cranial trajectories'));
+      const tp=el_('div','orpills');
+      (SIM.data.trajectories||[]).forEach(t=>{const lbl=t.short||t.label.replace(/\s*->\s*/,' → ');const b=el_('button','orpill'+(!SIM.trajCustom&&SIM.trajId===t.id?' on':''),lbl);
+        b.onclick=()=>{SIM.trajCustom=null;SIM.trajId=t.id;simLoadSpec(t.spec,()=>{if(t.spec==='approaches_head.glb')xrayMode=true;else if(t.spec==='overlay'){overlayVis['Projection, commissural & cerebellar tracts (HCP-1065)']=true;overlayVis['Cerebral venous system (VENAT 7T)']=true;overlayVis['Subcortical, brainstem & cerebellar nuclei (CIT168 / AAN / SUIT)']=true;overlayVis['DBS & stereotactic targets (MNI consensus, schematic)']=true;buildOverlayUI(specimens[activeSpecimen]);}if(xrayBtn)xrayBtn.classList.toggle('on',xrayMode);applyOpacity();simEvalCranialPass();simRender();});};tp.appendChild(b);});
+      const pk=el_('button','orpill'+(SIM.pickMode&&SIM.pickMode.indexOf('traj')===0?' on':''),SIM.pickMode==='trajA'?'Click Entry…':(SIM.pickMode==='trajB'?'Click Target…':'Custom Entry → Target'));
+      pk.onclick=()=>{SIM.pickMode='trajA';SIM.pickPrompt='Click Skull/Cortical Entry';simRender();};tp.appendChild(pk);
+      simCard.appendChild(tp);
+      if(!SIM.trajRes)simEvalCranialPass();
+      if(SIM.trajRes){
+        const R=SIM.trajRes,bx=el_('div','orbox');
+        bx.innerHTML='<span class="orstat '+R.st+'">'+R.st+' pass</span><b>Length:</b> '+R.lenMm.toFixed(1)+' mm · <b>Coronal:</b> '+R.corAng.toFixed(1)+'° · <b>Sagittal:</b> '+(R.sagAng>=0?'+':'')+R.sagAng.toFixed(1)+'°'+
+          '<br><b>Vascular clearance:</b> '+(R.minVascMm>90?'Clear (>15 mm)':(R.minVascMm.toFixed(1)+' mm ('+R.vascNm+')'))+
+          '<br><b>Sulcal / eloquent clearance:</b> '+(R.minEloqMm>90?'Clear':(R.minEloqMm.toFixed(1)+' mm ('+R.eloqNm+')'))+
+          (R.layers.length?'<br><b>Traversed:</b> '+R.layers.slice(0,6).map(l=>l.nm+' ('+l.dMm.toFixed(0)+' mm)').join(' → '):'')+
+          (R.note?'<br><span style="color:var(--muted)">'+R.note+'</span>':'');
+        simCard.appendChild(bx);
+      }
+    }else{
+      const sp=specimens[activeSpecimen]||{};
+      if(sp.url!=='case_spine_mets.glb'){const lb=el_('button','orpill on','Load CT Thoracolumbar Spine (T7–L5)');lb.style.marginTop='8px';lb.onclick=()=>simLoadSpec('case_spine_mets.glb',()=>{simEvalPedicle();simRender();});simCard.appendChild(lb);}
+      else{
+        simCard.appendChild(el_('div','lbl','Select CT vertebra level (Spine-Mets-CT-SEG)'));
+        const lp=el_('div','orpills');
+        (SIM.data.spinePedicles||[]).forEach(lv=>{const b=el_('button','orpill'+(SIM.pedLv===lv.level?' on':''),lv.level);
+          b.onclick=()=>{SIM.pedLv=lv.level;SIM.pedMed=lv.left.idealMedialDeg;SIM.pedLen=Math.round(lv.left.maxChordMm);simEvalPedicle();simRender();};lp.appendChild(b);});
+        simCard.appendChild(lp);
+        const sp2=el_('div','orpills');
+        [['left','Left'],['right','Right'],['both','Bilateral']].forEach(s=>{const b=el_('button','orpill'+(SIM.pedSide===s[0]?' on':''),s[1]);b.onclick=()=>{SIM.pedSide=s[0];simEvalPedicle();simRender();};sp2.appendChild(b);});
+        const idl=el_('button','orpill','Snap Ideal');idl.onclick=()=>{const lv=SIM.data.spinePedicles.find(x=>x.level===SIM.pedLv);if(lv){SIM.pedMed=lv.left.idealMedialDeg;SIM.pedSag=0;SIM.pedLen=Math.round(lv.left.maxChordMm);simEvalPedicle();simRender();}};sp2.appendChild(idl);
+        simCard.appendChild(sp2);
+
+        const mLbl=el_('div','lbl','Medial convergence angle: '+SIM.pedMed.toFixed(1)+'°');simCard.appendChild(mLbl);
+        const mSl=document.createElement('input');mSl.type='range';mSl.min='0';mSl.max='32';mSl.step='0.5';mSl.value=String(SIM.pedMed);mSl.style.width='100%';
+        const sLbl=el_('div','lbl','Sagittal cranial/caudal tilt: '+(SIM.pedSag>=0?'+':'')+SIM.pedSag+'°');
+        const sSl=document.createElement('input');sSl.type='range';sSl.min='-15';sSl.max='15';sSl.step='1';sSl.value=String(SIM.pedSag);sSl.style.width='100%';
+        const dLbl=el_('div','lbl','Screw diameter '+SIM.pedDia.toFixed(1)+' mm · length '+SIM.pedLen+' mm');
+        const dSl=document.createElement('input');dSl.type='range';dSl.min='4.5';dSl.max='8.0';dSl.step='0.5';dSl.value=String(SIM.pedDia);dSl.style.width='48%';
+        const lSl=document.createElement('input');lSl.type='range';lSl.min='30';lSl.max='58';lSl.step='2';lSl.value=String(SIM.pedLen);lSl.style.width='48%';lSl.style.marginLeft='4%';
+        const out=el_('div','orbox');
+        const upd=()=>{SIM.pedMed=+mSl.value;SIM.pedSag=+sSl.value;SIM.pedDia=+dSl.value;SIM.pedLen=+lSl.value;
+          mLbl.textContent='Medial convergence angle: '+SIM.pedMed.toFixed(1)+'°';sLbl.textContent='Sagittal cranial/caudal tilt: '+(SIM.pedSag>=0?'+':'')+SIM.pedSag+'°';
+          dLbl.textContent='Screw diameter '+SIM.pedDia.toFixed(1)+' mm · length '+SIM.pedLen+' mm';
+          simEvalPedicle();
+          out.innerHTML=(SIM.pedRes||[]).map(r=>'<div><span class="orstat '+r.st+'">'+r.sd+' · '+r.gr.split(' ')[0]+' '+r.gr.split(' ')[1]+'</span><b>'+r.gr+'</b><br>'+r.detail+'</div>').join('<hr style="border:0;border-top:1px solid var(--edge);margin:5px 0">');};
+        [mSl,sSl,dSl,lSl].forEach(elx=>{elx.oninput=upd;});
+        simCard.appendChild(mSl);simCard.appendChild(sLbl);simCard.appendChild(sSl);simCard.appendChild(dLbl);simCard.appendChild(dSl);simCard.appendChild(lSl);simCard.appendChild(out);upd();
+      }
+    }
+  }
+  else if(SIM.tab==='sez'){
+    simCard.appendChild(el_('div','lbl','Brainstem Safe Entry Zones (Cavalcanti / Yagmurlu)'));
+    const sp=specimens[activeSpecimen]||{};
+    if(sp.url!=='approaches_head.glb'&&!overlayMode){
+      const lb=el_('div','orpills');
+      const b1=el_('button','orpill on','Open on Cranial Head Specimen');b1.onclick=()=>simLoadSpec('approaches_head.glb',()=>{simBuildSez();simRender();});
+      const b2=el_('button','orpill','Open on MNI Nuclei & Tracts');b2.onclick=()=>simLoadSpec('overlay',()=>{overlayVis['Subcortical, brainstem & cerebellar nuclei (CIT168 / AAN / SUIT)']=true;overlayVis['Projection, commissural & cerebellar tracts (HCP-1065)']=true;overlayVis['Brainstem safe entry zones (Cavalcanti / Yagmurlu, schematic)']=true;buildOverlayUI(specimens[activeSpecimen]);simBuildSez();simRender();});
+      lb.appendChild(b1);lb.appendChild(b2);simCard.appendChild(lb);
+    }
+    ['Midbrain','Pons','Medulla','No-Touch Hazard'].forEach(seg=>{
+      simCard.appendChild(el_('div','lbl',seg));
+      const p=el_('div','orpills');
+      (SIM.data.brainstemSez||[]).filter(s=>s.seg===seg).forEach(s=>{
+        const b=el_('button','orpill'+(s.noTouch?' ala':'')+(SIM.sezId===s.id?' on':''),s.name.replace(/\s*\(.*?\)/,'').replace(/^NO-TOUCH:\s*/,'⚠ '));
+        b.onclick=()=>{SIM.sezId=s.id;simBuildSez();simRender();};p.appendChild(b);});
+      simCard.appendChild(p);
+    });
+    const cur=(SIM.data.brainstemSez||[]).find(s=>s.id===SIM.sezId);
+    if(cur){
+      const bx=el_('div','orbox');
+      bx.innerHTML='<span class="orstat '+(cur.noTouch?'avoid':'safe')+'">'+(cur.noTouch?'NO-TOUCH HAZARD':cur.seg+' SEZ')+'</span><b>'+cur.name+'</b>'+
+        '<br><b>Safe window:</b> '+cur.safeMm+'<br><b>Approach:</b> '+cur.approach+'<br><b>Landmarks:</b> '+cur.landmarks+'<br><b>Pitfall:</b> '+cur.hazard;
+      simCard.appendChild(bx);
+    }
+  }
+  else if(SIM.tab==='des'){
+    simCard.appendChild(el_('div','lbl','Awake Direct Electrical Stimulation (1,820 MNI sites · PMC6921148)'));
+    const pb=el_('div','orpills');
+    const prb=el_('button','orpill'+(SIM.pickMode==='des'?' on':''),SIM.pickMode==='des'?'Probing 3D Brain (Click Cortex/Tracts)…':'Activate 3D Bipolar Probe');
+    prb.onclick=()=>{SIM.pickMode=(SIM.pickMode==='des'?null:'des');SIM.pickPrompt='Stimulate ('+SIM.desMa.toFixed(1)+' mA)';simRender();};pb.appendChild(prb);
+    const mniB=el_('button','orpill','Load MNI + DES Hubs');
+    mniB.onclick=()=>simLoadSpec('overlay',()=>{overlayVis['Awake DES functional hubs (Sarubbo et al. 2020, CC BY 4.0)']=true;overlayVis['Association tracts & cranial nerves (HCP-1065)']=true;buildOverlayUI(specimens[activeSpecimen]);SIM.pickMode='des';SIM.pickPrompt='Stimulate';simRender();});
+    pb.appendChild(mniB);simCard.appendChild(pb);
+
+    const cLbl=el_('div','lbl','Stimulation current: '+SIM.desMa.toFixed(1)+' mA (~'+SIM.desMa.toFixed(1)+' mm subcortical spread)');simCard.appendChild(cLbl);
+    const cSl=document.createElement('input');cSl.type='range';cSl.min='1.0';cSl.max='8.0';cSl.step='0.5';cSl.value=String(SIM.desMa);cSl.style.width='100%';
+    cSl.oninput=()=>{SIM.desMa=+cSl.value;cLbl.textContent='Stimulation current: '+SIM.desMa.toFixed(1)+' mA (~'+SIM.desMa.toFixed(1)+' mm subcortical spread)';if(SIM.desPt)simProbeAt(SIM.desPt,SIM.desRes&&SIM.desRes.mesh);};
+    simCard.appendChild(cSl);
+
+    const icv=document.createElement('canvas');icv.id='ionmCv';icv.className='ionmcv';simCard.appendChild(icv);
+    const bx=el_('div','orbox');
+    if(SIM.desRes){
+      const R=SIM.desRes,top=R.ranked[0];
+      let h='<b>Target:</b> '+R.mesh+' · <b>MNI:</b> ['+R.ras.map(v=>Math.round(v)).join(', ')+'] mm';
+      if(R.anat){h+='<br><span class="orstat avoid">Direct Structure Hit</span><b>'+R.anat.lbl+'</b><br><b>Task:</b> '+R.anat.task+'<br><b>Response:</b> '+R.anat.sym;}
+      if(R.total>0&&top){
+        h+='<br><span class="orstat caution">'+R.total+' Awake Glioma DES Sites (&le;'+R.searchR.toFixed(1)+' mm)</span> '+
+          R.ranked.map(x=>x.dom.key+' ('+Math.round(100*x.n/R.total)+'%)').join(' · ')+
+          '<br><b>Primary task:</b> '+top.dom.task+'<br><b>Expected error:</b> '+top.dom.symptom;
+      }else if(!R.anat){h+='<br><span class="orstat safe">Silent at '+SIM.desMa.toFixed(1)+' mA</span>0 recorded DES responses within '+R.searchR.toFixed(1)+' mm in population atlas — always verify patient-specifically.';}
+      bx.innerHTML=h;
+    }else{bx.innerHTML='Activate <b>3D Bipolar Probe</b> above and click any cortical gyrus, white-matter tract, cranial nerve, or spinal tract to simulate 60 Hz Ojemann / monopolar train stimulation.';}
+    simCard.appendChild(bx);
+  }
+  else{
+    simCard.appendChild(el_('div','lbl','Circle of Willis Hagen–Poiseuille Collateral Solver'));
+    const spBtns=el_('div','orpills');
+    [['circle_of_willis.glb','CoW 4 Variants'],['overlay','MNI Arterial Territories'],['case_aneurysms.glb','5 Aneurysms']].forEach(s=>{
+      const b=el_('button','orpill',s[1]);
+      b.onclick=()=>simLoadSpec(s[0],()=>{if(s[0]==='overlay'){overlayVis['Arterial territories']=true;buildOverlayUI(specimens[activeSpecimen]);}simSolveCow();simRender();});
+      spBtns.appendChild(b);});
+    simCard.appendChild(spBtns);
+
+    const vp=el_('div','orpills');
+    (SIM.data.cowHemodynamics.variants||[]).forEach(v=>{const b=el_('button','orpill'+(SIM.cowVar===v.id?' on':''),v.label.replace(' (absent L-P1)',''));
+      b.onclick=()=>{SIM.cowVar=v.id;simSolveCow();simRender();};vp.appendChild(b);});
+    simCard.appendChild(vp);
+
+    const mLbl=el_('div','lbl','Systemic Mean Arterial Pressure (MAP): '+SIM.mapMmHg+' mmHg');simCard.appendChild(mLbl);
+    const mSl=document.createElement('input');mSl.type='range';mSl.min='50';mSl.max='120';mSl.value=String(SIM.mapMmHg);mSl.style.width='100%';
+    simCard.appendChild(mSl);
+
+    simCard.appendChild(el_('div','lbl','Place / remove temporary or permanent Yasargil clips'));
+    const cp=el_('div','orpills');
+    const pk=el_('button','orpill'+(SIM.pickMode==='cowClip'?' on':''),SIM.pickMode==='cowClip'?'Clicking 3D Vessels…':'Click 3D Vessel');
+    pk.onclick=()=>{SIM.pickMode=(SIM.pickMode==='cowClip'?null:'cowClip');SIM.pickPrompt='Toggle Yasargil Clip';simRender();};cp.appendChild(pk);
+    [['l_ica','L-ICA'],['r_ica','R-ICA'],['ba','Basilar'],['r_a1','R-A1'],['l_a1','L-A1'],['acoma','AComA'],['l_pcoma','L-PComA'],['r_m1','R-M1'],['r_acha','R-AChA'],['l_heubner','L-Heubner'],['r_lat_lsa','R-Lat.LSA']].forEach(c=>{
+      const b=el_('button','orpill'+(SIM.clips[c[0]]?' ala on':''),c[1]);
+      b.onclick=()=>{SIM.clips[c[0]]=!SIM.clips[c[0]];simSolveCow();simRender();};cp.appendChild(b);});
+    const clr=el_('button','orpill','Remove All Clips');clr.onclick=()=>{SIM.clips={};simSolveCow();simRender();};cp.appendChild(clr);
+    simCard.appendChild(cp);
+
+    const fBox=el_('div','orbox');simCard.appendChild(fBox);
+    const renderFlowBox=()=>{
+      const R=simSolveCow();if(!R)return;
+      const fa=R.flows.acoma||0,flp=R.flows.l_pcoma||0,frp=R.flows.r_pcoma||0;
+      const worst=R.beds.slice().sort((a,b)=>a.cbf-b.cbf).slice(0,4);
+      fBox.innerHTML='<b>Collaterals:</b> AComA '+Math.abs(fa).toFixed(0)+' mL/min '+(Math.abs(fa)<1?'(balanced)':(fa>0?'(R→L)':'(L→R)'))+
+        ' · L-PComA '+Math.abs(flp).toFixed(0)+' '+(flp>=0?'(ICA→PCA)':'(BA→ICA)')+' · R-PComA '+Math.abs(frp).toFixed(0)+' mL/min'+
+        '<br><b>Lowest CBF territories:</b><br>'+worst.map(b=>'<span class="orstat '+b.st+'">'+b.cbf.toFixed(0)+' mL/100g/m</span>'+b.name).join('<br>')+
+        '<br><span style="color:var(--muted);font-size:11.5px">'+R.variant.note+'</span>';
+    };
+    mSl.oninput=()=>{SIM.mapMmHg=+mSl.value;mLbl.textContent='Systemic Mean Arterial Pressure (MAP): '+SIM.mapMmHg+' mmHg';renderFlowBox();};
+    renderFlowBox();
+
+    const bsLbl=el_('div','lbl','3D Gravity Brain Shift vs Pre-Op Nav: '+SIM.shiftMm.toFixed(1)+' mm');simCard.appendChild(bsLbl);
+    const bsSl=document.createElement('input');bsSl.type='range';bsSl.min='0';bsSl.max='15';bsSl.step='0.5';bsSl.value=String(SIM.shiftMm);bsSl.style.width='100%';
+    bsSl.oninput=()=>{simApplyShift(+bsSl.value);bsLbl.textContent='3D Gravity Brain Shift vs Pre-Op Nav: '+SIM.shiftMm.toFixed(1)+' mm';};
+    simCard.appendChild(bsSl);
+    const iusB=el_('button','orpill on','Open Live B-Mode iUS Fan');iusB.style.marginTop='6px';iusB.onclick=()=>secSetMode('ius');simCard.appendChild(iusB);
+  }
+  simCard.classList.add('show');
+}
+if(simBtn)simBtn.onclick=()=>simToggle();
+
+/* --- Shareable Teaching-Round Permalinks (#state=...) --- */
+function simEncodeState(){
+  const sp=specimens[activeSpecimen]||{};
+  const st={
+    s:sp.overlay?'overlay':(sp.url||'embedded'),
+    t:[+target.x.toFixed(3),+target.y.toFixed(3),+target.z.toFixed(3)],
+    o:[+orbit.theta.toFixed(3),+orbit.phi.toFixed(3),+orbit.r.toFixed(3)]
+  };
+  if(sp.overlay)st.ov=Object.keys(overlayVis).filter(k=>overlayVis[k]);
+  if(SIM.posKey!=='upright')st.pos=SIM.posKey;
+  if(SIM.shiftMm>0)st.sh=SIM.shiftMm;
+  if(hiddenMeshes.size){const p=[];hiddenMeshes.forEach(m=>{if(m.userData&&m.userData.name)p.push(m.userData.name);});st.p=p.slice(0,40);}
+  if(isolate)st.iso=1;
+  if(xrayMode)st.xr=1;
+  if(othersOpacity<0.99)st.op=Math.round(othersOpacity*100);
+  if(selected&&selected.userData&&selected.userData.name)st.sel=selected.userData.name;
+  if(clipOn)st.cl=[curAxis,+clipSlider.value];
+  if(SEC.on)st.sec={m:SEC.mode,r:SEC.mriRas};
+  if(MEAS.on&&MEAS.pts.length===2)st.ms=MEAS.pts.map(pt=>[+pt.p.x.toFixed(3),+pt.p.y.toFixed(3),+pt.p.z.toFixed(3),pt.name]);
+  if(SIM.on)st.sim=SIM.tab;
+  const js=JSON.stringify(st),b64=btoa(unescape(encodeURIComponent(js))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+  return b64;
+}
+function simCopyShare(){
+  try{
+    const tok=simEncodeState(),url=location.origin+location.pathname+'#state='+tok;
+    history.replaceState(null,'','#state='+tok);
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(()=>toast('Copied shareable 3D teaching scene link to clipboard.')).catch(()=>toast('Scene URL updated in address bar — copy it to share.'));}
+    else toast('Scene URL updated in address bar — copy it to share.');
+  }catch(e){toast('Could not encode scene link.');}
+}
+function simRestoreLoadedState(st){
+  if(overlayMode&&Array.isArray(st.ov)&&specimens[activeSpecimen]){
+    const sp=specimens[activeSpecimen];sp.layers.forEach(L=>{overlayVis[L.label]=st.ov.indexOf(L.label)>=0;});buildOverlayUI(sp);
+  }
+  if(st.pos)simSetPos(st.pos,true);
+  if(Array.isArray(st.p)){hiddenMeshes.clear();const set=new Set(st.p);selectable.forEach(m=>{if(set.has(m.userData.name))hiddenMeshes.add(m);});syncPeelBar();}
+  isolate=!!st.iso;isoBtn.classList.toggle('on',isolate);
+  xrayMode=!!st.xr;if(xrayBtn)xrayBtn.classList.toggle('on',xrayMode);
+  if(st.op!=null){othersOpacity=st.op/100;document.getElementById('opacity').value=String(st.op);}
+  if(st.sel){const m=selectable.find(x=>x.userData.name===st.sel);if(m)select(m);}
+  if(Array.isArray(st.cl)){if(!clipOn||curAxis!==st.cl[0])setAxis(st.cl[0]);clipSlider.value=String(st.cl[1]);updateClip();}
+  if(st.sh)simApplyShift(+st.sh);
+  if(st.sec){if(Array.isArray(st.sec.r))SEC.mriRas=st.sec.r;secSetMode(st.sec.m||'cnt');}
+  if(Array.isArray(st.ms)&&st.ms.length===2){measToggle(true);st.ms.forEach(pt=>measAddPoint({point:new THREE.Vector3(pt[0],pt[1],pt[2]),object:{userData:{name:pt[3]}}}));}
+  if(Array.isArray(st.t)&&st.t.length===3)target.set(st.t[0],st.t[1],st.t[2]);
+  if(Array.isArray(st.o)&&st.o.length===3){orbit.theta=st.o[0];orbit.phi=st.o[1];orbit.r=st.o[2];}
+  if(st.sim){SIM.tab=st.sim;simToggle(true);}
+  applyOpacity();
+}
+function simApplyShare(hash){
+  const m=/[?&#]state=([A-Za-z0-9_-]+)/.exec(hash||'');if(!m)return false;
+  try{
+    let b64=m[1].replace(/-/g,'+').replace(/_/g,'/');while(b64.length%4)b64+='=';
+    const st=JSON.parse(decodeURIComponent(escape(atob(b64))));
+    const si=st.s==='overlay'?specimens.findIndex(s=>s.overlay):(st.s==='embedded'?0:specimens.findIndex(s=>s.url===st.s));
+    if(si<0)return false;
+    if(si===activeSpecimen&&modelRoot){simRestoreLoadedState(st);return true;}
+    SIM._sharePending=st;loadSpecimen(si);return true;
+  }catch(e){return false;}
+}
+if(document.getElementById('shareBtn'))document.getElementById('shareBtn').onclick=simCopyShare;
+
 /* init: auto-load synced models, else placeholders */
 specimens=EMBEDDED_MODELS.map(m=>({label:m.label,title:m.label,sub:'Quick overview',group:'Anatomy',_embedded:true,buf:b64ToBuf(m.b64),theta:-0.6,frame:{R:[-1,0,0],A:[0,0,1]}}));
 buildSpecimenList();
@@ -1708,6 +2798,7 @@ else buildPlaceholders();
     FIG.rules=(jf.rules||[]).map(r=>{try{return[new RegExp(r[0]),r[1]];}catch(e){return null;}}).filter(Boolean);if(selected)showReadoutFigs(selected);if(AP.active)apRender();}}catch(e){}}}
   if(j.rhoton){const _rf=safeJson(j.rhoton);if(_rf)rhLoad(_rf);}
   if(j.approaches){const _af=safeJson(j.approaches);if(_af){try{const ra=await fetch(_af,{cache:'no-store'});if(ra.ok){const ja=await ra.json();AP.all=Array.isArray(ja.approaches)?ja.approaches:[];AP.res=Array.isArray(ja.resources)?ja.resources:[];if(selected)showReadoutGuides(selected);}}catch(e){}}}
+  if(j.sim){const _sf=safeJson(j.sim);if(_sf){try{const rs=await fetch(_sf,{cache:'no-store'});if(rs.ok){SIM.data=await rs.json();if(SIM.on){simSyncTabScene();simRender();}if(SEC.on&&SEC.mode==='mri')secDraw();}}catch(e){}}}
   if(j.overlay&&!specimens.some(s=>s.overlay))specimens.push({label:j.overlay.label||'MNI overlay',title:(typeof j.overlay.title==='string'?j.overlay.title:null),sub:(typeof j.overlay.sub==='string'?j.overlay.sub:''),group:(typeof j.overlay.group==='string'?j.overlay.group:'Anatomy'),overlay:true,layers:j.overlay.layers||[],theta:(typeof j.overlay.theta==='number'?j.overlay.theta:null)});
   buildSpecimenList();apDeepLink();}catch(e){}})();
 renderer.setAnimationLoop(animate);
@@ -1798,8 +2889,10 @@ renderer.setAnimationLoop(animate);
   body.m .readout.peek>*:not(.rohead):not(.name):not(.mrobar):not(.mromore):not(.rodepth){display:none!important}
   body.m .readout:not(.peek) .mromore{display:none}
   body.m .readout .eyebrow,body.m .readout .name{cursor:pointer}
-  body.m #quizcard,body.m #orcard{z-index:23!important}
-  body.m #orcard{top:auto!important;left:0!important;right:0!important;width:auto!important;bottom:var(--tabh)!important;max-height:66vh!important;border-radius:16px 16px 0 0;border-bottom:0;padding:12px 16px 16px;overscroll-behavior:contain}
+  body.m #quizcard,body.m #orcard,body.m #simcard{z-index:23!important}
+  body.m #orcard,body.m #simcard{top:auto!important;left:0!important;right:0!important;width:auto!important;bottom:var(--tabh)!important;max-height:66vh!important;border-radius:16px 16px 0 0;border-bottom:0;padding:12px 16px 16px;overscroll-behavior:contain}
+  body.m .endohud{right:8px!important;top:calc(var(--toph) + 6px)!important;bottom:auto!important;width:168px!important;padding:5px 6px!important;z-index:22}
+  body.m .endoring{width:152px!important;height:152px!important}
   body.m .hudbl{left:8px!important;top:calc(var(--toph) + 24px)!important;bottom:auto!important;z-index:18;display:flex!important}
   body.m #orientCv{width:56px;height:56px}
   body.m .scalebar{display:none!important}
@@ -1837,7 +2930,7 @@ renderer.setAnimationLoop(animate);
     .mtabs button{flex-direction:row;gap:6px;font-size:11px}.mtabs button svg{width:18px;height:18px}
     .msheet{left:auto;right:0;top:0;bottom:var(--tabh);width:min(400px,52vw);max-height:none;border-radius:16px 0 0 0;border-left:1px solid var(--edge-2);transform:translateX(105%)}
     .msheet.on{transform:none}
-    body.m .readout,body.m .apcard,body.m #orcard{left:auto!important;width:min(380px,48vw)!important;top:var(--toph)!important;max-height:none!important;border-radius:14px 0 0 0;border-left:1px solid var(--edge-2)}
+    body.m .readout,body.m .apcard,body.m #orcard,body.m #simcard{left:auto!important;width:min(380px,48vw)!important;top:var(--toph)!important;max-height:none!important;border-radius:14px 0 0 0;border-left:1px solid var(--edge-2)}
     body.m .readout.peek{top:auto!important}
   }
 </style>
@@ -1860,6 +2953,7 @@ renderer.setAnimationLoop(animate);
   <div class="mbody"><div class="msearch"><input id="mQ" type="search" placeholder="Search structures, e.g. caudate, CN VII, C5" autocomplete="off" aria-label="Search structures"/></div><div id="mFindList"></div></div></section>
 <section class="msheet" id="sh-tools" role="dialog" aria-label="View tools"><div class="mgrab"></div><header><h2>View tools</h2><button class="mx">Done</button></header>
   <div class="mbody" id="mToolsBody"><div class="mlinks">
+    <button id="mShare">Copy shareable 3D scene link<small>Share exact specimen, camera, section, calipers &amp; OR pose</small></button>
     <button id="mFeedback" hidden>Send feedback<small>A 5-minute questionnaire: what works and what is missing</small></button>
     <button id="mCredits">Credits &amp; licence<small>Data sources, licences and the educational-use disclaimer</small></button>
     <a href="atlas.html" id="mDesk">Desktop version<small>Full layout with the side panel; first load ~9 MB</small></a>
@@ -1917,7 +3011,8 @@ if($('peelBar'))$('mLayersBody').appendChild($('peelBar'));
 $('mLayersBody').appendChild($('layers'));
 const ln=document.createElement('p');ln.className='mnote';ln.id='mLayerNote';$('mLayersBody').appendChild(ln);
 const dock=document.querySelector('.dock');$('mToolsBody').insertBefore(dock,$('mToolsBody').firstChild);
-['quizBtn','orBtn','lblBtn','stereoBtn','vrBtn','rhBtn','secBtn','xrayBtn','measBtn'].forEach(id=>{const b=$(id);if(b)b.addEventListener('click',()=>setTimeout(closeSheet,120));});
+['quizBtn','orBtn','simBtn','lblBtn','stereoBtn','vrBtn','rhBtn','secBtn','xrayBtn','measBtn'].forEach(id=>{const b=$(id);if(b)b.addEventListener('click',()=>setTimeout(closeSheet,120));});
+if($('mShare'))$('mShare').onclick=()=>{closeSheet();if(typeof simCopyShare==='function')simCopyShare();};
 dock.querySelectorAll('.cap').forEach(c=>{c.textContent={Others:'Fade other structures',Light:'Brightness',Section:'Cross-section (tap again to turn off)'}[c.textContent]||c.textContent;});
 
 /* ---------- specimens ---------- */
@@ -1996,7 +3091,7 @@ function roToggle(){readout.classList.toggle('peek');readout.scrollTop=0;}
   bar.addEventListener('touchend',e=>{if(y0==null)return;const dy=e.changedTouches[0].clientY-y0;y0=null;
     if(dy<-30)readout.classList.remove('peek');else if(dy>40){if(readout.classList.contains('peek'))select(null);else readout.classList.add('peek');}},{passive:true});})();
 const _select=select;
-select=function(m){_select(m);if(QZ.on||(typeof OR!=='undefined'&&OR.on&&OR.tab==='pins'&&OR.pinMode)){readout.classList.remove('show');}else if(m){readout.classList.add('peek');readout.scrollTop=0;closeSheet();}isoQ.classList.toggle('on',isolate);mSync();};
+select=function(m){_select(m);if(QZ.on||(typeof OR!=='undefined'&&OR.on&&OR.tab==='pins'&&OR.pinMode)||(typeof SIM!=='undefined'&&SIM.on&&SIM.pickMode)){readout.classList.remove('show');}else if(m){readout.classList.add('peek');readout.scrollTop=0;closeSheet();}isoQ.classList.toggle('on',isolate);mSync();};
 isoBtn.addEventListener('click',()=>isoQ.classList.toggle('on',isolate));
 
 /* ---------- approach card ---------- */
@@ -2031,7 +3126,7 @@ function rscale(){const a=innerWidth/innerHeight;window.AP_RSCALE=landscape()?1:
 rscale();addEventListener('resize',rscale);
 const _apView=apView;apView=function(){rscale();const a=apCur();if(a&&a.fitWide&&!landscape())window.AP_RSCALE*=1.5;return _apView();};
 /* the card ducks while a structure's notes are open */
-function mSync(){const ro=readout.classList.contains('show')||(typeof orCard!=='undefined'&&orCard.classList.contains('show'));apCard.classList.toggle('ducked',!!(ro&&AP.active));
+function mSync(){const ro=readout.classList.contains('show')||(typeof orCard!=='undefined'&&orCard.classList.contains('show'))||(typeof simCard!=='undefined'&&simCard.classList.contains('show'));apCard.classList.toggle('ducked',!!(ro&&AP.active));
   empty.classList.toggle('off',!!(modelRoot&&selectable.length)||activeSpecimen>=0);
   tabs.querySelector('[data-sheet=layers]').disabled=!selectable.length;tabs.querySelector('[data-sheet=find]').disabled=!selectable.length;
   const ov=specimens[activeSpecimen]&&specimens[activeSpecimen].overlay;$('mLayerNote').textContent=ov?'Overlay layers download the first time you switch them on (size shown). Arterial territories, HCP-MMP and Jülich replace each other.':'Tap a system to hide or show it.';}
@@ -2051,8 +3146,8 @@ async function loadLayer(sp,L,row){const f=safeFile(L.file);if(!f)return;const s
 $('layers').addEventListener('click',e=>{const sp=specimens[activeSpecimen];if(!sp||!sp.overlay)return;const row=e.target.closest('.layer');if(!row)return;
   const i=[].indexOf.call($('layers').children,row),L=sp.layers[i];if(L&&L.file&&!layerLoaded(L))loadLayer(sp,L,row);},true);
 const _buildOverlayUI=buildOverlayUI;
-buildOverlayUI=function(sp){_buildOverlayUI(sp);[].forEach.call($('layers').children,(row,i)=>{const L=sp.layers[i];if(L&&L.file&&!layerLoaded(L)&&SIZES[L.file]){
-  const c=document.createElement('span');c.className='ct';c.textContent=mb(SIZES[L.file]);row.appendChild(c);}});mSync();};
+buildOverlayUI=function(sp){_buildOverlayUI(sp);[].forEach.call($('layers').children,(row,i)=>{const L=sp.layers[i];if(L&&L.file&&!layerLoaded(L)){if(overlayVis[L.label])loadLayer(sp,L,row);else if(SIZES[L.file]){
+  const c=document.createElement('span');c.className='ct';c.textContent=mb(SIZES[L.file]);row.appendChild(c);}}});mSync();};
 
 /* ---------- touch: two-finger pan, and no accidental taps after a pinch ---------- */
 let pm=null;

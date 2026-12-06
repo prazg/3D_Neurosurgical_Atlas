@@ -46,7 +46,9 @@ anatomy notes, operative approaches and pitfalls, and pointers to standard refer
   territories), **55 subcortical, brainstem & deep cerebellar nuclei** (CIT168 700 µm + Harvard AAN v2.0 +
   Levinson–Bari NTS + SUIT deep cerebellar nuclei), **SUIT cerebellar lobules I–X**, arterial
   territories, HCP-MMP parcellation, Jülich cytoarchitecture, schematic ventricular
-  entry points (Kocher, Keen, Frazier, Dandy), and schematic **DBS & stereotactic targets**
+  entry points (Kocher, Keen, Frazier, Dandy), **24 empirical Awake DES functional mapping hubs**
+  (Sarubbo et al. 2020, `PMC6921148`, CC BY 4.0), **12 brainstem safe-entry & no-touch hazard markers**
+  (Cavalcanti / Yagmurlu), and schematic **DBS & stereotactic targets**
   (AC, PC, AC–PC intercommissural line, and bilateral STN, GPi, Vim, ANT, CM-Pf, NAcc),
   each independently toggleable.
 
@@ -67,7 +69,9 @@ anatomy notes, operative approaches and pitfalls, and pointers to standard refer
 - *X-Ray mode (`X`)*: renders cortex, bone and soft tissue translucent so vascular trees, CSF ventricles, tracts and lesions stand out in 3D space.
 - *3D Surgical Caliper (`Measure` / `M`)*: point-to-point 3D distance (`mm`) with stereotactic `ΔR/L`, `ΔA/P`, `ΔS/I` offsets (approximate atlas scale — educational only), plus a live zoom-aware `mm` scale bar and clickable 3D **Anatomical Orientation Compass** (`R / L / A / P / S / I`).
 - *Tumour OR Studio (`Tumour OR` / `O`)*: interactive 4-tab neuro-oncological craniotomy companion paired directly with the 3D scene — (1) Taylor–Haughton Nasion–Inion Rolandic arc calculator + MRI central-sulcus sign explorer, (2) interactive 3D Mayfield 3-pin skull clamp placement checker (evaluating frontal sinus, thin squamous temporal bone, mastoid/sinus, SSS, vertex slip, flap collision, and cross-cranial opposition directly on 3D skull specimens) + registration sequence drill, (3) 6-tract white-matter 3D explorer + live DTI FA threshold sensitivity slider & QA checklist, and (4) live 3D `White Light` ↔ `Blue-Violet 405 nm (5-ALA)` fluorescence simulator, tumour margin guide, and intraoperative haemostasis matrix.
-- *Instant search (`/`)*, *Labels* (`L`), *Quiz* (Find-it and Name-it self-test with side-aware feedback), cross-linked *Related guides in this atlas* chips and one-click *Open-access reference search* links (`Radiopaedia` + `PubMed Central`) on structure cards, PNG *Snapshot* export, *3D* red-cyan anaglyph stereo, and *VR* on WebXR headsets.
+- *Sim Lab (`Sim Lab` / `S`)*: 5-tab interactive operative & functional simulation suite — (1) **OR Scope**: 7 surgical table head-position transforms (`Pterional`, `Temporal`, `Park-Bench`, `Prone Concord`, `Interhemispheric`, `Endonasal`) rotating the 3D specimen and orientation compass, plus a live 60 FPS circular **Virtual Neuroendoscope** (`0°`, `30°`, `45°` QEVO optics, `0–360°` rotary collar, corridor depth slider, and custom 2-click `Entry → Target`); (2) **Trajectory**: cranial EVD/biopsy/DBS multi-ray clearance engine (`mm` distance to veins, arteries, sulcal banks & eloquent tracts) and CT-derived `T7–L5` **Spine Pedicle Screw** simulator with Gertzbein–Robbins breach grading; (3) **Brainstem SEZ**: 11 clickable 3D brainstem safe entry zones + no-touch Facial Colliculus hazard; (4) **Awake DES**: interactive 3D bipolar stimulation probe (`1–8 mA`) querying **1,820 empirical MNI stimulation sites** (Sarubbo et al. 2020, `PMC6921148`) paired with a live animated IONM oscilloscope (MEP, SSEP N20/P20 phase reversal, CN VII EMG); and (5) **CoW & Shift**: physics-based Hagen–Poiseuille Circle of Willis collateral & Yasargil clip solver across 5 anatomical variants + `0–15 mm` 3D gravity **Brain Shift** deformation with static pre-op navigation ghost contours.
+- *Tri-Planar MRI & B-Mode iUS (`2` key)*: `#secPanel` switches seamlessly between **2D** anatomical mesh contours, synchronized **Tri-MRI** (`Axial + Coronal + Sagittal` skull-stripped `0.63 mm` CEREBRUM-7T & `1 mm` ICBM152 T1w mosaics with bidirectional 2D↔3D stereotactic crosshair sync), and sector-fan **B-Mode Intraoperative Ultrasound (`iUS`)**.
+- *Instant search (`/`)*, *Labels* (`L`), *Quiz / Clinical Viva / Dissect* (`Q` — *Find*, *Name*, 28 reverse neurological lesion-localization *Clinical Viva* vignettes, and 8 stepwise *Dissect* exposure challenges with PGY-tiered `localStorage` spaced repetition), *Share* (`U` — zero-backend `#state=` scene permalinks), cross-linked *Related guides in this atlas* chips and one-click *Open-access reference search* links (`Radiopaedia` + `PubMed Central`) on structure cards, PNG *Snapshot* export, *3D* red-cyan anaglyph stereo, and *VR* on WebXR headsets.
 - Approach cards cite verified open-access primary literature (`StatPearls` / `PMC` / `Nature Communications`), include *Watch and learn* links across 17 curated free surgical and neuroimaging portals (`Neurosurgical Atlas`, `Rhoton`, `AO Surgery Reference`, `BraDiPho`, `Lead-DBS`, `EBRAINS Siibra`, `Radiopaedia`, etc.), and support `←` / `→` arrow-key stepping and `#specimen=<file>` / `#approach=<id>&step=<n>` deep links.
 
 **Fibre dissection walkthroughs (BraDiPho — Left & Right Hemispheres)**
@@ -229,6 +233,12 @@ To convert a 0.63 mm CEREBRUM-7T segmentation NIfTI + manual ROI derivatives int
 python build_cerebrum7t_glb.py --seg sub-025_ses-003_CEREBRUM7T.nii.gz --rois derivatives/sub-025 --out cerebrum7t_glasgow.glb
 ```
 
+To rebuild the skull-stripped WebP MRI mosaics (`img/mri/mni152_t1.webp`, `img/mri/cerebrum7t_t1.webp`) and `sim_data.json`:
+
+```bash
+python build_sim_assets.py --scratch /path/to/open_downloads
+```
+
 `brain_cervical_spine.glb` is a hosted copy of the embedded core model, for the mobile page.
 
 ## Data sources & licences
@@ -261,7 +271,10 @@ python build_cerebrum7t_glb.py --seg sub-025_ses-003_CEREBRUM7T.nii.gz --rois de
 | Intracranial saccular aneurysms (`case_aneurysms.glb`, 5 phenotypes) | RSNA Intracranial Aneurysm 26-Class Segmentation (derived lumen contours only) | Open Research / Educational |
 | Meningioma (`case_library_meningioma.glb`, 9 cases) & Paediatric tumours (`case_peds_tumours.glb`, 5 cases) | ASNR-MICCAI BraTS Pre-op Meningioma (LaBella et al., *Sci Data* 2024) & BraTS-PEDs (Kazerooni et al.) | CC BY 4.0 |
 | Brain metastases & SRS response (`case_brain_mets.glb`, longitudinal) | PROTEAS Brain Metastases Dataset — Zenodo doi:10.5281/zenodo.17253793 | CC BY 4.0 |
-| 7T MRI brain & manual eloquent ROIs (`cerebrum7t_glasgow.glb`, 0.63 mm MP2RAGE) | CEREBRUM-7T — Svanera et al., *Hum Brain Mapp* 2021 (`doi:10.1002/hbm.25636`); OpenNeuro `ds003642` v1.1.0 (`doi:10.18112/openneuro.ds003642.v1.1.0`, QEUH Glasgow / EU HBP) | CC0 1.0 |
+| 7T MRI brain & manual eloquent ROIs (`cerebrum7t_glasgow.glb` & `img/mri/cerebrum7t_t1.webp`, 0.63 mm MP2RAGE) | CEREBRUM-7T — Svanera et al., *Hum Brain Mapp* 2021 (`doi:10.1002/hbm.25636`); OpenNeuro `ds003642` v1.1.0 (`doi:10.18112/openneuro.ds003642.v1.1.0`, QEUH Glasgow / EU HBP, strictly skull-stripped) | CC0 1.0 |
+| Awake Direct Electrical Stimulation atlas (`sim_data.json` & MNI hubs, 1,820 sites) | Sarubbo, Tate, De Benedictis, Duffau et al., *NeuroImage* 2020 (`doi:10.1016/j.neuroimage.2019.116237`) & *Data in Brief* 2020 (`PMC6921148`, `doi:10.1016/j.dib.2019.104892`) | CC BY 4.0 |
+| Skull-stripped MNI152 T1w tri-planar mosaic (`img/mri/mni152_t1.webp`) | ICBM 152 Nonlinear Asymmetric 2009c 1 mm via TemplateFlow (Fonov et al., *NeuroImage* 2011; Ciric et al., *Nat Methods* 2022) | MNI Open Licence |
+| Hemodynamic, brainstem SEZ & brain-shift educational models (`sim_data.json`) | Adapted from Alastruey et al., *J Biomech* 2007 (CoW 1D/0D parameters); Cavalcanti et al., *J Neurosurg* 2016 & Yagmurlu et al. (brainstem SEZs); Xiao et al., *Med Phys* 2017 (RESECT) & Juvekar et al., *Sci Data* 2024 (ReMIND, CC BY 4.0) | Educational / CC BY 4.0 |
 
 Several datasets are **CC BY-SA**, so derived model files and this page inherit
 share-alike obligations: keep the attribution visible and redistribute under compatible
