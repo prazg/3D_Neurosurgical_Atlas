@@ -167,6 +167,32 @@
     font-size:13.5px;color:var(--muted);margin:4px 0 0;max-width:68ch;line-height:1.5;
   }
 
+  /* 5 Interactive Workspace Launch Cards */
+  .ws-grid{
+    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px;margin-top:16px;
+  }
+  .ws-card{
+    display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;
+    background:var(--panel);border:1px solid var(--edge);border-radius:12px;
+    padding:15px 16px;position:relative;color:inherit;
+    transition:border-color .16s ease, background-color .16s ease, transform .16s ease;
+  }
+  .ws-card:hover{
+    border-color:var(--accent);background:var(--panel-hover);transform:translateY(-2px);
+  }
+  .ws-k{
+    display:inline-block;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--cool);background:var(--cool-soft);border:1px solid var(--cool-edge);
+    border-radius:5px;padding:2px 6px;margin-bottom:8px;width:fit-content;
+  }
+  .ws-card h2{
+    font-size:14.5px;font-weight:650;color:var(--ink);margin:0 0 6px;letter-spacing:-.01em;
+  }
+  .ws-card p{margin:0;font-size:12.6px;line-height:1.5;color:var(--muted)}
+  .ws-go{
+    margin-top:12px;font-family:var(--mono);font-size:11px;font-weight:600;color:var(--accent);
+  }
+
   /* 4 Capability Pillars */
   .grid{
     display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px;
@@ -431,14 +457,17 @@
     color:#ffd7d1;font-size:13.5px;
   }
 
+  @media (max-width:1080px){
+    .ws-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  }
   @media (max-width:960px){
-    .stats-strip,.grid,.guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .stats-strip,.grid,.guide-grid,.ws-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
   @media (max-width:640px){
     .wrap{padding:24px 14px 48px}
     .hero{padding:22px 18px 20px;border-radius:14px}
     .explorer{padding:18px 15px;border-radius:13px}
-    .stats-strip,.grid,.guide-grid,.exp-grid{grid-template-columns:1fr}
+    .stats-strip,.grid,.guide-grid,.exp-grid,.ws-grid{grid-template-columns:1fr}
     .ctas .cta,.ctas .cta2{width:100%;justify-content:center}
     .tabs{
       flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;
@@ -645,60 +674,85 @@
       <div class="ctas">
         <a class="cta" id="ctaMain" href="atlas.html">Open Desktop Atlas &#8594;</a>
         <a class="cta2" id="ctaAlt" href="mobile.html">Mobile Edition</a>
-        <a class="cta2 cta-cool" id="ctaOverlay" href="atlas.html#specimen=overlay">MNI152 Overlay (14 Layers)</a>
-        <a class="cta2" href="atlas.html#sim=scope">Launch Sim Lab &#8594;</a>
-        <a class="cta2" href="#explorer">Browse 83 Walkthroughs &#8595;</a>
+        <a class="cta2 cta-cool" href="atlas.html#specimen=focus_subcortex.glb">FOCUS 100 µm Subcortex</a>
+        <a class="cta2 cta-cool" id="ctaOverlay" href="atlas.html#specimen=overlay">MNI152 Overlay (16 Layers)</a>
+        <a class="cta2" href="atlas.html#ws=exam">FRCS / Board Exam Mock &#8594;</a>
+        <a class="cta2" href="#explorer">Explore Modules &#8595;</a>
       </div>
-      <p class="note" id="ctaNote">Desktop embeds core craniospinal model (~9 MB) · 30 GLB cohorts stream on demand · Zero patient data upload</p>
+      <p class="note" id="ctaNote">Desktop embeds core craniospinal model (~9 MB) · 33 GLB cohorts stream on demand · Zero patient data upload</p>
 
       <div class="stats-strip" aria-label="Atlas scope summary">
         <div class="stat">
-          <div class="stat-val">30 <span>3D GLBs</span></div>
-          <div class="stat-lbl">2,054 named &amp; classified meshes with 450 surgical lookup notes</div>
+          <div class="stat-val">33 <span>3D GLBs</span></div>
+          <div class="stat-lbl">2,688 named &amp; classified meshes with 613 surgical lookup notes</div>
         </div>
         <div class="stat">
-          <div class="stat-val">83 <span>Walkthroughs</span></div>
-          <div class="stat-lbl">37 operative approaches, 23 syndromes, 21 pathways &amp; 2 Klingler dissections</div>
+          <div class="stat-val">87 <span>Walkthroughs</span></div>
+          <div class="stat-lbl">37 operative approaches, 23 syndromes, 25 pathways &amp; 2 Klingler dissections</div>
         </div>
         <div class="stat">
-          <div class="stat-val">14 <span>MNI Layers</span></div>
-          <div class="stat-lbl">HCP-1065 tracts, VENAT 7T veins, CIT168/AAN/SUIT, Awake DES hubs, SEZs &amp; DBS</div>
+          <div class="stat-val">16 <span>MNI Layers</span></div>
+          <div class="stat-lbl">FOCUS 100 µm nuclei &amp; pathways, HCP-1065, VENAT 7T veins, CIT168/AAN/SUIT &amp; Awake DES</div>
         </div>
         <div class="stat">
-          <div class="stat-val">102 <span>Rhoton Plates</span></div>
-          <div class="stat-lbl">1,171 vector-outlined cadaveric dissections + 56 Servier surgical figures</div>
+          <div class="stat-val">FRCS / <span>Board Mock</span></div>
+          <div class="stat-lbl">102 Rhoton stereo plates, 36 Viva, 11 Dissect OSCE &amp; timed mixed exam blocks</div>
         </div>
       </div>
     </section>
 
-    <div class="grid" aria-label="Core atlas capabilities">
-      <div class="card">
-        <h2>Anatomy &amp; 7T Brain</h2>
-        <p>Craniospinal specimen, 0.63 mm CEREBRUM-7T MRI &amp; manual eloquent ROIs, 327-structure SPL brain, 20-bone skull sutures &amp; 17 keypoints, 125 µm OpenEar temporal bone, TopCoW Circle of Willis, and PAM50 spinal cord.</p>
-      </div>
-      <div class="card">
-        <h2>MNI Overlay &amp; Caliper</h2>
-        <p>Co-registered HCP-1065 87 bundles, VENAT 7T cerebral veins, 55 CIT168/AAN/SUIT deep nuclei &amp; cerebellar lobules, arterial territories, consensus AC–PC/DBS targets, and 3D mm surgical caliper.</p>
-      </div>
-      <div class="card">
-        <h2>83 Guided Walkthroughs</h2>
-        <p>37 cranial (including frontal, temporal &amp; parietal tumour flaps), endoscopic skull-base, ventricular/DBS &amp; spinal approaches, 23 syndromes, 21 functional &amp; resection pathways, plus BraDiPho dissections.</p>
-      </div>
-      <div class="card">
-        <h2>Tumour OR &amp; Sim Lab</h2>
-        <p>5-tab Sim Lab (OR head positions, 0°/30°/45° endoscope, EVD/DBS &amp; CT pedicle trajectories, 11 Brainstem SEZs, 1,820-site Awake DES + IONM, CoW collateral solver &amp; brain shift) plus Tumour OR, Tri-MRI, iUS &amp; Viva.</p>
-      </div>
+    <div class="ws-grid" aria-label="5 Interactive Atlas Workspaces">
+      <a class="ws-card" data-ws-hash="#ws=anatomy" href="atlas.html#ws=anatomy">
+        <div>
+          <span class="ws-k">Workspace 1 · Alt+1</span>
+          <h2>Surgical Anatomy &amp; 7T</h2>
+          <p>Craniospinal core, 0.63 mm CEREBRUM-7T, &amp; FOCUS 100 µm Subcortex (317 deep nuclei &amp; micro-tracts + 11 functional zone presets).</p>
+        </div>
+        <div class="ws-go">Launch Workspace &#8594;</div>
+      </a>
+      <a class="ws-card" data-ws-hash="#ws=approaches" href="atlas.html#ws=approaches">
+        <div>
+          <span class="ws-k">Workspace 2 · Alt+2</span>
+          <h2>Approaches &amp; Tracts</h2>
+          <p>87 step-by-step cranial, endoscopic, skull-base &amp; spinal corridors, DBS micro-circuits, and Klingler white-matter dissections.</p>
+        </div>
+        <div class="ws-go">Launch Workspace &#8594;</div>
+      </a>
+      <a class="ws-card" data-ws-hash="#ws=pathology" href="atlas.html#ws=pathology">
+        <div>
+          <span class="ws-k">Workspace 3 · Alt+3</span>
+          <h2>Pathology &amp; Tumour OR</h2>
+          <p>9 neuro-oncological &amp; vascular 3D cohorts, 23 lesion syndromes, Taylor–Haughton arc, 3D Mayfield pins, DTI &amp; 5-ALA mode.</p>
+        </div>
+        <div class="ws-go">Launch Workspace &#8594;</div>
+      </a>
+      <a class="ws-card" data-ws-hash="#ws=sim" href="atlas.html#ws=sim">
+        <div>
+          <span class="ws-k">Workspace 4 · Alt+4</span>
+          <h2>Simulation Lab</h2>
+          <p>0°/30°/45° endoscope, 9 EVD/DBS passes (STN/GPi/VIM), pedicle screws, Brainstem SEZs, 1,820-site Awake DES, CoW flow &amp; 0.1 mm 7T Tri-MRI.</p>
+        </div>
+        <div class="ws-go">Launch Workspace &#8594;</div>
+      </a>
+      <a class="ws-card" data-ws-hash="#ws=exam" href="atlas.html#ws=exam">
+        <div>
+          <span class="ws-k">Workspace 5 · Alt+5</span>
+          <h2>Exam Mock Center</h2>
+          <p>Timed FRCS / Board exam blocks (10/20/30 Qs), 3D Find/Name, Clinical &amp; Subcortex/DBS Viva, Dissect OSCE &amp; Rhoton Cadaveric Spotter.</p>
+        </div>
+        <div class="ws-go">Launch Workspace &#8594;</div>
+      </a>
     </div>
 
     <section class="explorer" id="explorer" aria-labelledby="expHeading">
       <div class="exp-top">
         <div>
           <p class="sec-eyebrow">Interactive Deep-Link Directory</p>
-          <h2 class="sec-title" id="expHeading">Curriculum &amp; 3D Specimen Explorer</h2>
-          <p class="sec-sub">Filter all 83 step-by-step surgical walkthroughs and 19 standalone 3D anatomy &amp; pathology cohorts, then launch directly into the exact corridor or specimen.</p>
+          <h2 class="sec-title" id="expHeading">Workspaces, Curriculum &amp; 3D Specimen Explorer</h2>
+          <p class="sec-sub">Filter all 87 surgical walkthroughs, 20 standalone 3D cohorts (including FOCUS 100 µm Subcortex), Simulation Lab stations &amp; Exam Mock blueprints.</p>
         </div>
         <div class="exp-meta">
-          <span class="sync-pill" id="syncBadge">Catalog ready · 102 modules</span>
+          <span class="sync-pill" id="syncBadge">Catalog ready · 120 modules</span>
           <div class="mode-switch" role="group" aria-label="Preferred viewer target">
             <button type="button" id="tgtDesktop" class="on" aria-pressed="true">Desktop</button>
             <button type="button" id="tgtMobile" aria-pressed="false">Mobile</button>
@@ -713,21 +767,23 @@
             type="search"
             id="curSearch"
             class="search-input"
-            placeholder="Search approaches, syndromes, tracts, nerves or tumours — e.g. pterional, Kawase, Wallenberg, CN VII, STN, glioma"
+            placeholder="Search approaches, FOCUS subcortex, syndromes, Sim Lab, Exam stations — e.g. STN, pterional, Wallenberg, Rhoton, DBS"
             autocomplete="off"
-            aria-label="Search walkthroughs and 3D specimens"
+            aria-label="Search walkthroughs, specimens, simulation stations and exam modes"
           />
-          <span class="search-kbd" aria-hidden="true">/</span>
+          <span class="search-kbd" aria-hidden="true">⌘K /</span>
           <button type="button" class="search-clr" id="searchClr" aria-label="Clear search">Clear &#215;</button>
         </div>
 
-        <div class="tabs" id="catTabs" role="tablist" aria-label="Curriculum categories">
-          <button type="button" class="tab" role="tab" data-cat="all" aria-selected="true" tabindex="0">All <span class="cnt" id="cnt-all">102</span></button>
-          <button type="button" class="tab" role="tab" data-cat="approaches" aria-selected="false" tabindex="-1">Cranial &amp; Skull-Base Approaches <span class="cnt" id="cnt-approaches">37</span></button>
+        <div class="tabs" id="catTabs" role="tablist" aria-label="Curriculum and workspace categories">
+          <button type="button" class="tab" role="tab" data-cat="all" aria-selected="true" tabindex="0">All <span class="cnt" id="cnt-all">120</span></button>
+          <button type="button" class="tab" role="tab" data-cat="anatomy" aria-selected="false" tabindex="-1">Surgical Anatomy &amp; 7T <span class="cnt" id="cnt-anatomy">11</span></button>
+          <button type="button" class="tab" role="tab" data-cat="approaches" aria-selected="false" tabindex="-1">Operative Approaches <span class="cnt" id="cnt-approaches">37</span></button>
+          <button type="button" class="tab" role="tab" data-cat="pathways" aria-selected="false" tabindex="-1">Pathways &amp; Tracts <span class="cnt" id="cnt-pathways">25</span></button>
           <button type="button" class="tab" role="tab" data-cat="syndromes" aria-selected="false" tabindex="-1">Lesion Syndromes <span class="cnt" id="cnt-syndromes">23</span></button>
-          <button type="button" class="tab" role="tab" data-cat="pathways" aria-selected="false" tabindex="-1">Functional Pathways <span class="cnt" id="cnt-pathways">21</span></button>
-          <button type="button" class="tab" role="tab" data-cat="pathology" aria-selected="false" tabindex="-1">3D Pathology &amp; Dissections <span class="cnt" id="cnt-pathology">11</span></button>
-          <button type="button" class="tab" role="tab" data-cat="anatomy" aria-selected="false" tabindex="-1">3D Anatomy &amp; MNI <span class="cnt" id="cnt-anatomy">10</span></button>
+          <button type="button" class="tab" role="tab" data-cat="pathology" aria-selected="false" tabindex="-1">Pathology &amp; Dissections <span class="cnt" id="cnt-pathology">11</span></button>
+          <button type="button" class="tab" role="tab" data-cat="sim" aria-selected="false" tabindex="-1">Simulation Lab <span class="cnt" id="cnt-sim">6</span></button>
+          <button type="button" class="tab" role="tab" data-cat="exam" aria-selected="false" tabindex="-1">Exam Mock &amp; OSCE <span class="cnt" id="cnt-exam">7</span></button>
         </div>
 
         <div class="subtabs" id="apprSubtabs" role="group" aria-label="Operative approach sub-disciplines">
@@ -788,11 +844,11 @@
           </ul>
         </div>
         <div class="gcard">
-          <h3>4 · Sim Lab, Tumour OR &amp; Viva</h3>
+          <h3>4 · Workspaces, Sim Lab &amp; Exam Mock</h3>
           <ul>
-            <li><kbd>S</kbd> Sim Lab: OR head positioning, 0°/30°/45° endoscope, EVD/DBS &amp; pedicle passes, Brainstem SEZs, Awake DES &amp; CoW flow</li>
-            <li><kbd>O</kbd> Tumour OR studio: Taylor–Haughton calc, 3D Mayfield pins, DTI slider &amp; 5-ALA 405 nm mode</li>
-            <li><kbd>Q</kbd> (<kbd>Quiz</kbd>) <em>Find</em>, <em>Name</em>, 28 <em>Clinical Viva</em> vignettes &amp; 8 <em>Dissect</em> challenges with PGY spaced repetition</li>
+            <li><kbd>Alt+1..5</kbd> switch workspaces · <kbd>Ctrl+K</kbd> global jump palette across specimens, presets &amp; approaches</li>
+            <li><kbd>S</kbd> Sim Lab (endoscope, FOCUS STN/GPi/VIM DBS, pedicle, SEZs, Awake DES &amp; CoW) · <kbd>O</kbd> Tumour OR · <kbd>2</kbd> 0.1 mm FOCUS 7T Tri-MRI</li>
+            <li><kbd>Q</kbd> FRCS/Board Exam Mock: Timed mixed blocks, <em>Subcortex &amp; DBS Viva</em>, <em>Dissect OSCE</em> &amp; inline <em>Rhoton Spotter</em></li>
             <li><kbd>3D</kbd> Dubois red–cyan anaglyph stereo, <kbd>VR</kbd> WebXR &amp; PNG snapshot export</li>
           </ul>
         </div>
@@ -807,7 +863,7 @@
 
     <footer>
       <div>
-        Built from open anatomical and imaging collections — BodyParts3D, the SPL atlases, CEREBRUM-7T (OpenNeuro ds003642), ICBM152 2009c (TemplateFlow), Sarubbo et al. 2020 Awake DES Atlas (PMC6921148), HCPex, HCP-1065,
+        Built from open anatomical and imaging collections — BodyParts3D, the SPL atlases, FOCUS: A Precise Atlas of the Human Subcortex &amp; 100 µm 7T Subcortical Template (Friedrich &amp; Horn 2026; Edlow et al. 2019, MGB Open Access License 1.0 — non-commercial research &amp; educational use), CEREBRUM-7T (OpenNeuro ds003642), ICBM152 2009c (TemplateFlow), Sarubbo et al. 2020 Awake DES Atlas (PMC6921148), HCPex, HCP-1065,
         JHU, Jülich, VENAT 7T veins, CIT168, Harvard AAN, SUIT, OpenEar temporal bone, PAM50 spinal cord, TopCoW, BraDiPho left &amp; right fibre dissections, TCIA/BraTS/PROTEAS/RSNA pathology cohorts, Servier Medical Art illustrations and Rhoton Collection plates (courtesy of the Rhoton Collection, American Association of Neurological Surgeons (AANS)/Neurosurgical Research and Education Foundation (NREF)) — each under its own terms. Full attribution is in the atlas's
         <em>Credits &amp; licence</em> panel and in
         <a href="https://github.com/prazg/3D_Neurosurgical_Atlas" target="_blank" rel="noopener noreferrer">the repository</a>.
@@ -878,7 +934,7 @@
       a.href = 'mobile.html';
       a.textContent = 'Mobile Edition';
       ov.href = 'atlas.html#specimen=overlay';
-      note.textContent = 'Desktop embeds core craniospinal model (~9 MB) · 30 GLB cohorts stream on demand · Zero patient data upload';
+      note.textContent = 'Desktop embeds core craniospinal model (~9 MB) · 33 GLB cohorts stream on demand · Zero patient data upload';
     }
   }
   syncHeroCTAs();
@@ -939,10 +995,11 @@
   }
   probeWebGL();
 
-  /* 2. Complete Static Fallback Catalog (83 Walkthroughs + 19 Distinct 3D Specimens = 102 Modules) */
+  /* 2. Complete Static Fallback Catalog (87 Walkthroughs, 20 Specimens, 6 Sim Stations, 7 Exam Stations = 120 Modules) */
   var STATIC_SPECS = [
     ['core', 'Brain & cervical spine (core specimen)', 'Anatomy', 'Core · Offline-ready', 'Embedded core craniospinal overview: cerebrum, diencephalon, midbrain, pons, medulla, cerebellum, spinal cord, C1–C7 vertebrae, occipital bone & vertebral arteries.', ['Embedded desktop', '11 regions']],
-    ['overlay', 'MNI152 stereotactic & tractography overlay', 'Anatomy', '12 layers · MNI152', 'Co-registered ICBM152 shell with 87 HCP-1065 white-matter & cranial-nerve bundles, 20 JHU tracts, VENAT 7T cerebral veins, 55 CIT168/AAN/SUIT deep nuclei, cerebellar lobules, arterial territories, HCP-MMP/Jülich cortex & consensus AC–PC/DBS targets.', ['HCP-1065', 'VENAT 7T', 'DBS sweet spots']],
+    ['focus_subcortex.glb', 'FOCUS 100 µm Human Subcortex & Pathways', 'Anatomy', '317 meshes · FOCUS 7T', 'Friedrich & Horn 2026 subcortical human brain atlas in 1:1 MNI152 space combining 163 segmented basal ganglia, thalamic, brainstem & limbic nuclei with 154 micro-pathways and 11 clinical zone presets.', ['FOCUS 7T 100 µm', '163 nuclei · 154 tracts']],
+    ['overlay', 'MNI152 stereotactic & tractography overlay', 'Anatomy', '16 layers · MNI152', 'Co-registered ICBM152 shell with FOCUS 100 µm subcortical nuclei & pathways, 87 HCP-1065 bundles, VENAT 7T veins, 55 CIT168/AAN/SUIT nuclei, arterial territories, HCP-MMP/Jülich cortex & consensus AC–PC/DBS targets.', ['FOCUS + HCP-1065', 'VENAT 7T', 'DBS sweet spots']],
     ['approaches_head.glb', 'Approaches, syndromes & pathways composite', 'Anatomy', 'Composite · 64 guides', 'Composite surgical teaching head combining SPL Head & Neck CT skull and cervical vessels, registered 327-structure SPL-PNL brain, HCP-1065 tracts/cranial nerves, MRA arteries & schematic dural sinuses.', ['Composite head', 'Craniotomy corridors']],
     ['skull_bones.glb', 'Skull, sutures & craniometric keypoints', 'Anatomy', '20 bones · 17 keypoints', 'Individually coloured cranial and facial bones (BodyParts3D) with 10 suture bands and 17 surgical keypoints including pterion, asterion, MacCarty keyhole, bregma, lambda, inion & basion.', ['BodyParts3D', 'Sutures & keyhole']],
     ['openear_temporal.glb', 'Temporal bone & otic capsule (125 µm)', 'Anatomy', '14 structures · OpenEar', 'High-resolution 125 µm CBCT & micro-slicing temporal bone housing intratemporal CN VII, chorda tympani, CN VIII, ossicles, cochlea, semicircular canals, petrous ICA & sigmoid sinus.', ['125 µm CBCT', 'CN VII / VIII']],
@@ -1045,20 +1102,40 @@
     ['craniometrics_rolandic', 'Craniometric keypoints & Taylor–Haughton Rolandic transfer', 'Pathways', 'pathway', 'bilateral', 'skull_bones.glb', 6, 4, 'Walk through nasion, bregma, lambda, pterion, keyhole, asterion and Taylor–Haughton Rolandic/Sylvian transfer while contrasting surface rules against MRI and DES.'],
     ['gbm_resection_5ala', 'Glioblastoma 3-zone architecture & 5-ALA fluorescence', 'Pathways', 'pathway', 'right', 'case_gbm_upenn002.glb', 5, 3, 'Compartment-by-compartment walkthrough of right temporal-insular glioblastoma integrating enhancing core, necrosis and FLAIR margin with 405 nm 5-ALA resection limits.'],
     ['c7t_segmentation', 'CEREBRUM-7T 0.63 mm volumetric 7T brain classes', 'Pathways', 'pathway', 'bilateral', 'cerebrum7t_glasgow.glb', 6, 4, 'Explore native 0.63 mm isotropic 7T MP2RAGE brain segmentation resolving cortical grey ribbon, white-matter arborisation, basal ganglia, ventricles, cerebellum and brainstem.'],
-    ['c7t_eloquent_rois', '7T manual eloquent ROIs (MCX, EAC, EVC, HVC, HIP)', 'Pathways', 'pathway', 'bilateral', 'cerebrum7t_glasgow.glb', 5, 5, 'Step through the five expert manual 7T validation slabs from OpenNeuro ds003642 connecting 7T cortical benchmarks to neurosurgical eloquent-cortex preservation.']
+    ['c7t_eloquent_rois', '7T manual eloquent ROIs (MCX, EAC, EVC, HVC, HIP)', 'Pathways', 'pathway', 'bilateral', 'cerebrum7t_glasgow.glb', 5, 5, 'Step through the five expert manual 7T validation slabs from OpenNeuro ds003642 connecting 7T cortical benchmarks to neurosurgical eloquent-cortex preservation.'],
+    ['pw_focus_stn_hyperdirect', 'STN Hyperdirect, Nigral & Comb-System Subcortical Micro-Circuit', 'Pathways', 'pathway', 'bilateral', 'focus_subcortex.glb', 5, 3, 'Walk through the 100 µm FOCUS STN tripartite sub-zones, motor hyperdirect M1–STN projections, Edinger comb system and SNr/SNc boundaries.'],
+    ['pw_focus_pallidothalamic', 'Pallidothalamic Loop: Ansa Lenticularis, Lenticular Fasciculus & Fields of Forel', 'Pathways', 'pathway', 'bilateral', 'focus_subcortex.glb', 5, 3, 'Trace GPi pallidofugal outflow across Ansa Lenticularis (H2/H), Subthalamic Fasciculus and VA/VLa thalamus along 100 µm FOCUS segmentations.'],
+    ['pw_focus_drtt_tremor', 'Tremor Network: VIM / VLp, Dentatorubrothalamic Tract & PSA', 'Pathways', 'pathway', 'bilateral', 'focus_subcortex.glb', 5, 3, 'Visualise classic and non-decussating DRTT streams, Red Nucleus, Zona Incerta/PSA and VLp/VIM thalamic targets for tremor DBS and FUS.'],
+    ['pw_focus_midbrain_gaze_limbic', 'Brainstem Gaze, Monoaminergic & Habenular-Mammillary Micro-Networks', 'Pathways', 'pathway', 'bilateral', 'focus_subcortex.glb', 5, 3, 'Explore MLF, PPRF, oculomotor/trochlear/abducens nuclei, PAG, Locus Coeruleus, PPN and habenular-interpeduncular limbic bundles.']
+  ];
+
+  var STATIC_TOOLS = [
+    ['sim_scope', 'Virtual Neuroendoscope (0° / 30° / 45° QEVO)', 'Sim Lab · Optics & Positioning', 'sim', '#sim=scope', '7 presets · OR table', 'Interactive circular endoscopic camera HUD with QEVO mirror toggle, OR patient head positioning and brain-shift preview.', ['0°/30°/45° HUD', 'OR positioning']],
+    ['sim_traj', 'Stereotactic DBS & EVD Trajectories (9 Presets + FOCUS)', 'Sim Lab · Stereotaxy', 'sim', '#sim=traj', 'STN · GPi · VIM · EVD', 'Interactive 3D entry-to-target trajectory planner with cortex/ventricle/vessel clearance checks and 100 µm FOCUS subcortical targeting.', ['9 DBS/EVD presets', 'Pedicle screws']],
+    ['sim_sez', 'Brainstem Safe Entry Zones (6 Surgical Corridors)', 'Sim Lab · Microsurgery', 'sim', '#sim=sez', '6 corridors', 'Visualise suprafacial, infrafacial, peritrigeminal, lateral mesencephalic, supracollicular and olivary safe brainstem corridors.', ['Brainstem SEZ', 'Cranial nuclei']],
+    ['sim_des', 'Awake DES & Live IONM Probe (1,820 Sarubbo Sites)', 'Sim Lab · Mapping', 'sim', '#sim=des', '1,820 MNI sites', 'Click 3D brain or tracts with virtual bipolar Ojemann stimulator (mA radius) to read real-time EMG, MEP, N20 SSEP and speech arrest probabilities.', ['Sarubbo 2020', 'Live IONM']],
+    ['sim_cow', 'Circle of Willis Collateral Flow & Brain Shift', 'Sim Lab · Haemodynamics', 'sim', '#sim=cow', 'Poiseuille solver', 'Place temporary Yasargil clips across 4 angiographic variants to model hemispheric perfusion and CSF-drainage gravity brain shift.', ['Temporary clipping', 'CBF solver']],
+    ['sim_mri', '0.1 mm FOCUS 7T Tri-MRI & 2D Cross-Section', 'Sim Lab · Neuronavigation', 'sim', '#mri=f7t', '0.1 mm 7T MRI', 'Synchronized Axial, Coronal and Sagittal 100 µm 7T human subcortex MRI with 3D crosshair tracking and volume switcher.', ['FOCUS 0.1 mm 7T', '0.63 mm 7T · MNI']],
+    ['exam_mock', 'FRCS / Board Mixed Mock Exam (Timed 60s/Q)', 'Exam Mock Center', 'exam', '#exam=mock', '10 / 20 / 30 Qs', 'Balanced mixed blueprint combining 3D anatomy, Subcortex & DBS viva, Clinical Lesion viva, Dissect OSCE and Rhoton spotter with domain breakdown.', ['Timed 60s/Q', 'Domain report']],
+    ['exam_dbs', 'Subcortex & DBS Localisation Viva (FOCUS 7T)', 'Exam Mock · Functional', 'exam', '#exam=dbs', '8 FOCUS vignettes', 'Clinical & neuromodulation vignettes tested directly on 100 µm FOCUS nuclei, pallidofugal tracts, DRTT and brainstem circuits.', ['STN · GPi · VIM', 'Circuit viva']],
+    ['exam_viva', 'Clinical Neuro-Localisation Viva', 'Exam Mock · Localisation', 'exam', '#exam=viva', '36 clinical cases', 'Interactive lesion-localisation viva across vascular syndromes, cranial nerves, spinal cord tracts and deep brain nuclei.', ['PGY stratified', 'Spaced rep']],
+    ['exam_dissect', 'Layered Microsurgical Dissection OSCE', 'Exam Mock · Corridor OSCE', 'exam', '#exam=dissect', '11 OSCE cases', 'Peel superficial layers step by step to expose skull-base or deep targets while avoiding no-touch vessels and cranial nerves.', ['No-touch hazards', 'Layer peel']],
+    ['exam_rhoton', 'Rhoton Cadaveric Stereo Spotter', 'Exam Mock · Cadaveric', 'exam', '#exam=rhoton', '102 plates · 1,171 labels', 'Inline stereoscopic cadaveric dissection spotter with vector highlight overlays and one-click full plate viewer.', ['Rhoton Collection', 'Inline spotter']],
+    ['exam_find', '3D Structure Identification (Find)', 'Exam Mock · Active Recall', 'exam', '#exam=find', '3D click-through', 'Locate named anatomical or pathological structures across 3D specimens with contralateral distractor feedback.', ['Spaced repetition', 'All specimens']],
+    ['exam_name', '3D Highlight Multiple Choice (Name)', 'Exam Mock · Active Recall', 'exam', '#exam=name', '4-option MCQ', 'Identify highlighted 3D structures with same-system distractors and camera focus.', ['Same-system MCQ', 'PGY filter']]
   ];
 
   var FEATURED_IDS = {
+    'sp:focus_subcortex.glb': 1,
+    'ap:pw_focus_stn_hyperdirect': 1,
+    'tl:exam_mock': 1,
     'ap:pterional': 1,
     'ap:orbitozygomatic': 1,
     'ap:eea_sella': 1,
     'ap:kawase': 1,
     'ap:retrosigmoid': 1,
-    'ap:parietal_tumour': 1,
     'ap:dbs_stn': 1,
-    'ap:bradipho19': 1,
     'ap:lx_wallenberg': 1,
-    'ap:pw_cst': 1,
     'sp:cerebrum7t_glasgow.glb': 1,
     'sp:case_library_gbm.glb': 1
   };
@@ -1128,6 +1205,24 @@
         searchBlob: (s[1] + ' ' + sGrp + ' ' + s[3] + ' ' + s[4] + ' ' + (s[5] || []).join(' ') + ' ' + sk).toLowerCase()
       });
     }
+    for (var k = 0; k < STATIC_TOOLS.length; k++) {
+      var tl = STATIC_TOOLS[k];
+      items.push({
+        uid: 'tl:' + tl[0],
+        kind: 'tool',
+        id: tl[0],
+        title: tl[1],
+        cat: tl[2],
+        mode: tl[3],
+        bucket: tl[3],
+        hash: tl[4],
+        tag: tl[2],
+        stat: tl[5],
+        summary: tl[6],
+        chips: tl[7] || [],
+        searchBlob: (tl[1] + ' ' + tl[2] + ' ' + tl[5] + ' ' + tl[6] + ' ' + (tl[7] || []).join(' ') + ' ' + tl[0]).toLowerCase()
+      });
+    }
     catalog = items;
   }
 
@@ -1135,7 +1230,10 @@
     var deskBase = 'atlas.html';
     var mobBase = 'mobile.html';
     var deskHref = deskBase, mobHref = mobBase;
-    if (it.kind === 'walkthrough') {
+    if (it.kind === 'tool') {
+      deskHref = deskBase + (it.hash || '');
+      mobHref = mobBase + (it.hash || '');
+    } else if (it.kind === 'walkthrough') {
       var id = safeId(it.id);
       deskHref = deskBase + '#approach=' + encodeURIComponent(id);
       mobHref = mobBase + '#approach=' + encodeURIComponent(id);
@@ -1156,7 +1254,7 @@
   }
 
   function updateCounts(){
-    var counts = { all: catalog.length, approaches: 0, syndromes: 0, pathways: 0, pathology: 0, anatomy: 0 };
+    var counts = { all: catalog.length, approaches: 0, syndromes: 0, pathways: 0, pathology: 0, anatomy: 0, sim: 0, exam: 0 };
     for (var i = 0; i < catalog.length; i++) {
       var b = catalog[i].bucket;
       if (counts[b] != null) counts[b]++;
@@ -1199,7 +1297,7 @@
     if (words.length) {
       status.innerHTML = 'Showing <strong>' + esc(shown.length) + '</strong> matching <strong>“' + esc(state.q.trim()) + '”</strong>';
     } else if (useCompactFeatured) {
-      status.innerHTML = 'Showing <strong>' + esc(shown.length) + ' featured</strong> of <strong>' + esc(filtered.length) + '</strong> modules (83 walkthroughs · 19 3D specimens)';
+      status.innerHTML = 'Showing <strong>' + esc(shown.length) + ' featured</strong> of <strong>' + esc(filtered.length) + '</strong> modules (87 walkthroughs · 20 specimens · 13 Sim &amp; Exam stations)';
     } else {
       status.innerHTML = 'Showing <strong>' + esc(shown.length) + '</strong> of <strong>' + esc(catalog.length) + '</strong> modules';
     }
@@ -1367,6 +1465,10 @@
     dBtn.setAttribute('aria-pressed', isMob ? 'false' : 'true');
     mBtn.classList.toggle('on', isMob);
     mBtn.setAttribute('aria-pressed', isMob ? 'true' : 'false');
+    var base = isMob ? 'mobile.html' : 'atlas.html';
+    document.querySelectorAll('.ws-card[data-ws-hash]').forEach(function(c){
+      c.setAttribute('href', base + c.getAttribute('data-ws-hash'));
+    });
   }
 
   var dBtn = document.getElementById('tgtDesktop');
@@ -1451,10 +1553,14 @@
       });
     }
     document.addEventListener('keydown', function(e){
-      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+      var isCmdK = (e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K');
+      var isSlash = (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey);
+      if (!isCmdK && !isSlash) return;
       var tg = e.target && e.target.tagName;
-      if (tg === 'INPUT' || tg === 'TEXTAREA' || (e.target && e.target.isContentEditable)) return;
+      if (isSlash && (tg === 'INPUT' || tg === 'TEXTAREA' || (e.target && e.target.isContentEditable))) return;
       e.preventDefault();
+      var ex = document.getElementById('explorer');
+      if (ex && isCmdK) ex.scrollIntoView({ behavior: 'smooth', block: 'start' });
       searchInput.focus();
       searchInput.select();
     });

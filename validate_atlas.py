@@ -79,7 +79,7 @@ def system_for(name: str) -> str:
     if re.search(r"ventricle|cistern|\bcsf\b|ependym|choroid|\baqueduct\b|scala tympani|scala vestibuli|thecal|subarachnoid", n):
         return "csf"
     if re.search(
-        r"fasciculus|fascicle|\btract\b|\bnerve\b|rootlet|radiation|\bfibres\b|cingulum|lemniscus|gyrus|sulcus|lobule|cuneus|insula|internal medullary lamina|temporoparietooccipital|area lateral occipital|visual area|visual cortex",
+        r"fasciculus|fascicle|\btract\b|\bnerve\b|rootlet|radiation|\bfibres\b|cingulum|lemniscus|gyrus|sulcus|lobule|cuneus|insula|medullary lamina|temporoparietooccipital|area lateral occipital|visual area|visual cortex",
         n,
     ):
         return "neural"
@@ -294,7 +294,7 @@ def main() -> int:
         fail("Missing sim_data.json", errors)
     else:
         sim = json.loads(sim_path.read_text(encoding="utf-8"))
-        for mri_k in ("mni152", "cerebrum7t"):
+        for mri_k in ("mni152", "cerebrum7t", "focus7t"):
             mf_rel = (sim.get("mri", {}).get(mri_k) or {}).get("file", "")
             mp = ROOT / mf_rel
             if not mf_rel or not mp.exists() or mp.stat().st_size < 10_000:

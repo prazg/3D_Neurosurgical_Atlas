@@ -10376,6 +10376,343 @@
      "url": "https://openneuro.org/datasets/ds003642"
     }
    ]
+  },
+  {
+   "id": "pw_focus_stn_hyperdirect",
+   "specimen": "focus_subcortex.glb",
+   "mode": "pathway",
+   "cat": "Pathways",
+   "subcat": "Subcortex & DBS",
+   "title": "STN DBS functional zones & hyperdirect somatotopy (FOCUS 7T)",
+   "side": "bilateral 100 um subcortex",
+   "viewDir": [
+    0.7,
+    0.25,
+    -0.65
+   ],
+   "viewR": 5.5,
+   "summary": "Tripartite functional organisation of the subthalamic nucleus (dorsolateral motor, central associative, ventromedial limbic) with hyperdirect Brodmann-area cortical inputs and flanking capsular/nigral hazard boundaries.",
+   "context": [
+    [
+     "globus pallidus|striatum|thalam",
+     0.08
+    ],
+    [
+     "internal capsule tract",
+     0.14
+    ]
+   ],
+   "steps": [
+    {
+     "h": "Subthalamic nucleus (STN) & dorsal Forel H2",
+     "t": "The biconvex STN sits beneath the zona incerta and Field of Forel H2 and immediately dorsal to the substantia nigra. The dorsolateral sensorimotor zone is the classic DBS sweet spot for Parkinsonian bradykinesia and rigidity.",
+     "lesion": "subthalamic nucleus — stn|zona incerta — zi|field of forel h2"
+    },
+    {
+     "h": "Motor & premotor hyperdirect tracts (BA04 / BA06)",
+     "t": "Primary motor (BA04) and SMA/premotor (BA06) hyperdirect collaterals enter the dorsolateral STN rapidly, mediating beta-band synchrony suppression during high-frequency DBS.",
+     "lesion": "ba04 hyperdirect|ba06.*hyperdirect|subthalamic nucleus — stn"
+    },
+    {
+     "h": "Associative & limbic STN zones (BA08 / BA46 / BA11 / BA24-32)",
+     "t": "Prefrontal (BA08, BA46) and orbitofrontal/cingulate (BA11, BA24/32) hyperdirect fibres segregate anteromedially; excessive ventromedial current spread risks hypomania or impulsivity.",
+     "lesion": "ba08.*hyperdirect|ba46.*hyperdirect|ba11.*hyperdirect|ba24/32.*hyperdirect"
+    },
+    {
+     "h": "Capsular & nigral hazard boundaries (BA04 IC, SN, Nigrosome 1, CN III)",
+     "t": "Lateral drift activates BA04/BA06 internal capsule fibres (tonic contraction); ventral drift enters substantia nigra/nigrosome 1 (mood shifts); medial drift risks CN III fascicles.",
+     "lesion": "primary motor m1 corticospinal internal capsule|substantia nigra|nigrosome 1|oculomotor nerve fascicles"
+    }
+   ],
+   "riskLabel": "Targets & boundaries at risk",
+   "risks": [
+    {
+     "label": "STN (dorsolateral sweet spot)",
+     "match": "subthalamic nucleus — stn",
+     "why": "Sensorimotor target zone; avoid ventromedial limbic spill."
+    },
+    {
+     "label": "BA04 internal capsule",
+     "match": "primary motor m1 corticospinal internal capsule",
+     "why": "Lateral capsular border; limits stimulation amplitude via tonic contraction."
+    },
+    {
+     "label": "Substantia nigra & N1",
+     "match": "substantia nigra|nigrosome 1",
+     "why": "Ventral border; inadvertent SNr stimulation triggers acute mood changes."
+    },
+    {
+     "label": "CN III fascicles",
+     "match": "oculomotor nerve fascicles",
+     "why": "Medial midbrain hazard causing diplopia."
+    }
+   ],
+   "indLabel": "Clinical DBS indications",
+   "indications": [
+    "Medication-refractory Parkinson disease with motor fluctuations or tremor",
+    "Monogenic/early-onset PD requiring levodopa dose reduction"
+   ],
+   "pearls": [
+    "Posterior STN border aligns closely with the anterior edge of the red nucleus (Bejjani line) on axial T2/FLASH25 MRI.",
+    "Dorsal zona incerta and Forel H2 sit immediately superior to the motor STN."
+   ],
+   "pitfalls": [
+    "Misinterpreting hypointense Forel H2 fibres as the dorsal pole of STN.",
+    "Placing the active contact too medial or ventral into SNr or limbic STN."
+   ],
+   "refs": [
+    {
+     "title": "Friedrich et al., FOCUS Human Subcortex Atlas (2026)",
+     "url": "https://doi.org/10.64898/2026.02.13.705755"
+    }
+   ],
+   "schematic": "Derived from the 100 um ex-vivo 7T FOCUS atlas (Friedrich & Horn 2026)."
+  },
+  {
+   "id": "pw_focus_pallidothalamic",
+   "specimen": "focus_subcortex.glb",
+   "mode": "pathway",
+   "cat": "Pathways",
+   "subcat": "Subcortex & DBS",
+   "title": "GPi DBS, medullary laminae & Fields of Forel H / H1 / H2 (FOCUS 7T)",
+   "side": "bilateral 100 um subcortex",
+   "viewDir": [
+    0.8,
+    0.2,
+    -0.55
+   ],
+   "viewR": 5.5,
+   "summary": "Micro-architectural anatomy of the globus pallidus internus and externus, their four medullary laminae, and the pallidothalamic outflow sweeping through ansa lenticularis and Fields of Forel H2, H, and H1 into VA/VLa.",
+   "context": [
+    [
+     "striatum|thalam",
+     0.08
+    ]
+   ],
+   "steps": [
+    {
+     "h": "GPe, GPi & the four medullary laminae",
+     "t": "Lateral medullary lamina separates putamen from GPe; medial medullary lamina separates GPe from GPi. Within GPi sits the incomplete medullary lamina (icml), and within GPe the supplementary medullary lamina.",
+     "lesion": "globus pallidus (internus|externus)|medullary lamina"
+    },
+    {
+     "h": "Ansa lenticularis (ventral pallidal outflow)",
+     "t": "Fibres from the posteroventral GPi sweep anteromedially around the posterior limb of the internal capsule via the ansa lenticularis toward Field of Forel H.",
+     "lesion": "ansa lenticularis"
+    },
+    {
+     "h": "Lenticular fasciculus (H2), Field H & thalamic fasciculus (H1)",
+     "t": "Dorsal GPi fibres perforate the internal capsule as Field H2 (between ZI and STN), merge with ansa lenticularis and DRTT in prerubral Field H, and ascend as Field H1 into VA and VLa.",
+     "lesion": "field of forel|fasciculus thalamicus|ventral anterior thalamic|ventral lateral anterior"
+    },
+    {
+     "h": "Optic tract & internal capsule safety margins",
+     "t": "The optic tract runs 2-3 mm beneath the posteroventral GPi; intraoperative macrostimulation eliciting contralateral phosphenes defines the ventral ceiling. Medial deviation hits the internal capsule.",
+     "lesion": "optic nerve, chiasm and optic tract|ba04.*internal capsule"
+    }
+   ],
+   "riskLabel": "Key pallidal landmarks & hazards",
+   "risks": [
+    {
+     "label": "Posteroventral GPi",
+     "match": "globus pallidus internus — gpi",
+     "why": "Dystonia & dyskinesia DBS target; bounded by icml and medial lamina."
+    },
+    {
+     "label": "Optic tract",
+     "match": "optic nerve, chiasm and optic tract",
+     "why": "Inferior boundary ~2-3 mm below GPi; causes phosphenes/field cut."
+    },
+    {
+     "label": "Fields of Forel H / H1 / H2",
+     "match": "field of forel",
+     "why": "Concentrated pallidothalamic & cerebellothalamic outflow bottleneck."
+    }
+   ],
+   "indLabel": "Clinical DBS & lesioning indications",
+   "indications": [
+    "Primary generalised, segmental, and cervical dystonia (GPi DBS)",
+    "Parkinson disease with severe levodopa-induced dyskinesia or cognitive risk"
+   ],
+   "pearls": [
+    "Microelectrode recording shows a characteristic silent zone across the medial medullary lamina between GPe and GPi.",
+    "Posteroventral GPi placement preserves visual fibres while capturing both ansa lenticularis and H2 outflow."
+   ],
+   "pitfalls": [
+    "Ventral over-insertion into the optic tract.",
+    "Medial drift into the genu/posterior limb of the internal capsule causing facial/limb pulling."
+   ],
+   "refs": [
+    {
+     "title": "Friedrich et al., FOCUS Human Subcortex Atlas (2026)",
+     "url": "https://doi.org/10.64898/2026.02.13.705755"
+    }
+   ],
+   "schematic": "Derived from the 100 um ex-vivo 7T FOCUS atlas (Friedrich & Horn 2026)."
+  },
+  {
+   "id": "pw_focus_drtt_tremor",
+   "specimen": "focus_subcortex.glb",
+   "mode": "pathway",
+   "cat": "Pathways",
+   "subcat": "Subcortex & DBS",
+   "title": "Dentato-rubro-thalamic tract (DRTT) & Vim tremor stereotaxy (FOCUS 7T)",
+   "side": "bilateral 100 um subcortex",
+   "viewDir": [
+    0.55,
+    0.3,
+    -0.78
+   ],
+   "viewR": 5.5,
+   "summary": "Three-division dentato-rubro-thalamic tractography (dDRTT_VL_cau, dDRTT_VL_ros, ventral dDRTT) linking the crenulated dentate nucleus to VLp (Vim) and VLa, framed by VPL/VPM sensory borders.",
+   "context": [
+    [
+     "striatum|globus pallidus",
+     0.08
+    ]
+   ],
+   "steps": [
+    {
+     "h": "Deep cerebellar nuclei (dentate, interposed & fastigial)",
+     "t": "Tremor-oscillation output originates in the folded ribbon of the dentate nucleus and exits rostrally via the superior cerebellar peduncle decussation.",
+     "lesion": "dentate nucleus|interposed cerebellar|superior cerebellar peduncle decussating"
+    },
+    {
+     "h": "Red nucleus capsule, Field H & caudal zona incerta (PSA)",
+     "t": "Fibres decussate in the caudal midbrain, pass through and around the capsule of the red nucleus, and funnel through prerubral Field H / posterior subthalamic area (cZI).",
+     "lesion": "red nucleus|capsule of red nucleus|zona incerta|field of forel h "
+    },
+    {
+     "h": "Three DRTT divisions entering VLp (Vim) & VLa",
+     "t": "FOCUS resolves ventral DRTT and dorsal caudal/rostral VL projections terminating directly in VLp (Vim) and VLa, explaining why Vim DBS and PSA/cZI DBS converge on the same tremor tract.",
+     "lesion": "dentato-rubro-thalamic|ventral dentato-rubro-thalamic|ventral lateral posterior thalamic|ventral lateral anterior thalamic"
+    },
+    {
+     "h": "Posterior sensory hazard: VPL / VPM & medial lemniscus",
+     "t": "Immediately posterior to VLp (Vim) lie VPL (limbs) and VPM (face) plus ascending medial lemniscus/trigeminothalamic fibres; keep MRgFUS/DBS energy anterior to the Vc border.",
+     "lesion": "ventral posterolateral thalamic|ventral posteromedial thalamic|medial lemniscus|trigeminothalamic"
+    }
+   ],
+   "riskLabel": "Tremor target & adjacent sensory/motor tracts",
+   "risks": [
+    {
+     "label": "VLp (Vim) & DRTT",
+     "match": "ventral lateral posterior thalamic|dentato-rubro-thalamic",
+     "why": "Primary essential tremor DBS & MRgFUS thalamotomy sweet spot."
+    },
+    {
+     "label": "VPL / VPM (Vc sensory)",
+     "match": "ventral postero(lateral|medial) thalamic",
+     "why": "Posterior border; thermal/stimulation spread causes paraesthesia or numbness."
+    },
+    {
+     "label": "BA04 internal capsule",
+     "match": "primary motor m1 corticospinal internal capsule",
+     "why": "Lateral border; spread causes dysarthria or contralateral motor contraction."
+    }
+   ],
+   "indLabel": "Clinical stereotactic indications",
+   "indications": [
+    "Essential tremor (Vim DBS or unilateral MRgFUS thalamotomy)",
+    "Tremor-dominant Parkinson disease and Holmes tremor (PSA/Vim dual targeting)"
+   ],
+   "pearls": [
+    "Targeting the DRTT directly by tractography accounts for both Vim and PSA/cZI tremor efficacy.",
+    "Test stimulation at low voltage in VPL/VPM gives paresthesias, helping map the posterior safety border."
+   ],
+   "pitfalls": [
+    "Bilateral MRgFUS thalamotomy or overly deep lesioning risks permanent dysarthria and gait ataxia.",
+    "Posterolateral drift injures VPL/internal capsule simultaneously."
+   ],
+   "refs": [
+    {
+     "title": "Friedrich et al., FOCUS Human Subcortex Atlas (2026)",
+     "url": "https://doi.org/10.64898/2026.02.13.705755"
+    }
+   ],
+   "schematic": "Derived from the 100 um ex-vivo 7T FOCUS atlas (Friedrich & Horn 2026)."
+  },
+  {
+   "id": "pw_focus_midbrain_gaze_limbic",
+   "specimen": "focus_subcortex.glb",
+   "mode": "pathway",
+   "cat": "Pathways",
+   "subcat": "Subcortex & DBS",
+   "title": "Midbrain vertical gaze (riMLF / EW / CN III) & limbic ANT / MFB DBS circuits (FOCUS 7T)",
+   "side": "bilateral 100 um subcortex",
+   "viewDir": [
+    0.35,
+    0.25,
+    -0.9
+   ],
+   "viewR": 5.5,
+   "summary": "Ultra-high-resolution midbrain gaze nuclei (riMLF, Edinger-Westphal, CN III, CN IV, MLF, posterior commissure) paired with the Papez ANT epilepsy circuit and VTA-MFB-NAcc psychiatric DBS network.",
+   "context": [
+    [
+     "striatum|globus pallidus|putamen",
+     0.06
+    ]
+   ],
+   "steps": [
+    {
+     "h": "Vertical gaze & dorsal midbrain complex (riMLF, pcSCc, SC, IC)",
+     "t": "The rostral interstitial nucleus of MLF (riMLF) and posterior commissure govern vertical saccades; dorsal tectal or pineal-region compression causes Parinaud upgaze palsy and light-near dissociation.",
+     "lesion": "rostral interstitial nucleus|posterior commissure|superior colliculus|inferior colliculus"
+    },
+    {
+     "h": "Oculomotor, Edinger-Westphal, trochlear nuclei & MLF",
+     "t": "IIIN and EW sit in the ventral PAG at superior-colliculus level while IVN sits at inferior-colliculus level; CN III fascicles traverse the red nucleus capsule while MLF runs down the midline.",
+     "lesion": "oculomotor nucleus|edinger-westphal|trochlear nucleus|oculomotor nerve fascicles|medial longitudinal fasciculus"
+    },
+    {
+     "h": "Habenula, fasciculus retroflexus & VTA-MFB reward network",
+     "t": "The lateral habenula projects via fasciculus retroflexus through Pf and medial RN to IPn; the medial forebrain bundle links VTA (PBP/PNn) to nucleus accumbens as an investigational depression DBS target.",
+     "lesion": "habenul|fasciculus retroflexus|interpeduncular|medial forebrain bundle|parabrachial pigmented|nucleus accumbens"
+    },
+    {
+     "h": "Papez memory & ANT epilepsy DBS circuit (HIP -> fx -> MB -> MTT -> ANT)",
+     "t": "Hippocampal outflow travels through pre/postcommissural fornix to the mammillary body and ascends via the mammillothalamic tract (MTT) into AV/AM/AD (ANT) — the SANTE DBS target for focal epilepsy.",
+     "lesion": "hippocampus|fornix|mammillary body|mammillothalamic|anteroventral|anteromedial|anterodorsal"
+    }
+   ],
+   "riskLabel": "Midbrain & limbic structures at risk",
+   "risks": [
+    {
+     "label": "riMLF & posterior commissure",
+     "match": "rostral interstitial nucleus|posterior commissure",
+     "why": "Vertical gaze control; injury produces Parinaud syndrome."
+    },
+    {
+     "label": "Fornix & MTT",
+     "match": "fornix|mammillothalamic",
+     "why": "Memory-circuit bottleneck; bilateral injury causes severe amnesia."
+    },
+    {
+     "label": "ANT (AV / AM / AD)",
+     "match": "antero(ventral|medial|dorsal) thalamic",
+     "why": "Focal epilepsy DBS target (SANTE); watch thalamostriate vein."
+    }
+   ],
+   "indLabel": "Neurosurgical & neuromodulation relevance",
+   "indications": [
+    "Drug-resistant focal epilepsy (ANT DBS) & generalised epilepsy (CM-Pf DBS)",
+    "Pineal-region tumour corridors & refractory OCD/depression neuromodulation"
+   ],
+   "pearls": [
+    "The mammillothalamic tract (MTT) enters the ventral border of AV/AM directly and serves as the best MRI landmark for ANT DBS targeting.",
+    "Fasciculus retroflexus provides a reliable axial/coronal guide between medial thalamus and red nucleus."
+   ],
+   "pitfalls": [
+    "Midline fourth-ventricle floor incision injures MLF (internuclear ophthalmoplegia).",
+    "Transventricular ANT lead passes risk intraventricular haemorrhage if the thalamostriate or septal vein is breached."
+   ],
+   "refs": [
+    {
+     "title": "Friedrich et al., FOCUS Human Subcortex Atlas (2026)",
+     "url": "https://doi.org/10.64898/2026.02.13.705755"
+    }
+   ],
+   "schematic": "Derived from the 100 um ex-vivo 7T FOCUS atlas (Friedrich & Horn 2026)."
   }
  ],
  "resources": [

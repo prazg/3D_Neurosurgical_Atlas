@@ -92,6 +92,10 @@
   body.m .apcard{top:auto!important;left:0!important;right:0!important;width:auto!important;bottom:var(--tabh)!important;max-height:46vh!important;
     border-radius:16px 16px 0 0;border-bottom:0;padding:0 16px 14px;z-index:20;overscroll-behavior:contain}
   body.m .apcard.full{max-height:76vh!important}
+  body.m #quizcard{max-height:76vh!important;overflow-y:auto!important}
+  .mwsstrip{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}
+  .mwsstrip button{margin-top:0!important;background:var(--panel-2)!important;color:var(--ink)!important;border:1px solid var(--edge-2)!important;border-radius:9px!important;font:500 12px var(--mono)!important;padding:7px 11px!important;cursor:pointer}
+  .mwsstrip button.pri{background:var(--accent)!important;color:#1a0f06!important;border-color:var(--accent)!important;font-weight:700!important}
   body.m .apcard:not(.full) .apmore{display:none!important}
   body.m .apcard.ducked{display:none!important}
   body.m .apcard h3{font-size:16px;margin:2px 0 4px}
@@ -131,7 +135,14 @@
   <div class="mprog" id="mProg"></div>
 </div>
 <div class="mempty" id="mEmpty"><b>Advanced 3D Surgical Anatomy Atlas</b>Brain &amp; spine, mobile edition.
-  Pick a specimen or a guided approach to start.<br/><button id="mStart">Choose a specimen</button>
+  Pick a workspace, specimen, or guided approach to start.<br/><button id="mStart">Choose a specimen</button>
+  <div class="mwsstrip" id="mWsEmpty">
+    <button type="button" data-mws="anatomy">Anatomy</button>
+    <button type="button" data-mws="approaches">Approaches</button>
+    <button type="button" data-mws="pathology">Pathology &amp; OR</button>
+    <button type="button" data-mws="sim">Sim Lab</button>
+    <button type="button" class="pri" data-mws="exam">Exam Mock</button>
+  </div>
   <small>Educational use only. Not for diagnosis, operative planning or navigation.</small></div>
 <div class="mscrim" id="mScrim"></div>
 <section class="msheet" id="sh-spec" role="dialog" aria-label="Specimens"><div class="mgrab"></div><header><h2>Specimens</h2><button class="mx">Done</button></header>
@@ -198,10 +209,23 @@ $('mStart').onclick=()=>openSheet('spec');
 $('mInfo').onclick=$('mCredits').onclick=()=>{closeSheet();$('credits').style.display='block';};fbShow();
 
 /* move the shared desktop controls into the sheets (their handlers stay attached) */
+if($('focusPresets'))$('mLayersBody').appendChild($('focusPresets'));
 if($('peelBar'))$('mLayersBody').appendChild($('peelBar'));
 $('mLayersBody').appendChild($('layers'));
 const ln=document.createElement('p');ln.className='mnote';ln.id='mLayerNote';$('mLayersBody').appendChild(ln);
 const dock=document.querySelector('.dock');$('mToolsBody').insertBefore(dock,$('mToolsBody').firstChild);
+const mwsTools=document.createElement('div');mwsTools.className='mwsstrip';mwsTools.style.marginBottom='10px';
+mwsTools.innerHTML='<button type="button" data-mws="anatomy">Anatomy</button><button type="button" data-mws="approaches">Approaches</button><button type="button" data-mws="pathology">Pathology &amp; OR</button><button type="button" data-mws="sim">Sim Lab</button><button type="button" class="pri" data-mws="exam">Exam Mock</button>';
+$('mToolsBody').insertBefore(mwsTools,dock);
+function mWsLaunch(k){
+  if(k==='anatomy'){openSheet('spec');return;}
+  if(k==='approaches'){openSheet('appr');return;}
+  closeSheet();empty.classList.add('off');
+  if(k==='pathology'&&typeof orToggle==='function')orToggle(true);
+  else if(k==='sim'&&typeof simToggle==='function')simToggle(true);
+  else if(k==='exam'&&typeof qzOpenMode==='function')qzOpenMode('mock',{});
+}
+document.querySelectorAll('[data-mws]').forEach(b=>{b.onclick=()=>mWsLaunch(b.dataset.mws);});
 ['quizBtn','orBtn','simBtn','lblBtn','stereoBtn','vrBtn','rhBtn','secBtn','xrayBtn','measBtn'].forEach(id=>{const b=$(id);if(b)b.addEventListener('click',()=>setTimeout(closeSheet,120));});
 if($('mShare'))$('mShare').onclick=()=>{closeSheet();if(typeof simCopyShare==='function')simCopyShare();};
 dock.querySelectorAll('.cap').forEach(c=>{c.textContent={Others:'Fade other structures',Light:'Brightness',Section:'Cross-section (tap again to turn off)'}[c.textContent]||c.textContent;});
@@ -355,7 +379,7 @@ let lastTap=0;el.addEventListener('pointerup',e=>{if(e.pointerType!=='touch'||M.
 
 /* ---------- start ---------- */
 mSync();
-if(!/#(approach|specimen)=/i.test(location.hash||''))setTimeout(()=>{if(activeSpecimen<0&&!AP.pending&&!M.sheet)openSheet('spec');},700);
+if(!/#(approach|specimen|ws|exam|sim|preset|mri)=/i.test(location.hash||''))setTimeout(()=>{if(activeSpecimen<0&&!AP.pending&&!M.sheet)openSheet('spec');},700);
 window.addEventListener('orientationchange',()=>setTimeout(()=>{if(AP.active)apOffset(true);},300));
 })();
 </script>

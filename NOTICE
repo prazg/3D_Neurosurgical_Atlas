@@ -36,6 +36,13 @@ ANATOMY
   CC BY 4.0.
 - Harvard Ascending Arousal Network (AAN) Atlas v2.0 (deep_nuclei_mni.glb),
   Edlow BL et al., Dryad doi:10.5061/dryad.zw3r228d2. CC0.
+- FOCUS 100 um Human Subcortex Atlas & Refined 7T MNI Template (focus_subcortex.glb,
+  focus_nuclei_mni.glb, focus_tracts_mni.glb, img/mri/focus7t_subcortex.webp):
+  Friedrich H, Horn A et al., A precise atlas of the human subcortex (2026,
+  https://www.focusatlas.org/; built upon the 100 um ex-vivo 7T FLASH25 template of
+  Edlow BL et al., Sci Data 2019;6:244). MGB Open Access License 1.0 — NON-COMMERCIAL,
+  non-revenue-generating academic use only; preserve notices and Section 4 share-back
+  obligations upon redistribution of modifications.
 - Levinson-Bari Limbic Brainstem Atlas — NTS (deep_nuclei_mni.glb), Levinson S
   et al., Scientific Data 2023. CC BY 4.0.
 - SUIT Cerebellar Lobules & Deep Nuclei Atlas (deep_nuclei_mni.glb,

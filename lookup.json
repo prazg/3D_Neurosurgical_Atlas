@@ -2239,6 +2239,658 @@
   [
    "thalamic nucleus|^thal ",
    "thalamic nucleus"
+  ],
+  [
+   "^striatum\\ —\\ caudate\\ and\\ putamen\\ with\\ cell\\ bridges(?: [lr])? \\(focus 7t\\)$",
+   "focus_st"
+  ],
+  [
+   "^nucleus\\ accumbens(?: [lr])? \\(focus 7t\\)$",
+   "focus_nac"
+  ],
+  [
+   "^globus\\ pallidus\\ externus\\ —\\ gpe(?: [lr])? \\(focus 7t\\)$",
+   "focus_gpe"
+  ],
+  [
+   "^globus\\ pallidus\\ internus\\ —\\ gpi(?: [lr])? \\(focus 7t\\)$",
+   "focus_gpi"
+  ],
+  [
+   "^ventral\\ pallidum(?: [lr])? \\(focus 7t\\)$",
+   "focus_vp"
+  ],
+  [
+   "^lateral\\ medullary\\ lamina\\ of\\ globus\\ pallidus(?: [lr])? \\(focus 7t\\)$",
+   "focus_lml"
+  ],
+  [
+   "^medial\\ medullary\\ lamina\\ of\\ globus\\ pallidus(?: [lr])? \\(focus 7t\\)$",
+   "focus_mml"
+  ],
+  [
+   "^incomplete\\ medullary\\ lamina\\ of\\ gpi(?: [lr])? \\(focus 7t\\)$",
+   "focus_icml"
+  ],
+  [
+   "^supplementary\\ medullary\\ lamina\\ of\\ gpe(?: [lr])? \\(focus 7t\\)$",
+   "focus_supml"
+  ],
+  [
+   "^substantia\\ innominata(?: [lr])? \\(focus 7t\\)$",
+   "focus_si"
+  ],
+  [
+   "^basal\\ nucleus\\ of\\ meynert(?: [lr])? \\(focus 7t\\)$",
+   "focus_bm"
+  ],
+  [
+   "^hippocampus(?: [lr])? \\(focus 7t\\)$",
+   "focus_hip"
+  ],
+  [
+   "^olfactory\\ tubercle(?: [lr])? \\(focus 7t\\)$",
+   "focus_ot"
+  ],
+  [
+   "^anterodorsal\\ thalamic\\ nucleus\\ —\\ ad(?: [lr])? \\(focus 7t\\)$",
+   "focus_ad"
+  ],
+  [
+   "^anteromedial\\ thalamic\\ nucleus\\ —\\ am(?: [lr])? \\(focus 7t\\)$",
+   "focus_am"
+  ],
+  [
+   "^anteroventral\\ thalamic\\ nucleus\\ —\\ av(?: [lr])? \\(focus 7t\\)$",
+   "focus_av"
+  ],
+  [
+   "^lateral\\ dorsal\\ thalamic\\ nucleus\\ —\\ ld(?: [lr])? \\(focus 7t\\)$",
+   "focus_ld"
+  ],
+  [
+   "^ventral\\ posteromedial\\ thalamic\\ nucleus\\ —\\ vpm(?: [lr])? \\(focus 7t\\)$",
+   "focus_vpm"
+  ],
+  [
+   "^ventral\\ posterolateral\\ thalamic\\ nucleus\\ —\\ vpl(?: [lr])? \\(focus 7t\\)$",
+   "focus_vpl"
+  ],
+  [
+   "^ventral\\ posteroinferior\\ thalamic\\ nucleus\\ —\\ vpi(?: [lr])? \\(focus 7t\\)$",
+   "focus_vpi"
+  ],
+  [
+   "^ventral\\ lateral\\ posterior\\ thalamic\\ nucleus\\ —\\ vlp\\ /\\ vim(?: [lr])? \\(focus 7t\\)$",
+   "focus_vlp"
+  ],
+  [
+   "^ventral\\ lateral\\ anterior\\ thalamic\\ nucleus\\ —\\ vla(?: [lr])? \\(focus 7t\\)$",
+   "focus_vla"
+  ],
+  [
+   "^ventral\\ anterior\\ thalamic\\ nucleus\\ —\\ va(?: [lr])? \\(focus 7t\\)$",
+   "focus_va"
+  ],
+  [
+   "^ventral\\ medial\\ thalamic\\ nucleus\\ —\\ vm(?: [lr])? \\(focus 7t\\)$",
+   "focus_vm"
+  ],
+  [
+   "^mediodorsal\\ thalamic\\ nucleus\\ magnocellular\\ —\\ mdmc(?: [lr])? \\(focus 7t\\)$",
+   "focus_mdmc"
+  ],
+  [
+   "^mediodorsal\\ thalamic\\ nucleus\\ parvocellular\\ —\\ mdpc(?: [lr])? \\(focus 7t\\)$",
+   "focus_mdpc"
+  ],
+  [
+   "^centromedian\\ thalamic\\ nucleus\\ —\\ cm(?: [lr])? \\(focus 7t\\)$",
+   "focus_cm"
+  ],
+  [
+   "^parafascicular\\ thalamic\\ nucleus\\ —\\ pf(?: [lr])? \\(focus 7t\\)$",
+   "focus_pf"
+  ],
+  [
+   "^subparafascicular\\ thalamic\\ nucleus\\ —\\ spf(?: [lr])? \\(focus 7t\\)$",
+   "focus_spf"
+  ],
+  [
+   "^central\\ lateral\\ thalamic\\ nucleus\\ —\\ cl(?: [lr])? \\(focus 7t\\)$",
+   "focus_cl"
+  ],
+  [
+   "^central\\ medial\\ thalamic\\ nucleus\\ —\\ cem(?: [lr])? \\(focus 7t\\)$",
+   "focus_cem"
+  ],
+  [
+   "^medial\\ geniculate\\ nucleus\\ —\\ mgn(?: [lr])? \\(focus 7t\\)$",
+   "focus_mgn"
+  ],
+  [
+   "^lateral\\ geniculate\\ nucleus\\ —\\ lgn(?: [lr])? \\(focus 7t\\)$",
+   "focus_lgn"
+  ],
+  [
+   "^posterior\\ thalamic\\ nucleus\\ —\\ po(?: [lr])? \\(focus 7t\\)$",
+   "focus_po"
+  ],
+  [
+   "^limitans\\ thalamic\\ nucleus\\ —\\ li(?: [lr])? \\(focus 7t\\)$",
+   "focus_li"
+  ],
+  [
+   "^lateral\\ posterior\\ thalamic\\ nucleus\\ —\\ lp(?: [lr])? \\(focus 7t\\)$",
+   "focus_lp"
+  ],
+  [
+   "^medial\\ and\\ lateral\\ pulvinar\\ —\\ pum/pul(?: [lr])? \\(focus 7t\\)$",
+   "focus_pumpul"
+  ],
+  [
+   "^inferior\\ pulvinar\\ —\\ pui(?: [lr])? \\(focus 7t\\)$",
+   "focus_pui"
+  ],
+  [
+   "^anterior\\ pulvinar\\ —\\ pua(?: [lr])? \\(focus 7t\\)$",
+   "focus_pua"
+  ],
+  [
+   "^thalamic\\ reticular\\ nucleus\\ —\\ rt(?: [lr])? \\(focus 7t\\)$",
+   "focus_rt"
+  ],
+  [
+   "^subthalamic\\ nucleus\\ —\\ stn(?: [lr])? \\(focus 7t\\)$",
+   "focus_stn"
+  ],
+  [
+   "^zona\\ incerta\\ —\\ zi(?: [lr])? \\(focus 7t\\)$",
+   "focus_zi"
+  ],
+  [
+   "^field\\ of\\ forel\\ h\\ —\\ prerubral\\ field(?: [lr])? \\(focus 7t\\)$",
+   "focus_h"
+  ],
+  [
+   "^field\\ of\\ forel\\ h1\\ —\\ thalamic\\ fasciculus(?: [lr])? \\(focus 7t\\)$",
+   "focus_h1"
+  ],
+  [
+   "^field\\ of\\ forel\\ h2\\ —\\ lenticular\\ fasciculus(?: [lr])? \\(focus 7t\\)$",
+   "focus_h2"
+  ],
+  [
+   "^ansa\\ lenticularis(?: [lr])? \\(focus 7t\\)$",
+   "focus_al"
+  ],
+  [
+   "^fasciculus\\ thalamicus(?: [lr])? \\(focus 7t\\)$",
+   "focus_fct"
+  ],
+  [
+   "^pallidohypothalamic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_palhy"
+  ],
+  [
+   "^mammillary\\ body(?: [lr])? \\(focus 7t\\)$",
+   "focus_mb"
+  ],
+  [
+   "^lateral\\ tuberal\\ hypothalamic\\ nucleus(?: [lr])? \\(focus 7t\\)$",
+   "focus_ntl"
+  ],
+  [
+   "^habenula(?: [lr])? \\(focus 7t\\)$",
+   "focus_hb"
+  ],
+  [
+   "^lateral\\ habenular\\ nucleus(?: [lr])? \\(focus 7t\\)$",
+   "focus_hbl"
+  ],
+  [
+   "^medial\\ habenular\\ nucleus(?: [lr])? \\(focus 7t\\)$",
+   "focus_hbm"
+  ],
+  [
+   "^habenular\\ commissure(?: [lr])? \\(focus 7t\\)$",
+   "focus_hbc"
+  ],
+  [
+   "^pineal\\ gland(?: [lr])? \\(focus 7t\\)$",
+   "focus_pin"
+  ],
+  [
+   "^periaqueductal\\ grey\\ —\\ pag(?: [lr])? \\(focus 7t\\)$",
+   "focus_pag"
+  ],
+  [
+   "^red\\ nucleus(?: [lr])? \\(focus 7t\\)$",
+   "focus_rn"
+  ],
+  [
+   "^capsule\\ of\\ red\\ nucleus(?: [lr])? \\(focus 7t\\)$",
+   "focus_rnc"
+  ],
+  [
+   "^rostral\\ interstitial\\ nucleus\\ of\\ mlf\\ —\\ rimlf(?: [lr])? \\(focus 7t\\)$",
+   "focus_rimlf"
+  ],
+  [
+   "^substantia\\ nigra(?: [lr])? \\(focus 7t\\)$",
+   "focus_sn"
+  ],
+  [
+   "^nigrosome\\ 1(?: [lr])? \\(focus 7t\\)$",
+   "focus_n1"
+  ],
+  [
+   "^nigrosome\\ 2(?: [lr])? \\(focus 7t\\)$",
+   "focus_n2"
+  ],
+  [
+   "^nigrosome\\ 3(?: [lr])? \\(focus 7t\\)$",
+   "focus_n3"
+  ],
+  [
+   "^nigrosome\\ 4(?: [lr])? \\(focus 7t\\)$",
+   "focus_n4"
+  ],
+  [
+   "^parabrachial\\ pigmented\\ nucleus\\ of\\ vta(?: [lr])? \\(focus 7t\\)$",
+   "focus_pbn"
+  ],
+  [
+   "^paranigral\\ nucleus\\ of\\ vta(?: [lr])? \\(focus 7t\\)$",
+   "focus_pnn"
+  ],
+  [
+   "^caudal\\ linear\\ nucleus\\ of\\ vta(?: [lr])? \\(focus 7t\\)$",
+   "focus_clin"
+  ],
+  [
+   "^interpeduncular\\ nucleus(?: [lr])? \\(focus 7t\\)$",
+   "focus_ipn"
+  ],
+  [
+   "^oculomotor\\ nucleus\\ —\\ cn\\ iii\\ nucleus(?: [lr])? \\(focus 7t\\)$",
+   "focus_iiin"
+  ],
+  [
+   "^edinger\\-westphal\\ preganglionic\\ nucleus(?: [lr])? \\(focus 7t\\)$",
+   "focus_ew"
+  ],
+  [
+   "^trochlear\\ nucleus\\ —\\ cn\\ iv\\ nucleus(?: [lr])? \\(focus 7t\\)$",
+   "focus_ivn"
+  ],
+  [
+   "^superior\\ colliculus(?: [lr])? \\(focus 7t\\)$",
+   "focus_sc"
+  ],
+  [
+   "^inferior\\ colliculus(?: [lr])? \\(focus 7t\\)$",
+   "focus_ic"
+  ],
+  [
+   "^oculomotor\\ nerve\\ fascicles\\ —\\ cn\\ iii(?: [lr])? \\(focus 7t\\)$",
+   "focus_cniii"
+  ],
+  [
+   "^fasciculus\\ retroflexus\\ of\\ meynert(?: [lr])? \\(focus 7t\\)$",
+   "focus_fr"
+  ],
+  [
+   "^principal\\ mammillary\\ fasciculus(?: [lr])? \\(focus 7t\\)$",
+   "focus_prf"
+  ],
+  [
+   "^mammillothalamic\\ tract\\ of\\ vicq\\ d'azyr(?: [lr])? \\(focus 7t\\)$",
+   "focus_mmt"
+  ],
+  [
+   "^medial\\ longitudinal\\ fasciculus\\ —\\ mlf(?: [lr])? \\(focus 7t\\)$",
+   "focus_mlf"
+  ],
+  [
+   "^medial\\ lemniscus(?: [lr])? \\(focus 7t\\)$",
+   "focus_ml"
+  ],
+  [
+   "^anterior\\ commissure(?: [lr])? \\(focus 7t\\)$",
+   "focus_ac"
+  ],
+  [
+   "^fornix\\ body\\ and\\ columns(?: [lr])? \\(focus 7t\\)$",
+   "focus_fx"
+  ],
+  [
+   "^optic\\ nerve,\\ chiasm\\ and\\ optic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_onxt"
+  ],
+  [
+   "^posterior\\ commissure\\ and\\ superior\\ collicular\\ commissure(?: [lr])? \\(focus 7t\\)$",
+   "focus_pcscc"
+  ],
+  [
+   "^dentate\\ nucleus(?: [lr])? \\(focus 7t\\)$",
+   "focus_dn"
+  ],
+  [
+   "^fastigial\\ nucleus(?: [lr])? \\(focus 7t\\)$",
+   "focus_fn"
+  ],
+  [
+   "^interposed\\ cerebellar\\ nucleus(?: [lr])? \\(focus 7t\\)$",
+   "focus_inpn"
+  ],
+  [
+   "^primary\\ motor\\ m1\\ corticospinal\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba04_ic"
+  ],
+  [
+   "^primary\\ motor\\ m1\\ hyperdirect\\ cortico\\-stn\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba04_stn"
+  ],
+  [
+   "^premotor\\ and\\ sma\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba06_ic"
+  ],
+  [
+   "^premotor\\ and\\ sma\\ hyperdirect\\ cortico\\-stn\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba06_stn"
+  ],
+  [
+   "^frontal\\ eye\\ field\\ ba08\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba08_ic"
+  ],
+  [
+   "^frontal\\ eye\\ field\\ ba08\\ hyperdirect\\ cortico\\-stn\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba08_stn"
+  ],
+  [
+   "^anterior\\ prefrontal\\ ba09/10\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba0910_ic"
+  ],
+  [
+   "^anterior\\ prefrontal\\ ba09/10\\ hyperdirect\\ cortico\\-stn\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba0910_stn"
+  ],
+  [
+   "^lateral\\ orbitofrontal\\ ba11l\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba11l_ic"
+  ],
+  [
+   "^medial\\ orbitofrontal\\ ba11m\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba11m_ic"
+  ],
+  [
+   "^orbitofrontal\\ ba11\\ limbic\\ hyperdirect\\ cortico\\-stn\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba11_stn"
+  ],
+  [
+   "^primary\\ somatosensory\\ s1\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba123_ic"
+  ],
+  [
+   "^s1\\ thalamocortical\\ vpl\\ sensory\\ radiation\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba123_vpl"
+  ],
+  [
+   "^s1\\ trigeminothalamic\\ vpm\\ sensory\\ radiation\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba123_vpm"
+  ],
+  [
+   "^anterior\\ cingulate\\ ba24/32\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba2432_ic"
+  ],
+  [
+   "^anterior\\ cingulate\\ ba24/32\\ limbic\\ hyperdirect\\ cortico\\-stn\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba2432_stn"
+  ],
+  [
+   "^pars\\ triangularis\\ ba45\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba45_ic"
+  ],
+  [
+   "^dorsolateral\\ prefrontal\\ ba46\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba46_ic"
+  ],
+  [
+   "^dorsolateral\\ prefrontal\\ ba46\\ associative\\ hyperdirect\\ cortico\\-stn\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba46_stn"
+  ],
+  [
+   "^pars\\ orbitalis\\ ba47\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ba47_ic"
+  ],
+  [
+   "^oculomotor\\ nerve\\ tractography\\ fibres\\ —\\ cn\\ iii(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_cniii"
+  ],
+  [
+   "^mammillothalamic\\ pathway\\ fibres(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_mtt"
+  ],
+  [
+   "^ansa\\ lenticularis\\ to\\ cm\\-pf\\ thalamic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_al_to_cmpf"
+  ],
+  [
+   "^ansa\\ lenticularis\\ to\\ va\\ motor\\ thalamic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_al_to_va"
+  ],
+  [
+   "^acoustic\\ radiation\\ /\\ auditory\\ subcortical\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_as"
+  ],
+  [
+   "^caudate\\ to\\ caudal\\ gpi\\ striatopallidal\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_cd_to_gpi_cau"
+  ],
+  [
+   "^caudate\\ to\\ rostral\\ gpi\\ striatopallidal\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_cd_to_gpi_ros"
+  ],
+  [
+   "^caudate\\ to\\ caudal\\ substantia\\ nigra\\ striatonigral\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_cd_to_sn_cau"
+  ],
+  [
+   "^caudate\\ to\\ rostral\\ substantia\\ nigra\\ striatonigral\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_cd_to_sn_ros"
+  ],
+  [
+   "^centromedian\\ thalamostriatal\\ to\\ putamen\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_cm_to_put"
+  ],
+  [
+   "^centromedian\\ to\\ subthalamic\\ nucleus\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_cm_to_stn"
+  ],
+  [
+   "^dentato\\-rubro\\-thalamic\\ tract\\ to\\ caudal\\ vlp\\ /\\ vim(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ddrtt_vl_cau"
+  ],
+  [
+   "^dentato\\-rubro\\-thalamic\\ tract\\ to\\ rostral\\ vla(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ddrtt_vl_ros"
+  ],
+  [
+   "^ventral\\ dentato\\-rubro\\-thalamic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_ddrtt_ven"
+  ],
+  [
+   "^lenticular\\ fasciculus\\ to\\ cm\\-pf\\ thalamic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_fl_to_cmpf"
+  ],
+  [
+   "^lenticular\\ fasciculus\\ to\\ va\\ motor\\ thalamic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_fl_to_va"
+  ],
+  [
+   "^fasciculus\\ retroflexus\\ habenular\\ segment(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_frf_to_hb"
+  ],
+  [
+   "^fasciculus\\ retroflexus\\ centromedian\\ segment(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_frf_to_cm"
+  ],
+  [
+   "^postcommissural\\ fornix\\ to\\ mammillary\\ body\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_fx_postcomm"
+  ],
+  [
+   "^precommissural\\ fornix\\ to\\ septal\\ and\\ nacc\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_fx_precomm"
+  ],
+  [
+   "^caudal\\ gpe\\-to\\-stn\\ indirect\\-pathway\\ pallidosubthalamic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_gpe_stn_cau"
+  ],
+  [
+   "^rostral\\ gpe\\-to\\-stn\\ indirect\\-pathway\\ pallidosubthalamic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_gpe_stn_ros"
+  ],
+  [
+   "^gpi\\-to\\-mediodorsal\\ thalamus\\ pallidothalamic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_gpi_md"
+  ],
+  [
+   "^caudal\\ gpi\\-stn\\ subthalamopallidal\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_gpi_stn_cau"
+  ],
+  [
+   "^rostral\\ gpi\\-stn\\ subthalamopallidal\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_gpi_stn_ros"
+  ],
+  [
+   "^pallidotegmental\\ gpi\\-to\\-ppn\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_gpi_to_ppn"
+  ],
+  [
+   "^medial\\ lemniscus\\ thalamopetal\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_medl"
+  ],
+  [
+   "^medial\\ forebrain\\ bundle\\ vta\\-to\\-nacc\\ reward\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_mfb_vta_to_nac"
+  ],
+  [
+   "^pallidohypothalamic\\ pathway\\ fibres(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_palhy"
+  ],
+  [
+   "^parafascicular\\ to\\ caudate\\ body\\ and\\ tail\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_pf_to_cau_bodytail"
+  ],
+  [
+   "^parafascicular\\ to\\ caudate\\ via\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_pf_to_cau_ic"
+  ],
+  [
+   "^parafascicular\\ to\\ globus\\ pallidus\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_pf_to_pall"
+  ],
+  [
+   "^parafascicular\\ to\\ putamen\\ via\\ internal\\ capsule\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_pf_to_put_ic"
+  ],
+  [
+   "^parafascicular\\ to\\ subthalamic\\ nucleus\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_pf_to_stn"
+  ],
+  [
+   "^parafascicular\\ to\\ ventral\\ striatum\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_pf_to_venstr"
+  ],
+  [
+   "^parafascicular\\ to\\ ventral\\ tegmental\\ area\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_pf_to_vta"
+  ],
+  [
+   "^putamen\\ to\\ caudal\\ gpi\\ motor\\ striatopallidal\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_put_to_gpi_cau"
+  ],
+  [
+   "^putamen\\ to\\ rostral\\ gpi\\ striatopallidal\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_put_to_gpi_ros"
+  ],
+  [
+   "^putamen\\ to\\ caudal\\ substantia\\ nigra\\ striatonigral\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_put_to_sn_cau"
+  ],
+  [
+   "^putamen\\ to\\ rostral\\ substantia\\ nigra\\ striatonigral\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_put_to_sn_ros"
+  ],
+  [
+   "^rubrospinal\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_rst"
+  ],
+  [
+   "^superior\\ cerebellar\\ peduncle\\ decussating\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_scc"
+  ],
+  [
+   "^stria\\ medullaris\\ thalami\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_sm"
+  ],
+  [
+   "^substantia\\ nigra\\ pars\\ reticulata\\ to\\ vamc\\ nigrothalamic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_snr_to_vamc"
+  ],
+  [
+   "^substantia\\ nigra\\ pars\\ reticulata\\ to\\ mdmc\\ nigrothalamic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_snr_to_mdmc"
+  ],
+  [
+   "^substantia\\ nigra\\ pars\\ reticulata\\ to\\ mdpc\\ nigrothalamic\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_snr_to_mdpc"
+  ],
+  [
+   "^stria\\ terminalis\\ centromedial\\ amygdala\\ to\\ nacc\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_st_cmamyg_to_nac"
+  ],
+  [
+   "^stria\\ terminalis\\ centromedial\\ amygdala\\ to\\ bnst\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_st_cmamyg_to_bnst"
+  ],
+  [
+   "^stria\\ terminalis\\ centromedial\\ amygdala\\ to\\ hypothalamus\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_st_cmamyg_to_hypothal"
+  ],
+  [
+   "^subthalamic\\ nucleus\\ to\\ pedunculopontine\\ nucleus\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_stn_to_ppn"
+  ],
+  [
+   "^subthalamic\\ nucleus\\ to\\ substantia\\ nigra\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_stn_to_sn"
+  ],
+  [
+   "^trigeminothalamic\\ /\\ trigeminal\\ lemniscus\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_tril"
+  ],
+  [
+   "^ventral\\ amygdalofugal\\ pathway\\ to\\ hypothalamus\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_vafp_blamyg_to_hypothal"
+  ],
+  [
+   "^ventral\\ amygdalofugal\\ pathway\\ to\\ mdmc\\ thalamus\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_vafp_blamyg_to_mdmc"
+  ],
+  [
+   "^ventral\\ amygdalofugal\\ pathway\\ to\\ septal\\ region\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_vafp_blamyg_to_septal"
+  ],
+  [
+   "^ventral\\ striatum\\ to\\ sn/vta\\ supra\\-commissural\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_venstr_to_snvta_overac"
+  ],
+  [
+   "^ventral\\ striatum\\ to\\ sn/vta\\ sub\\-commissural\\ tract(?: [lr])? \\(focus 7t\\)$",
+   "focus_tr_venstr_to_snvta_underac"
   ]
  ],
  "arcuate fasciculus (bradipho specimen 19)": {
@@ -3073,5 +3725,820 @@
   "teach": "Expert manual 7T sagittal annotation slab (5 contiguous 0.63 mm slices, OpenNeuro ds003642 sub-025 HIP_manual) resolving the hippocampal formation, parahippocampal cortex, and mesial temporal-occipital transition (~90% agreement with CEREBRUM-7T).",
   "surg": "Dominant-hemisphere hippocampal resection carries verbal memory risk, while Meyer's loop of the optic radiation drapes over the roof of the temporal horn lateral to the amygdala and hippocampal head—putting contralateral superior quadrantanopia at risk during transcortical temporal approaches.",
   "ref": "Svanera et al., Hum Brain Mapp 2021;42:5563–5580 (doi:10.1002/hbm.25636); OpenNeuro ds003642 v1.1.0 (CC0)."
+ },
+ "focus_st": {
+  "teach": "Striatum — caudate nucleus and putamen bridged by transcapsular grey-matter cell bridges (pontes grisei caudatolenticulares) across the anterior limb of the internal capsule.",
+  "surg": "Receives corticostriatal glutamatergic and nigrostriatal dopaminergic input. During anterior transfrontal or insular resections, lateral lenticulostriate perforators traverse the putamen; avoid transgression medial to the insular limiting sulcus.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Mai & Paxinos, Atlas of the Human Brain."
+ },
+ "focus_nac": {
+  "teach": "Nucleus accumbens (ventral striatum): junction of the caudate head and putamen ventromedial to the anterior limb of the internal capsule.",
+  "surg": "Key limbic-reward hub targeted alongside the bed nucleus of the stria terminalis and VC/VS in humanitarian-exemption DBS for severe refractory OCD and experimental neuromodulation for major depression.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Pauli et al., Sci Data 2018 (CIT168)."
+ },
+ "focus_gpe": {
+  "teach": "External segment of the globus pallidus (GPe), situated between the lateral and medial medullary laminae and partially subdivided by the supplementary medullary lamina.",
+  "surg": "Indirect-pathway relay projecting via the caudal and rostral pallidosubthalamic tracts to the STN. Microelectrode recording (MER) distinguishes GPe high-frequency pausing/bursting units from GPi tonic firing during posteroventral pallidal DBS.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_gpi": {
+  "teach": "Internal segment of the globus pallidus (GPi), the principal basal ganglia motor output nucleus, traversed by the incomplete medullary lamina and bounded medially by the posterior limb of the internal capsule.",
+  "surg": "Posteroventral sensorimotor GPi is the gold-standard DBS and pallidotomy target for generalised/cervical dystonia and levodopa-induced dyskinesia in Parkinson disease. Watch inferiorly for the optic tract (~2-3 mm below the ventral border; test-stimulate for phosphenes) and medially for the internal capsule.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Ewert et al., NeuroImage 2018; Youmans & Winn."
+ },
+ "focus_vp": {
+  "teach": "Ventral pallidum: limbic pallidal output zone located inferior to the anterior commissure within the basal forebrain.",
+  "surg": "Receives dense ventral striatal (NAcc) projections and projects via the pallidohypothalamic and mediodorsal loops; avoid aggressive suction near the anterior perforated substance where lenticulostriate vessels enter.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Heimer et al. 1982."
+ },
+ "focus_lml": {
+  "teach": "Lateral medullary lamina of the globus pallidus: thin myelinated white-matter sheet separating the putamen laterally from the GPe medially.",
+  "surg": "Key anatomical landmark on high-resolution 7T T1/FLASH25 MRI for defining the lateral border of the GPe during DBS lead planning and pallidal trajectory verification.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Segmentation Protocol."
+ },
+ "focus_mml": {
+  "teach": "Medial medullary lamina of the globus pallidus: myelinated white-matter lamina separating GPe laterally from GPi medially.",
+  "surg": "Critical stereotactic landmark in posteroventral GPi DBS: microelectrode transitions across the medial medullary lamina produce a silent zone between GPe pause-burst neurons and GPi high-frequency tonic discharge.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_icml": {
+  "teach": "Incomplete medullary lamina (lamina medullaris accessoria) coursing through the internal segment of the globus pallidus, separating external and internal subcompartments of GPi.",
+  "surg": "Visible on 7T MRI as a crisp hypointense intranuclear band; helps confirm lead placement within the posteroventral sensorimotor GPi versus the medial accessory lamina.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Mai et al. 2015."
+ },
+ "focus_supml": {
+  "teach": "Supplementary medullary lamina: slender myelinated septum partially subdividing the external segment of the globus pallidus (GPe).",
+  "surg": "Provides ultra-high-resolution anatomical granularity for correlating 7T imaging with microelectrode depth tracks traversing the lateral pallidum.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Segmentation Protocol."
+ },
+ "focus_si": {
+  "teach": "Substantia innominata of Reichert: basal forebrain region situated beneath the anterior commissure and globus pallidus, containing cholinergic projection neurons and ventral amygdalofugal fibres.",
+  "surg": "Traversed by perforating branches of the proximal ACA and MCA near the anterior perforated substance; surgical respect prevents basal forebrain memory and autonomic morbidity.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Sarter 2008."
+ },
+ "focus_bm": {
+  "teach": "Basal nucleus of Meynert (Ch4 cholinergic group) embedded within the substantia innominata inferior to the globus pallidus and anterior commissure.",
+  "surg": "Primary source of widespread cortical cholinergic innervation; investigated as an experimental DBS target in Alzheimer and Lewy-body dementias and vulnerable during subfrontal/anterior perforated substance dissections.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Liu et al., Acta Neuropathol 2015."
+ },
+ "focus_hip": {
+  "teach": "Hippocampus (Ammon horn and dentate gyrus) forming the medial wall of the temporal horn of the lateral ventricle.",
+  "surg": "Core target in selective amygdalohippocampectomy and anterior temporal lobectomy for mesial temporal sclerosis. Preserve the choroidal fissure and anterior choroidal artery superomedially and Meyer loop optic radiation along the temporal horn roof.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Rhoton Collection."
+ },
+ "focus_ot": {
+  "teach": "Olfactory tubercle: ventral striatal cortical/subcortical zone posterior to the olfactory trigone along the anterior perforated substance.",
+  "surg": "Marks the ventral limit of the basal forebrain immediately adjacent to the proximal ICA bifurcation and lateral lenticulostriate perforators.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Mai et al. 2015."
+ },
+ "focus_ad": {
+  "teach": "Anterodorsal thalamic nucleus (AD): dorsalmost component of the anterior thalamic nuclear group receiving mammillothalamic and postsubicular input.",
+  "surg": "Part of the Papez limbic memory network (ANT) targeted in drug-resistant focal epilepsy DBS (SANTE).",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_am": {
+  "teach": "Anteromedial thalamic nucleus (AM): medial division of the anterior thalamic complex within the Papez circuit.",
+  "surg": "Targeted alongside AV within the anterior nucleus of the thalamus (ANT) for focal-onset refractory epilepsy DBS via transventricular or extraventricular trajectories.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Fisher et al., Epilepsia 2010."
+ },
+ "focus_av": {
+  "teach": "Anteroventral thalamic nucleus (AV): largest division of the anterior thalamic nuclear group receiving principal mammillothalamic tract fibres from the mammillary bodies.",
+  "surg": "Primary subnucleus of the ANT DBS target for drug-resistant epilepsy. Watch for the thalamostriate vein, internal cerebral vein, and choroid plexus at the foramen of Monro during transventricular insertion.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Fisher et al., Epilepsia 2010."
+ },
+ "focus_ld": {
+  "teach": "Lateral dorsal thalamic nucleus (LD): limbic thalamic relay posterior to the anterior group along the dorsal thalamic surface.",
+  "surg": "Connects with cingulate, retrosplenial, and parahippocampal cortices; forms the dorsal-lateral margin of the limbic thalamus beneath the body of the lateral ventricle.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_vpm": {
+  "teach": "Ventral posteromedial thalamic nucleus (VPM): somatosensory relay receiving trigeminothalamic (VPM proper) and gustatory (VPMpc) afferents for the face and oral cavity.",
+  "surg": "Forms the medial sensory border (Vc) immediately posterior to the Vim tremor target. Intraoperative stimulation at low thresholds elicits contralateral facial or perioral paraesthesia, signalling posterior lead migration.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_vpl": {
+  "teach": "Ventral posterolateral thalamic nucleus (VPL): somatosensory relay receiving medial lemniscal and spinothalamic afferents from the contralateral trunk and limbs.",
+  "surg": "Forms the lateral sensory border (Vc) behind Vim in essential-tremor DBS and MRgFUS thalamotomy; also targeted in chronic neuropathic pain DBS. Avoid posterior lesion encroachment causing permanent contralateral sensory loss or Dejerine-Roussy pain.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_vpi": {
+  "teach": "Ventral posteroinferior thalamic nucleus (VPI): ventral sensory/vestibular thalamic relay situated between VPL/VPM and the subthalamic zone.",
+  "surg": "Receives spinothalamic and vestibular afferents; forms the inferior boundary of the sensory thalamus near the medial lemniscus entrance.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_vlp": {
+  "teach": "Ventral lateral posterior thalamic nucleus (VLp / Hassler Vim): cerebellar-receiving motor thalamus traversed by the dentato-rubro-thalamic tract (DRTT).",
+  "surg": "Principal DBS and MRgFUS thalamotomy target for essential tremor and tremor-dominant Parkinson disease. Target ~13-15 mm lateral to midline, ~6 mm anterior to PC, at the AC-PC plane; avoid posterior VPL/VPM (paraesthesia) and lateral internal capsule (dysarthria/tonic contraction).",
+  "ref": "Friedrich et al. 2026 (FOCUS); Ilinsky et al. 2018; Morel 2007."
+ },
+ "focus_vla": {
+  "teach": "Ventral lateral anterior thalamic nucleus (VLa / Hassler Voa-Vop): pallidal-receiving motor thalamus receiving ansa lenticularis and fasciculus thalamicus inputs.",
+  "surg": "Situated immediately anterior to VLp (Vim) and posterior to VA; plays a key role in dystonia and basal ganglia-thalamocortical motor loops.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_va": {
+  "teach": "Ventral anterior thalamic nucleus (VA, parvocellular and magnocellular divisions): anterior motor/prefrontal thalamic relay receiving GPi and SNr afferents.",
+  "surg": "Connected via the fasciculus thalamicus (H1) and nigrothalamic fibres to premotor and supplementary motor cortices.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_vm": {
+  "teach": "Ventral medial thalamic nucleus (VM): ventromedial motor/arousal thalamic relay receiving nigrothalamic (SNr) and cerebellar inputs.",
+  "surg": "Lies medial to VLa/VLp above the zona incerta and Fields of Forel; projects broadly to layer I motor and frontal cortex.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_mdmc": {
+  "teach": "Mediodorsal thalamic nucleus, magnocellular division (MDmc): medial limbic division connected with amygdala, olfactory cortex, and orbitofrontal cortex.",
+  "surg": "Abuts the third ventricular wall and ependyma; vulnerable during trans-third-ventricular or trans-choroidal approaches.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_mdpc": {
+  "teach": "Mediodorsal thalamic nucleus, parvocellular division (MDpc): central associative division reciprocally connected with dorsolateral prefrontal cortex (BA46).",
+  "surg": "Forms the largest segment of the medial thalamus flanking the internal medullary lamina; involved in executive working memory.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_cm": {
+  "teach": "Centromedian thalamic nucleus (CM): major caudal intralaminar nucleus strongly connected with sensorimotor cortex, putamen, and GPi.",
+  "surg": "Targeted together with Pf (CM-Pf DBS) for generalised / Lennox-Gastaut epilepsy (ESTEL trial), refractory Tourette syndrome, and central pain syndromes.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al., Ann Neurol 2022."
+ },
+ "focus_pf": {
+  "teach": "Parafascicular thalamic nucleus (Pf): medial intralaminar nucleus surrounding the fasciculus retroflexus as it ascends toward the habenula.",
+  "surg": "Forms the medial partner of the CM-Pf DBS complex for generalised epilepsy and Tourette syndrome; closely relates to the fasciculus retroflexus and third ventricle.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_spf": {
+  "teach": "Subparafascicular thalamic nucleus (sPf): small ventral intralaminar/midbrain-junction nucleus beneath Pf near the posterior commissure.",
+  "surg": "Relays somatosensory, auditory, and autonomic inputs; lies along the ventral boundary of the intralaminar complex.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_cl": {
+  "teach": "Central lateral thalamic nucleus (CL): rostral intralaminar arousal nucleus embedded within the internal medullary lamina.",
+  "surg": "Targeted experimentally in disorders of consciousness and central deafferentation pain; mediates thalamocortical arousal synchronisation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Schiff et al., Nature 2007."
+ },
+ "focus_cem": {
+  "teach": "Central medial thalamic nucleus (CeM): midline intralaminar nucleus spanning the interthalamic adhesion region.",
+  "surg": "Participates in diffuse cortical arousal and generalised seizure propagation networks.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_mgn": {
+  "teach": "Medial geniculate nucleus (MGN): metathalamic auditory relay receiving inferior colliculus output via the brachium of the inferior colliculus.",
+  "surg": "Situated ventral to the pulvinar and lateral to the midbrain; projects acoustic radiation fibres through the sublenticular internal capsule to Heschl gyrus.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_lgn": {
+  "teach": "Lateral geniculate nucleus (LGN): six-layered metathalamic visual relay receiving the optic tract and giving rise to the optic radiations (including Meyer loop).",
+  "surg": "Supplied by both anterior and posterior lateral choroidal arteries. Respect the inferior/posterior temporal horn roof to avoid contralateral homonymous superior quadrantanopia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_po": {
+  "teach": "Posterior thalamic nucleus (Po): caudal multisensory and nociceptive thalamic relay medial to the medial geniculate nucleus.",
+  "surg": "Mediates spinothalamic pain and thermal processing; lies immediately posterior to VPL/VPM.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_li": {
+  "teach": "Limitans thalamic nucleus (Li): slender posterior thalamic nucleus bordering the pretectal area and superior colliculus.",
+  "surg": "Forms the caudoventral thalamic interface with the dorsal midbrain tectum.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_lp": {
+  "teach": "Lateral posterior thalamic nucleus (LP): dorsal associative thalamic nucleus situated between LD and the pulvinar.",
+  "surg": "Reciprocally connected with posterior parietal association cortex; forms part of the dorsal visuospatial attention network.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_pumpul": {
+  "teach": "Medial and lateral pulvinar (PuM / PuL): largest associative thalamic complex forming the posterior pole of the thalamus overhanging the pineal cistern.",
+  "surg": "Important landmark in occipital transtentorial, parieto-occipital interhemispheric, and supracerebellar infratentorial approaches to the pineal region and posterior third ventricle; avoid retraction injury causing visual/attentional neglect.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_pui": {
+  "teach": "Inferior pulvinar (PuI): ventrocaudal pulvinar subdivision closely related to visual extrastriate cortex and the superior colliculus.",
+  "surg": "Forms the inferior roof overhanging the quadrigeminal cistern adjacent to the lateral and medial geniculate bodies.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_pua": {
+  "teach": "Anterior (oral) pulvinar (PuA): rostral pulvinar subdivision abutting VPL/VPM and posterior insula/somatosensory parietal cortex.",
+  "surg": "Lies along the posterior border of the sensory thalamus (Vc), defining the posterior limit of thalamic stereotactic corridors.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_rt": {
+  "teach": "Thalamic reticular nucleus (Rt): thin shell of GABAergic neurons wrapping the lateral and anterior surface of the thalamus between the external medullary lamina and internal capsule.",
+  "surg": "Gates all thalamocortical and corticothalamic traffic; forms the anatomical capsule separating the thalamus from the posterior limb of the internal capsule.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_stn": {
+  "teach": "Subthalamic nucleus (STN, corpus Luysii): biconvex lens-shaped glutamatergic nucleus of the ventral diencephalon bounded superiorly by zona incerta/H2, inferiorly by substantia nigra, and anterolaterally by the internal capsule.",
+  "surg": "Principal DBS target in medication-refractory Parkinson disease. Dorsolateral territory is sensorimotor (hyperdirect M1/SMA input), central is associative, ventromedial is limbic. Avoid capsular spread laterally (tonic contraction), medial spread (CN III diplopia), or ventral spread into SNr (mood/dysphoria).",
+  "ref": "Friedrich et al. 2026 (FOCUS); Horn et al., Ann Neurol 2017; Segmentation Protocol."
+ },
+ "focus_zi": {
+  "teach": "Zona incerta (ZI): ribbon-like diencephalic nucleus interposed between the thalamic fasciculus (H1) dorsally and the lenticular fasciculus (H2) / STN ventrally.",
+  "surg": "Caudal zona incerta (cZI) and posterior subthalamic area (PSA) are key alternative DBS targets for essential tremor and Parkinsonian tremor along the traversing DRTT fibres.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Blomstedt et al.; Morel 2007."
+ },
+ "focus_h": {
+  "teach": "Field of Forel H (prerubral field / campus Foreli): convergence zone of pallidothalamic (ansa lenticularis + lenticular fasciculus H2) and cerebellothalamic fibres anterior to the red nucleus.",
+  "surg": "Targeted in campotomy (Forel field H lesioning) and posterior subthalamic area (PSA) DBS for severe tremor and dystonia; dense fibre crossing requires sub-millimetre precision.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Neudorfer & Maarouf 2018."
+ },
+ "focus_h1": {
+  "teach": "Field of Forel H1 (thalamic fasciculus): dorsal white-matter bundle carrying merged ansa lenticularis, lenticular fasciculus, and DRTT fibres superior to the zona incerta into VA, VLa, and VLp.",
+  "surg": "Forms the dorsal boundary of the subthalamic area immediately beneath the ventral thalamus; traversed by tremor-suppressing PSA/Vim trajectories.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Neudorfer & Maarouf 2018."
+ },
+ "focus_h2": {
+  "teach": "Field of Forel H2 (lenticular fasciculus): dorsal pallidothalamic bundle emerging from the dorsomedial GPi, perforating the internal capsule, and coursing between the zona incerta above and STN below.",
+  "surg": "Closely caps the dorsal sensorimotor STN and must be distinguished from STN on 7T MRI; carries pallidal inhibitory outflow into Field H and H1.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Neudorfer & Maarouf 2018."
+ },
+ "focus_al": {
+  "teach": "Ansa lenticularis: ventral pallidothalamic fibre tract sweeping anteromedially around the posterior limb of the internal capsule from the GPi to Field of Forel H.",
+  "surg": "Together with the lenticular fasciculus (H2), forms the primary pallidal outflow modulated by posteroventral GPi DBS and pallidotomy.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_fct": {
+  "teach": "Fasciculus thalamicus (H1 bundle): merged pallidothalamic and dentato-rubro-thalamic fibre sheet entering the ventral motor thalamus (VA, VLa, VLp).",
+  "surg": "Landmark white-matter lamina defining the ventral border of the motor thalamus in 7T stereotactic planning.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Neudorfer & Maarouf 2018."
+ },
+ "focus_palhy": {
+  "teach": "Pallidohypothalamic tract (X-bundle of Meynert): fibres branching from the medial pallidal outflow toward the ventromedial and lateral hypothalamic nuclei.",
+  "surg": "Explains autonomic and neuroendocrine side effects if DBS stimulation spreads too far medially/anteroventrally into the perifornical hypothalamus.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Vidal 1940."
+ },
+ "focus_mb": {
+  "teach": "Mammillary body: paired hypothalamic nuclei at the floor of the third ventricle receiving the postcommissural fornix and giving rise to the mammillothalamic tract.",
+  "surg": "Key ventral landmark during endoscopic third ventriculostomy (ETV): fenestrate the tuber cinereum strictly anterior to the mammillary bodies and posterior to the infundibular recess.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Rhoton Collection."
+ },
+ "focus_ntl": {
+  "teach": "Lateral tuberal hypothalamic nucleus (NTL): rostroventral hypothalamic grey-matter group near the tuber cinereum.",
+  "surg": "Sits in the floor of the third ventricle anterior to the mammillary bodies; vulnerable to thermal or traction injury during craniopharyngioma and third-ventricular surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Kremer 1992."
+ },
+ "focus_hb": {
+  "teach": "Habenula (habenular complex): paired epithalamic nuclei situated at the dorsomedial posterior thalamus flanking the pineal stalk and receiving the stria medullaris.",
+  "surg": "Targeted experimentally in treatment-resistant depression DBS (lateral habenula) and encountered in supracerebellar-infratentorial and occipital transtentorial pineal-region surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Diaz et al. 2011."
+ },
+ "focus_hbl": {
+  "teach": "Lateral habenular nucleus (Hbl): major anti-reward / negative prediction-error hub receiving pallidal and limbic forebrain afferents via the stria medullaris and projecting via the fasciculus retroflexus.",
+  "surg": "Investigational DBS target for severe refractory major depression; sits immediately rostral to the pineal gland and posterior commissure.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Diaz et al. 2011."
+ },
+ "focus_hbm": {
+  "teach": "Medial habenular nucleus (Hbm): medial epithalamic division projecting almost exclusively to the interpeduncular nucleus via the fasciculus retroflexus.",
+  "surg": "Flanks the pineal recess along the posterior third ventricular wall.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Diaz et al. 2011."
+ },
+ "focus_hbc": {
+  "teach": "Habenular commissure: midline commissural band linking the bilateral habenular complexes immediately dorsal to the pineal stalk.",
+  "surg": "Key midline pineal-region landmark on sagittal MRI above the posterior commissure and aqueductal entrance.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Roman et al. 2020."
+ },
+ "focus_pin": {
+  "teach": "Pineal gland (epiphysis cerebri): midline epithalamic neuroendocrine organ suspended in the quadrigeminal cistern beneath the splenium and internal cerebral veins.",
+  "surg": "Approached via supracerebellar-infratentorial (Krause) or occipital transtentorial (Poppen) corridors for pineal parenchymal and germ-cell tumours; preserve the overlying vein of Galen and bilateral internal cerebral veins.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Rhoton Collection."
+ },
+ "focus_pag": {
+  "teach": "Periaqueductal grey (PAG): grey-matter sleeve surrounding the cerebral aqueduct in the midbrain tegmentum, coordinating descending analgesia and autonomic/defensive responses.",
+  "surg": "Targeted alongside PVG in DBS for refractory neuropathic/nociceptive pain. Strictly avoid during intercollicular midbrain cavernoma entry or endoscopic aqueductoplasty.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Cavalcanti et al., J Neurosurg 2016."
+ },
+ "focus_rn": {
+  "teach": "Red nucleus (RN): prominent iron-rich oval midbrain tegmental nucleus surrounded by its myelinated capsule, traversed by fasciculus retroflexus medially and CN III fascicles caudally.",
+  "surg": "Critical stereotactic landmark for STN DBS (anterior/lateral border of RN aligns roughly with posterior STN boundary) and midbrain syndromes (Benedikt = RN + CN III; Claude = RN/SCP + CN III).",
+  "ref": "Friedrich et al. 2026 (FOCUS); Segmentation Protocol."
+ },
+ "focus_rnc": {
+  "teach": "Capsule of the red nucleus (RNc): dense myelinated sheath enclosing the red nucleus, formed by superior cerebellar peduncle (DRTT) and central tegmental fibres.",
+  "surg": "Distinguishable from the iron-rich hypointense core on 7T FLASH25 MRI; traversed by CN III rootlets at the caudal pole and closely apposed by the fasciculus retroflexus medially.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Segmentation Protocol."
+ },
+ "focus_rimlf": {
+  "teach": "Rostral interstitial nucleus of the MLF (riMLF): vertical saccade premotor generator located at the mesodiencephalic junction dorsomedial to the red nucleus.",
+  "surg": "Lesions here and in the adjacent posterior commissure produce Parinaud dorsal midbrain syndrome (upgaze palsy, convergence-retraction nystagmus, light-near dissociation).",
+  "ref": "Friedrich et al. 2026 (FOCUS); Buttner-Ennever et al., Brain 1982."
+ },
+ "focus_sn": {
+  "teach": "Substantia nigra (SN): iron- and neuromelanin-rich midbrain nucleus comprising pars compacta (dopaminergic) and pars reticulata (GABAergic output) ventral to the STN.",
+  "surg": "Forms the ventral boundary of the STN DBS target zone (Bejjani line / dorsal nigral border); inadvertent stimulation of SNr can induce acute depressive/limbic symptoms. Nigrosome-1 swallow-tail sign loss is a 3T/7T biomarker in Parkinson disease.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Damier et al. 1999; Massey et al. 2017."
+ },
+ "focus_n1": {
+  "teach": "Nigrosome 1: largest calbindin-poor dopaminergic pocket in the dorsolateral substantia nigra pars compacta, visible on high-resolution SWI/7T MRI as the swallow-tail sign.",
+  "surg": "Earliest and most severely degenerating dopaminergic cluster in idiopathic Parkinson disease; lies immediately inferior to the posterior sensorimotor STN.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Damier et al., Brain 1999."
+ },
+ "focus_n2": {
+  "teach": "Nigrosome 2: dorsomedial calbindin-poor dopaminergic cluster within the substantia nigra pars compacta.",
+  "surg": "Part of the nigrosomal compartment architecture visualised on ultra-high-field 7T/9.4T microscopy.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Massey et al. 2017."
+ },
+ "focus_n3": {
+  "teach": "Nigrosome 3: lateral dopaminergic nigrosomal pocket within the substantia nigra pars compacta.",
+  "surg": "Located near the lateral nigral-peduncular interface.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Damier et al. 1999."
+ },
+ "focus_n4": {
+  "teach": "Nigrosome 4: rostromedial dopaminergic nigrosomal cluster within the substantia nigra pars compacta.",
+  "surg": "Adjacent to the ventral tegmental area and exiting oculomotor nerve fascicles.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Damier et al. 1999."
+ },
+ "focus_pbn": {
+  "teach": "Parabrachial pigmented nucleus (PBP) of the ventral tegmental area: dopaminergic VTA subdivision dorsal to the substantia nigra.",
+  "surg": "Origin of mesolimbic and mesocortical medial forebrain bundle (MFB) projections targeted in experimental psychiatric DBS.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Pauli et al., Sci Data 2018."
+ },
+ "focus_pnn": {
+  "teach": "Paranigral nucleus (PNn) of the ventral tegmental area: medial dopaminergic VTA subdivision beside the interpeduncular fossa.",
+  "surg": "Contributes to the superolateral MFB reward pathway medial to the substantia nigra and STN.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Edlow et al. 2012."
+ },
+ "focus_clin": {
+  "teach": "Caudal linear nucleus (CLi) of the ventral tegmental area: midline dopaminergic/serotonergic raphe-VTA continuum between the decussating superior cerebellar peduncles.",
+  "surg": "Sits in the caudal midbrain tegmentum ventral to the PAG and MLF.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Paxinos et al. 2012."
+ },
+ "focus_ipn": {
+  "teach": "Interpeduncular nucleus (IPn): unpaired midline nucleus at the floor of the interpeduncular cistern receiving bilateral fasciculus retroflexus projections from the medial habenula.",
+  "surg": "Forms the dorsal ceiling landmark of the interpeduncular cistern between the cerebral peduncles; protect during basilar apex aneurysm clipping and ETV.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Paxinos et al. 2012."
+ },
+ "focus_iiin": {
+  "teach": "Oculomotor nucleus (CN III somatic motor nucleus): paired midline nuclear complex in the ventral PAG at the level of the superior colliculus.",
+  "surg": "Innervates extraocular muscles (superior/inferior/medial recti, inferior oblique, levator palpebrae); ventral tegmental lesions cause ipsilateral oculomotor palsy.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Olszewski & Baxter 2014."
+ },
+ "focus_ew": {
+  "teach": "Edinger-Westphal nucleus: preganglionic parasympathetic oculomotor subnucleus situated dorsal to the somatic CN III nucleus in the midbrain.",
+  "surg": "Mediates pupillary sphincter constriction (pupillary light reflex) and accommodation; dorsal tectal compression disrupts the pretectal-EW pathway causing light-near dissociation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Olszewski & Baxter 2014."
+ },
+ "focus_ivn": {
+  "teach": "Trochlear nucleus (CN IV): somatic motor nucleus embedded in the ventral border of the PAG at the level of the inferior colliculus.",
+  "surg": "Fibres curve dorsally around the PAG and decussate in the superior medullary velum before exiting below the inferior colliculus; protect during supracerebellar infratentorial and intercollicular entries.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Olszewski & Baxter 2014."
+ },
+ "focus_sc": {
+  "teach": "Superior colliculus: paired rostral tectal prominence mediating visually guided saccades and orienting reflexes.",
+  "surg": "Defines the superior margin of the intercollicular safe entry zone; compression causes Parinaud dorsal midbrain syndrome.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Cavalcanti et al. 2016."
+ },
+ "focus_ic": {
+  "teach": "Inferior colliculus: paired caudal tectal auditory relay receiving the lateral lemniscus and projecting via the brachium to the medial geniculate nucleus.",
+  "surg": "Defines the inferior margin of the intercollicular safe entry zone and sits immediately superior to the exiting trochlear nerve (CN IV) frenulum.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Cavalcanti et al. 2016."
+ },
+ "focus_cniii": {
+  "teach": "Intramedullary oculomotor nerve (CN III) fascicles: motor and parasympathetic axons sweeping ventrally from the CN III/EW nuclei through the red nuclear capsule to exit in the interpeduncular fossa.",
+  "surg": "Marks the medial no-touch boundary of the anterior mesencephalic (perioculomotor) safe entry zone and the Weber/Benedikt/Claude midbrain syndromes.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Cavalcanti et al. 2016."
+ },
+ "focus_fr": {
+  "teach": "Fasciculus retroflexus of Meynert (habenulointerpeduncular tract): dense myelinated tract descending from the habenula through the parafascicular nucleus and medial capsule of the red nucleus to the interpeduncular nucleus.",
+  "surg": "Conspicuous landmark on 7T axial and coronal sections coursing along the medial edge of the red nucleus; separates medial thalamus/PAG from the rubrothalamic territory.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Roman et al. 2020."
+ },
+ "focus_prf": {
+  "teach": "Principal mammillary fasciculus: short dense white-matter stem emerging dorsally from the mammillary body before bifurcating into the mammillothalamic and mammillotegmental tracts.",
+  "surg": "Key diencephalic landmark immediately dorsal to the mammillary body in trans-third-ventricular anatomy.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Gudden 1881."
+ },
+ "focus_mmt": {
+  "teach": "Mammillothalamic tract (bundle of Vicq d'Azyr): Papez-circuit bundle ascending from the mammillary body through the thalamus to the anterior nuclear group (AV/AM/AD).",
+  "surg": "Crucial stereotactic landmark medial to the Fields of Forel/STN and serves as a natural anatomical guide when targeting ANT or avoiding memory deficits (fornix/MTT injury causes amnesia).",
+  "ref": "Friedrich et al. 2026 (FOCUS); Mai et al. 2015."
+ },
+ "focus_mlf": {
+  "teach": "Medial longitudinal fasciculus (MLF): paired midline brainstem tract linking vestibular, abducens (CN VI), trochlear (CN IV), and oculomotor (CN III) nuclei for conjugate horizontal gaze and VOR.",
+  "surg": "Courses immediately beneath the median sulcus of the fourth ventricle floor; strict midline transgression during brainstem cavernoma resection produces internuclear ophthalmoplegia (INO).",
+  "ref": "Friedrich et al. 2026 (FOCUS); Cavalcanti et al. 2016."
+ },
+ "focus_ml": {
+  "teach": "Medial lemniscus: primary ascending dorsal-column somatosensory tract conveying contralateral vibration and proprioception from the medulla through pons and midbrain tegmentum to VPL.",
+  "surg": "Forms the deep sensory hazard margin behind the red nucleus and lateral mesencephalic sulcus during brainstem cavernoma approaches.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Cavalcanti et al. 2016."
+ },
+ "focus_ac": {
+  "teach": "Anterior commissure (AC): dense transverse white-matter bundle crossing the midline in the anterior wall of the third ventricle just anterior to the columns of the fornix.",
+  "surg": "Primary anterior anchor of the Talairach/Schaltenbrand AC-PC intercommissural stereotactic plane and the dividing landmark separating dorsal and ventral striatopallidal territories.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Peltier et al., Oper Neurosurg 2011."
+ },
+ "focus_fx": {
+  "teach": "Fornix (body, crus, and columns): C-shaped hippocampal output arch curving over the thalamus and splitting at the anterior commissure into precommissural and postcommissural limbs.",
+  "surg": "Critical structure at risk at the foramen of Monro and along the roof/anterior wall of the third ventricle during interhemispheric transcallosal-transforaminal or transchoroidal surgery; bilateral injury causes severe anterograde amnesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Rhoton Collection."
+ },
+ "focus_onxt": {
+  "teach": "Optic nerve, optic chiasm, and optic tract: pre-geniculate visual pathway sweeping posteriorly around the cerebral peduncles to terminate in the lateral geniculate nucleus (LGN).",
+  "surg": "The optic tract forms the critical inferior hazard boundary ~2-3 mm ventral to the posteroventral GPi DBS target; intraoperative test stimulation evokes contralateral visual phosphenes.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Rhoton Collection."
+ },
+ "focus_pcscc": {
+  "teach": "Posterior commissure and commissure of the superior colliculus: midline epithalamic-tectal commissures capping the rostral entrance to the cerebral aqueduct.",
+  "surg": "Posterior commissure defines the posterior anchor (PC) of the stereotactic AC-PC line; injury or dorsal compression produces Parinaud syndrome.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Ewert et al. 2018."
+ },
+ "focus_dn": {
+  "teach": "Dentate nucleus: largest deep cerebellar nucleus with a characteristic folded/crenulated ribbon morphology giving rise to the dentato-rubro-thalamic tract via the superior cerebellar peduncle.",
+  "surg": "Preserve during telovelar and fourth-ventricular tumour resections; bilateral dentate or SCP outflow injury produces cerebellar mutism syndrome (posterior fossa syndrome).",
+  "ref": "Friedrich et al. 2026 (FOCUS); Segmentation Protocol."
+ },
+ "focus_fn": {
+  "teach": "Fastigial nucleus: medialmost deep cerebellar nucleus in the roof of the fourth ventricle adjacent to the inferior vermis and nodulus.",
+  "surg": "Controls axial posture, balance, and saccadic accuracy; vulnerable during aggressive superior/inferior vermian splitting.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nieuwenhuys et al."
+ },
+ "focus_inpn": {
+  "teach": "Interposed cerebellar nuclei (emboliform and globose nuclei): intermediate deep cerebellar nuclei situated immediately medial to the dentate hilum.",
+  "surg": "Modulate ipsilateral limb agonist-antagonist coordination and project via the superior cerebellar peduncle alongside dentate axons.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Segmentation Protocol."
+ },
+ "focus_tr_ba04_ic": {
+  "teach": "Corticofugal projection fibres from Brodmann area BA04 descending through the internal capsule lateral to the thalamus and subthalamic nucleus.",
+  "surg": "Defines the lateral capsular boundary in STN, GPi, and Vim DBS: current spread into BA04/BA06 internal capsule fibres produces contralateral tonic facial or limb contraction at low stimulation thresholds.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_ba04_stn": {
+  "teach": "Hyperdirect cortico-subthalamic tract from Brodmann area BA04 descending into the STN (part of the somatotopic anterior-to-posterior cortical-STN map in FOCUS).",
+  "surg": "Hyperdirect fibres from M1/SMA (BA04/BA06) project to the dorsolateral sensorimotor STN DBS sweet spot, whereas BA08/46 target associative STN and BA11/2432 target limbic STN. Excessive medial/anterior spread risks cognitive or mood side effects.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Haynes & Haber 2013."
+ },
+ "focus_tr_ba06_ic": {
+  "teach": "Corticofugal projection fibres from Brodmann area BA06 descending through the internal capsule lateral to the thalamus and subthalamic nucleus.",
+  "surg": "Defines the lateral capsular boundary in STN, GPi, and Vim DBS: current spread into BA04/BA06 internal capsule fibres produces contralateral tonic facial or limb contraction at low stimulation thresholds.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_ba06_stn": {
+  "teach": "Hyperdirect cortico-subthalamic tract from Brodmann area BA06 descending into the STN (part of the somatotopic anterior-to-posterior cortical-STN map in FOCUS).",
+  "surg": "Hyperdirect fibres from M1/SMA (BA04/BA06) project to the dorsolateral sensorimotor STN DBS sweet spot, whereas BA08/46 target associative STN and BA11/2432 target limbic STN. Excessive medial/anterior spread risks cognitive or mood side effects.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Haynes & Haber 2013."
+ },
+ "focus_tr_ba08_ic": {
+  "teach": "Corticofugal projection fibres from Brodmann area BA08 descending through the internal capsule lateral to the thalamus and subthalamic nucleus.",
+  "surg": "Defines the lateral capsular boundary in STN, GPi, and Vim DBS: current spread into BA04/BA06 internal capsule fibres produces contralateral tonic facial or limb contraction at low stimulation thresholds.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_ba08_stn": {
+  "teach": "Hyperdirect cortico-subthalamic tract from Brodmann area BA08 descending into the STN (part of the somatotopic anterior-to-posterior cortical-STN map in FOCUS).",
+  "surg": "Hyperdirect fibres from M1/SMA (BA04/BA06) project to the dorsolateral sensorimotor STN DBS sweet spot, whereas BA08/46 target associative STN and BA11/2432 target limbic STN. Excessive medial/anterior spread risks cognitive or mood side effects.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Haynes & Haber 2013."
+ },
+ "focus_tr_ba0910_ic": {
+  "teach": "Corticofugal projection fibres from Brodmann area BA0910 descending through the internal capsule lateral to the thalamus and subthalamic nucleus.",
+  "surg": "Defines the lateral capsular boundary in STN, GPi, and Vim DBS: current spread into BA04/BA06 internal capsule fibres produces contralateral tonic facial or limb contraction at low stimulation thresholds.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_ba0910_stn": {
+  "teach": "Hyperdirect cortico-subthalamic tract from Brodmann area BA0910 descending into the STN (part of the somatotopic anterior-to-posterior cortical-STN map in FOCUS).",
+  "surg": "Hyperdirect fibres from M1/SMA (BA04/BA06) project to the dorsolateral sensorimotor STN DBS sweet spot, whereas BA08/46 target associative STN and BA11/2432 target limbic STN. Excessive medial/anterior spread risks cognitive or mood side effects.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Haynes & Haber 2013."
+ },
+ "focus_tr_ba11l_ic": {
+  "teach": "Corticofugal projection fibres from Brodmann area BA11L descending through the internal capsule lateral to the thalamus and subthalamic nucleus.",
+  "surg": "Defines the lateral capsular boundary in STN, GPi, and Vim DBS: current spread into BA04/BA06 internal capsule fibres produces contralateral tonic facial or limb contraction at low stimulation thresholds.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_ba11m_ic": {
+  "teach": "Corticofugal projection fibres from Brodmann area BA11m descending through the internal capsule lateral to the thalamus and subthalamic nucleus.",
+  "surg": "Defines the lateral capsular boundary in STN, GPi, and Vim DBS: current spread into BA04/BA06 internal capsule fibres produces contralateral tonic facial or limb contraction at low stimulation thresholds.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_ba11_stn": {
+  "teach": "Hyperdirect cortico-subthalamic tract from Brodmann area BA11 descending into the STN (part of the somatotopic anterior-to-posterior cortical-STN map in FOCUS).",
+  "surg": "Hyperdirect fibres from M1/SMA (BA04/BA06) project to the dorsolateral sensorimotor STN DBS sweet spot, whereas BA08/46 target associative STN and BA11/2432 target limbic STN. Excessive medial/anterior spread risks cognitive or mood side effects.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Haynes & Haber 2013."
+ },
+ "focus_tr_ba123_ic": {
+  "teach": "Corticofugal projection fibres from Brodmann area BA123 descending through the internal capsule lateral to the thalamus and subthalamic nucleus.",
+  "surg": "Defines the lateral capsular boundary in STN, GPi, and Vim DBS: current spread into BA04/BA06 internal capsule fibres produces contralateral tonic facial or limb contraction at low stimulation thresholds.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_ba123_vpl": {
+  "teach": "S1 thalamocortical VPL sensory radiation tract: ascending somatosensory/trigeminal relay fibres projecting to VPL/VPM (Vc) and primary somatosensory cortex (S1).",
+  "surg": "Forms the posterior sensory limit behind Vim (VLp) in tremor DBS and MRgFUS thalamotomy; stimulation produces contralateral limb or perioral paraesthesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_ba123_vpm": {
+  "teach": "S1 trigeminothalamic VPM sensory radiation tract: ascending somatosensory/trigeminal relay fibres projecting to VPL/VPM (Vc) and primary somatosensory cortex (S1).",
+  "surg": "Forms the posterior sensory limit behind Vim (VLp) in tremor DBS and MRgFUS thalamotomy; stimulation produces contralateral limb or perioral paraesthesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_ba2432_ic": {
+  "teach": "Corticofugal projection fibres from Brodmann area BA2432 descending through the internal capsule lateral to the thalamus and subthalamic nucleus.",
+  "surg": "Defines the lateral capsular boundary in STN, GPi, and Vim DBS: current spread into BA04/BA06 internal capsule fibres produces contralateral tonic facial or limb contraction at low stimulation thresholds.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_ba2432_stn": {
+  "teach": "Hyperdirect cortico-subthalamic tract from Brodmann area BA2432 descending into the STN (part of the somatotopic anterior-to-posterior cortical-STN map in FOCUS).",
+  "surg": "Hyperdirect fibres from M1/SMA (BA04/BA06) project to the dorsolateral sensorimotor STN DBS sweet spot, whereas BA08/46 target associative STN and BA11/2432 target limbic STN. Excessive medial/anterior spread risks cognitive or mood side effects.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Haynes & Haber 2013."
+ },
+ "focus_tr_ba45_ic": {
+  "teach": "Corticofugal projection fibres from Brodmann area BA45 descending through the internal capsule lateral to the thalamus and subthalamic nucleus.",
+  "surg": "Defines the lateral capsular boundary in STN, GPi, and Vim DBS: current spread into BA04/BA06 internal capsule fibres produces contralateral tonic facial or limb contraction at low stimulation thresholds.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_ba46_ic": {
+  "teach": "Corticofugal projection fibres from Brodmann area BA46 descending through the internal capsule lateral to the thalamus and subthalamic nucleus.",
+  "surg": "Defines the lateral capsular boundary in STN, GPi, and Vim DBS: current spread into BA04/BA06 internal capsule fibres produces contralateral tonic facial or limb contraction at low stimulation thresholds.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_ba46_stn": {
+  "teach": "Hyperdirect cortico-subthalamic tract from Brodmann area BA46 descending into the STN (part of the somatotopic anterior-to-posterior cortical-STN map in FOCUS).",
+  "surg": "Hyperdirect fibres from M1/SMA (BA04/BA06) project to the dorsolateral sensorimotor STN DBS sweet spot, whereas BA08/46 target associative STN and BA11/2432 target limbic STN. Excessive medial/anterior spread risks cognitive or mood side effects.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Haynes & Haber 2013."
+ },
+ "focus_tr_ba47_ic": {
+  "teach": "Corticofugal projection fibres from Brodmann area BA47 descending through the internal capsule lateral to the thalamus and subthalamic nucleus.",
+  "surg": "Defines the lateral capsular boundary in STN, GPi, and Vim DBS: current spread into BA04/BA06 internal capsule fibres produces contralateral tonic facial or limb contraction at low stimulation thresholds.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_cniii": {
+  "teach": "Oculomotor nerve tractography fibres — CN III: curated 100 um subcortical micro-pathway from the FOCUS tract-architectonics atlas.",
+  "surg": "High-resolution anatomical reference for microsurgical skull-base, third-ventricular, and stereotactic functional targeting.",
+  "ref": "Friedrich et al. 2026 (FOCUS); focusatlas.org."
+ },
+ "focus_tr_mtt": {
+  "teach": "Mammillothalamic pathway fibres: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_al_to_cmpf": {
+  "teach": "Ansa lenticularis to CM-Pf thalamic tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_al_to_va": {
+  "teach": "Ansa lenticularis to VA motor thalamic tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_as": {
+  "teach": "Acoustic radiation / auditory subcortical tract: curated 100 um subcortical micro-pathway from the FOCUS tract-architectonics atlas.",
+  "surg": "High-resolution anatomical reference for microsurgical skull-base, third-ventricular, and stereotactic functional targeting.",
+  "ref": "Friedrich et al. 2026 (FOCUS); focusatlas.org."
+ },
+ "focus_tr_cd_to_gpi_cau": {
+  "teach": "Caudate to caudal GPi striatopallidal tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_cd_to_gpi_ros": {
+  "teach": "Caudate to rostral GPi striatopallidal tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_cd_to_sn_cau": {
+  "teach": "Caudate to caudal substantia nigra striatonigral tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_cd_to_sn_ros": {
+  "teach": "Caudate to rostral substantia nigra striatonigral tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_cm_to_put": {
+  "teach": "Centromedian thalamostriatal to putamen tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_cm_to_stn": {
+  "teach": "Centromedian to subthalamic nucleus tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_ddrtt_vl_cau": {
+  "teach": "Dentato-rubro-thalamic tract to caudal VLp / Vim: cerebellar-thalamocortical tremor network fibres ascending from the dentate nucleus via the decussating superior cerebellar peduncle through red nucleus/PSA into VLp (Vim) and VLa.",
+  "surg": "Direct tractographic target for essential tremor and Parkinsonian tremor DBS and MRgFUS thalamotomy (spanning both Vim and the posterior subthalamic area / caudal zona incerta).",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al., Brain Struct Funct 2014."
+ },
+ "focus_tr_ddrtt_vl_ros": {
+  "teach": "Dentato-rubro-thalamic tract to rostral VLa: cerebellar-thalamocortical tremor network fibres ascending from the dentate nucleus via the decussating superior cerebellar peduncle through red nucleus/PSA into VLp (Vim) and VLa.",
+  "surg": "Direct tractographic target for essential tremor and Parkinsonian tremor DBS and MRgFUS thalamotomy (spanning both Vim and the posterior subthalamic area / caudal zona incerta).",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al., Brain Struct Funct 2014."
+ },
+ "focus_tr_ddrtt_ven": {
+  "teach": "Ventral dentato-rubro-thalamic tract: cerebellar-thalamocortical tremor network fibres ascending from the dentate nucleus via the decussating superior cerebellar peduncle through red nucleus/PSA into VLp (Vim) and VLa.",
+  "surg": "Direct tractographic target for essential tremor and Parkinsonian tremor DBS and MRgFUS thalamotomy (spanning both Vim and the posterior subthalamic area / caudal zona incerta).",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al., Brain Struct Funct 2014."
+ },
+ "focus_tr_fl_to_cmpf": {
+  "teach": "Lenticular fasciculus to CM-Pf thalamic tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_fl_to_va": {
+  "teach": "Lenticular fasciculus to VA motor thalamic tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_frf_to_hb": {
+  "teach": "Fasciculus retroflexus habenular segment: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_frf_to_cm": {
+  "teach": "Fasciculus retroflexus centromedian segment: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_fx_postcomm": {
+  "teach": "Postcommissural fornix to mammillary body tract: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_fx_precomm": {
+  "teach": "Precommissural fornix to septal and NAcc tract: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_gpe_stn_cau": {
+  "teach": "Caudal GPe-to-STN indirect-pathway pallidosubthalamic tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_gpe_stn_ros": {
+  "teach": "Rostral GPe-to-STN indirect-pathway pallidosubthalamic tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_gpi_md": {
+  "teach": "GPi-to-mediodorsal thalamus pallidothalamic tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_gpi_stn_cau": {
+  "teach": "Caudal GPi-STN subthalamopallidal tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_gpi_stn_ros": {
+  "teach": "Rostral GPi-STN subthalamopallidal tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_gpi_to_ppn": {
+  "teach": "Pallidotegmental GPi-to-PPN tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_medl": {
+  "teach": "Medial lemniscus thalamopetal tract: ascending somatosensory/trigeminal relay fibres projecting to VPL/VPM (Vc) and primary somatosensory cortex (S1).",
+  "surg": "Forms the posterior sensory limit behind Vim (VLp) in tremor DBS and MRgFUS thalamotomy; stimulation produces contralateral limb or perioral paraesthesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_mfb_vta_to_nac": {
+  "teach": "Medial forebrain bundle VTA-to-NAcc reward tract: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_palhy": {
+  "teach": "Pallidohypothalamic pathway fibres: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_pf_to_cau_bodytail": {
+  "teach": "Parafascicular to caudate body and tail tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_pf_to_cau_ic": {
+  "teach": "Parafascicular to caudate via internal capsule tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_pf_to_pall": {
+  "teach": "Parafascicular to globus pallidus tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_pf_to_put_ic": {
+  "teach": "Parafascicular to putamen via internal capsule tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_pf_to_stn": {
+  "teach": "Parafascicular to subthalamic nucleus tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_pf_to_venstr": {
+  "teach": "Parafascicular to ventral striatum tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_pf_to_vta": {
+  "teach": "Parafascicular to ventral tegmental area tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_put_to_gpi_cau": {
+  "teach": "Putamen to caudal GPi motor striatopallidal tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_put_to_gpi_ros": {
+  "teach": "Putamen to rostral GPi striatopallidal tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_put_to_sn_cau": {
+  "teach": "Putamen to caudal substantia nigra striatonigral tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_put_to_sn_ros": {
+  "teach": "Putamen to rostral substantia nigra striatonigral tract: basal ganglia direct, indirect, or pallidothalamic outflow pathway linking striatum, GPe/GPi, STN, SN, and motor/intralaminar thalamus via ansa lenticularis and lenticular fasciculus (H2).",
+  "surg": "Modulated directly by posteroventral GPi DBS, pallidotomy, and STN DBS for dystonia and Parkinsonian motor fluctuations/dyskinesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Nauta & Mehler 1966."
+ },
+ "focus_tr_rst": {
+  "teach": "Rubrospinal tract: curated 100 um subcortical micro-pathway from the FOCUS tract-architectonics atlas.",
+  "surg": "High-resolution anatomical reference for microsurgical skull-base, third-ventricular, and stereotactic functional targeting.",
+  "ref": "Friedrich et al. 2026 (FOCUS); focusatlas.org."
+ },
+ "focus_tr_scc": {
+  "teach": "Superior cerebellar peduncle decussating tract: cerebellar-thalamocortical tremor network fibres ascending from the dentate nucleus via the decussating superior cerebellar peduncle through red nucleus/PSA into VLp (Vim) and VLa.",
+  "surg": "Direct tractographic target for essential tremor and Parkinsonian tremor DBS and MRgFUS thalamotomy (spanning both Vim and the posterior subthalamic area / caudal zona incerta).",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al., Brain Struct Funct 2014."
+ },
+ "focus_tr_sm": {
+  "teach": "Stria medullaris thalami tract: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_snr_to_vamc": {
+  "teach": "Substantia nigra pars reticulata to VAmc nigrothalamic tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_snr_to_mdmc": {
+  "teach": "Substantia nigra pars reticulata to MDmc nigrothalamic tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_snr_to_mdpc": {
+  "teach": "Substantia nigra pars reticulata to MDpc nigrothalamic tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_st_cmamyg_to_nac": {
+  "teach": "Stria terminalis centromedial amygdala to NAcc tract: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_st_cmamyg_to_bnst": {
+  "teach": "Stria terminalis centromedial amygdala to BNST tract: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_st_cmamyg_to_hypothal": {
+  "teach": "Stria terminalis centromedial amygdala to hypothalamus tract: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_stn_to_ppn": {
+  "teach": "Subthalamic nucleus to pedunculopontine nucleus tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_stn_to_sn": {
+  "teach": "Subthalamic nucleus to substantia nigra tract: intralaminar-striatal, subthalamic-pedunculopontine, or nigrothalamic basal ganglia loop resolved at 100 um tract-architectonic precision.",
+  "surg": "Relevant to CM-Pf DBS (generalised epilepsy / Tourette), PPN gait/freezing neuromodulation, and avoidance of SNr limbic/motor side effects during ventral STN stimulation.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Warren et al. 2022."
+ },
+ "focus_tr_tril": {
+  "teach": "Trigeminothalamic / trigeminal lemniscus tract: ascending somatosensory/trigeminal relay fibres projecting to VPL/VPM (Vc) and primary somatosensory cortex (S1).",
+  "surg": "Forms the posterior sensory limit behind Vim (VLp) in tremor DBS and MRgFUS thalamotomy; stimulation produces contralateral limb or perioral paraesthesia.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Morel 2007."
+ },
+ "focus_tr_vafp_blamyg_to_hypothal": {
+  "teach": "Ventral amygdalofugal pathway to hypothalamus tract: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_vafp_blamyg_to_mdmc": {
+  "teach": "Ventral amygdalofugal pathway to MDmc thalamus tract: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_vafp_blamyg_to_septal": {
+  "teach": "Ventral amygdalofugal pathway to septal region tract: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_venstr_to_snvta_overac": {
+  "teach": "Ventral striatum to SN/VTA supra-commissural tract: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
+ },
+ "focus_tr_venstr_to_snvta_underac": {
+  "teach": "Ventral striatum to SN/VTA sub-commissural tract: limbic, reward, or diencephalic conduction pathway integrating amygdala, hippocampus, ventral striatum, hypothalamus, habenula, and anterior thalamus.",
+  "surg": "Key circuits in psychiatric and epilepsy neuromodulation (slMFB for depression, NAcc/BNST/stria terminalis for OCD, ANT/MTT/fornix for epilepsy) and structures to preserve in third-ventricular/mesial temporal surgery.",
+  "ref": "Friedrich et al. 2026 (FOCUS); Coenen et al.; Roman et al. 2020."
  }
 }
