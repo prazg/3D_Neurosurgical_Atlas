@@ -23,6 +23,7 @@ import argparse
 import io
 import json
 import math
+import os
 import re
 import struct
 import sys
@@ -32,9 +33,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_SCRATCH = Path(
-    r"C:\Users\ghimirp\.gemini\antigravity\brain\4484de69-1bb0-4d70-8fba-3b2ee3dc0511\scratch"
-)
+DEFAULT_SCRATCH = Path(os.environ.get("ATLAS_SCRATCH_DIR", str(ROOT / "scratch")))
 
 
 def parse_glb_meshes(path: Path) -> list[str]:
